@@ -1,0 +1,342 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Emotional Triggers and Responses | Self-Awareness</title><style>
+:root{--navy:#003057;--dark-navy:#00213f;--blue:#0070F0;--lime:#A4D65E;--ink:#243247;--muted:#52647b;--line:#dce4ee;--bg:#f0f5fc;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Arial,Helvetica,sans-serif;overflow-wrap:break-word}
+header{background:linear-gradient(120deg,var(--dark-navy),var(--navy) 65%,#005aaf);color:white;padding:38px 28px;border-bottom:5px solid var(--lime)}
+.header-inner{max-width:1100px;margin:auto}
+.eyebrow{color:var(--lime);font-size:12px;font-weight:bold;letter-spacing:1.6px;text-transform:uppercase;margin:0 0 10px}
+h1{font-size:clamp(28px,4vw,36px);line-height:1.25;margin:0 0 14px}
+header p{color:#e1ecfa;max-width:850px;font-size:17px;margin:0}
+.lesson-badge{display:inline-block;margin-top:20px;padding:6px 14px;border:1px solid rgba(255,255,255,.4);border-radius:30px;background:rgba(255,255,255,.1);font-size:12px;font-weight:bold;letter-spacing:.5px}
+main{max-width:1150px;margin:auto;padding:28px 24px 36px}
+.card{background:white;border:1px solid var(--line);border-radius:15px;padding:28px;margin-bottom:24px;box-shadow:0 4px 14px rgba(0,48,87,.05)}
+h2{color:var(--navy);font-size:23px;line-height:1.3;margin:0 0 18px}
+h3{color:var(--navy);font-size:18px;line-height:1.4;margin:0 0 10px}
+p{margin:0 0 16px}p:last-child{margin-bottom:0}
+.section-heading{display:flex;align-items:center;gap:12px}.section-heading::before{content:"";width:5px;height:25px;border-radius:4px;background:var(--lime);flex-shrink:0}
+.callout{background:#edf5ff;border-left:5px solid var(--blue);border-radius:0 10px 10px 0;padding:20px 22px;margin-top:22px}
+.green-callout{background:#f1f8e8;border-left:5px solid var(--lime);border-radius:0 10px 10px 0;padding:20px 22px;margin-top:22px}
+.callout strong,.green-callout strong{color:var(--navy)}
+.progression{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;list-style:none;margin:24px 0;padding:0}
+.progression li{position:relative;min-width:0;border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:11px;background:#f8fbff;padding:18px}
+.progression li:last-child{background:#f1f8e8;border-top-color:var(--lime)}
+.number{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:var(--navy);color:white;font-weight:bold;margin-bottom:12px}
+.progression li:last-child .number{background:var(--lime);color:var(--dark-navy)}
+.progression p{font-size:15px;line-height:1.6}
+.comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:22px 0}
+.compare-card{min-width:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#f8fbff}
+.compare-card h3{background:#e5edf6;border-bottom:4px solid #b6c7d9;padding:14px 20px;margin:0}
+.compare-card.accent h3{background:var(--navy);color:white;border-bottom-color:var(--lime)}
+.compare-body{padding:20px}.compare-body ul{padding-left:20px;margin:0}.compare-body li{margin-bottom:10px}.compare-body li:last-child{margin-bottom:0}
+.example{border:1px solid var(--line);background:#f8fbff;border-radius:12px;padding:22px;margin:22px 0 0}
+.kicker{color:#0058b8;text-transform:uppercase;font-size:12px;font-weight:bold;letter-spacing:1px;margin-bottom:8px}
+.signs{list-style:none;padding:0;margin:22px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.signs li{border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:9px;background:#f8fbff;padding:16px 18px}
+.signs li:nth-child(even){border-left-color:var(--lime)}.signs strong{display:block;color:var(--navy);margin-bottom:5px}
+.closing{background:linear-gradient(120deg,var(--dark-navy),var(--navy));color:white;border-radius:14px;padding:30px;border-bottom:5px solid var(--lime)}
+.closing h2{color:white}.closing p{color:#e1ecfa}.closing .emphasis{color:var(--lime);font-size:19px;font-weight:bold;margin-top:20px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:0 20px 25px}
+@media(max-width:900px){.progression{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){main{padding:20px 14px}header{padding:30px 22px}.card,.closing{padding:20px}.progression,.comparison,.signs{grid-template-columns:1fr}.callout,.green-callout,.example{padding:16px}}
+
+
+.journal{background:#f8fbff;border:1px solid var(--line);border-radius:12px;padding:23px;margin-top:22px}
+.journal h3{margin-bottom:8px}.journal .kicker{margin-bottom:5px}
+.field{margin-top:19px}label.field-label{display:block;color:var(--navy);font-weight:bold;line-height:1.5;margin-bottom:8px}
+textarea,input[type=text]{font:inherit;color:var(--ink);background:white;border:1px solid #a9bbcf;border-radius:8px;padding:12px;width:100%}textarea{min-height:110px;resize:vertical;display:block}textarea::placeholder,input::placeholder{color:#68788b}
+button{font:inherit;font-weight:bold;cursor:pointer;border-radius:8px;border:1px solid transparent;padding:11px 19px;line-height:1.4}button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #0070F0;outline-offset:3px}
+.primary{background:var(--navy);color:white}.primary:hover:not(:disabled){background:#004b85}.primary:disabled{background:#dce4ee;color:#52647b;border-color:#c8d3df;cursor:not-allowed}
+.values{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0}.value{background:white;border-color:#b9c9da;color:var(--navy);padding:9px 14px;font-size:15px}.value[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:white}.value:disabled{opacity:.65;cursor:not-allowed}.value:hover:not(:disabled){border-color:#0070F0}
+.selection{border:1px solid var(--line);border-left:5px solid var(--lime);border-radius:10px;background:white;padding:17px 20px;margin-top:15px}.selection ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:8px 0 0}.selection li{padding:5px 11px;background:#e8f3d9;border-radius:20px;color:var(--navy);font-weight:bold;font-size:14px}.selection p{margin:0}.small{font-size:14px;color:var(--muted)}
+.belief-row{display:grid;grid-template-columns:minmax(125px,1fr) minmax(0,3fr);gap:14px;align-items:start;margin:14px 0}.belief-row label{padding-top:10px;color:var(--navy);font-weight:bold}.belief-row textarea{min-height:78px}.examples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}.example-tile{background:#f8fbff;border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:10px;padding:16px}.example-tile strong{display:block;color:var(--navy)}.example-tile p{margin:8px 0 0;font-size:15px}.example-tile .small{font-size:12px;letter-spacing:.5px;text-transform:uppercase}
+.save-status,.status{font-size:14px;margin:10px 0 0;color:var(--muted);min-height:1.5em}.status.error,.save-status.error{color:#a12727}.status.success{color:#215f35}.checkline{display:flex;align-items:flex-start;gap:12px;padding:16px;background:#f1f8e8;border:1px solid #c7dfad;border-radius:9px;margin:18px 0;color:var(--navy);font-weight:bold;cursor:pointer}.checkline input{width:20px;height:20px;flex:none;accent-color:var(--navy);margin-top:4px}.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.objective{color:var(--navy);font-weight:bold}.section-heading{align-items:flex-start}.section-heading::before{margin-top:3px}.plain-list{padding-left:22px}.plain-list li{margin-bottom:8px}
+@media(max-width:650px){.journal{padding:16px}.examples,.belief-row{grid-template-columns:1fr}.belief-row{gap:4px}.belief-row label{padding-top:0}.primary{width:100%}}
+html,body{height:auto;min-height:0}a{color:#0058b8}fieldset{min-width:0;margin:16px 0;border:1px solid var(--line);border-radius:12px;padding:16px}legend{font-weight:bold;color:var(--navy);padding:0 6px;max-width:100%}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:12px 0}.pair div{background:#f7faff;padding:14px}.pair div+div{background:#f3f9ed}.pair strong{display:block;color:var(--navy);font-size:14px}
+
+[hidden]{display:none!important}
+.emotions{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0}
+.emotions label{cursor:pointer;display:flex;align-items:center;gap:8px;padding:8px 13px;border:1px solid #9eb6cd;background:white;border-radius:9px;color:var(--navy)}
+.emotions input{accent-color:var(--navy);width:18px;height:18px;margin:0}
+.emotions label:has(:checked){background:#eaf6dc;border-color:#568332}
+.emotions label:focus-within{outline:3px solid var(--blue);outline-offset:2px}
+progress{width:100%;accent-color:#0065c9;height:12px;margin-bottom:12px}
+#activity{scroll-margin-top:10px}#activity fieldset{background:white}
+#activity legend{font-size:18px;line-height:1.5}
+#back:disabled{opacity:.55;cursor:default}
+#review ol{padding-left:20px}#review li{margin:14px 0}
+#review strong{display:block;color:var(--navy)}
+@media(max-width:760px){.pair{grid-template-columns:1fr}.emotions label{width:100%}fieldset{padding:10px}.actions button{width:100%}}
+</style></head><body>
+<header><div class="header-inner"><p class="eyebrow">Advanced Level &bull; Self-Awareness</p><h1>Emotional Triggers and Responses</h1><p>Notice what happens inside you during a conversation, explore why certain moments bring up strong feelings, and consider how those feelings shape your coaching.</p><span class="lesson-badge">LOOKING BENEATH THE SURFACE &bull; REFLECTION JOURNAL</span></div></header>
+<main><section class="card"><h2 class="section-heading">Before You Begin</h2><p>Think of a recent student interaction that stayed with you. As you work through this journal, focus on your own experience and leave out names and identifying details.</p>
+<div class="callout"><strong>Finishing in more than one session?</strong> This journal saves responses in this browser when local storage is available. Return on the same device and browser. Clearing site data, cookies or cache may remove your work. Before leaving, <a href="#downloadTitle">download a Word copy</a> as a backup. You can download again after you finish.</div><p id="storage" class="status" role="status"></p></section>
+<section class="card lesson"><h2 class="section-heading">1. Understanding Emotional Triggers</h2>
+<p>An emotional trigger is a situation, interaction, behavior, or experience that evokes an emotional response within us. Sometimes, the intensity of that response is influenced by more than what is happening in the immediate situation. Our previous experiences, expectations, values, beliefs, and perceptions can all contribute to how we respond.</p>
+<p>Two Peer Navigators might react differently to the same missed appointment. One might feel frustrated about the time they set aside. The other might feel concerned about what happened to the student. You might feel both.</p>
+<div class="green-callout">A trigger can also bring up excitement, pride, protectiveness or a strong desire to help. Pay attention to those moments, too.</div>
+<div class="journal" id="activity"><h3>Recognizing Your Emotional Responses</h3>
+<p>Choose all the emotions you might feel in each situation. There are no right or wrong answers. You can go back and change your choices.</p>
+<p class="kicker" id="step" tabindex="-1" aria-live="polite"></p><progress max="6" value="0" id="progress" aria-label="Situations answered"></progress>
+<fieldset class="scene" hidden><legend>A student schedules multiple appointments with you and ends up no-showing most of them.</legend><p>What emotions might this situation evoke for you? Select all that apply.</p><div class="emotions"><label><input id="e0_0" type="checkbox" value="Frustration">Frustration</label>
+<label><input id="e0_1" type="checkbox" value="Disappointment">Disappointment</label>
+<label><input id="e0_2" type="checkbox" value="Insecurity">Insecurity</label>
+<label><input id="e0_3" type="checkbox" value="Impatience">Impatience</label>
+<label><input id="e0_4" type="checkbox" value="Compassion">Compassion</label>
+<label><input id="e0_5" type="checkbox" value="Curiosity">Curiosity</label>
+<label><input id="e0_6" type="checkbox" value="Indifference">Indifference</label>
+<label><input id="e0_7" type="checkbox" value="Discouragement">Discouragement</label>
+<label><input id="e0_8" type="checkbox" value="Concern">Concern</label>
+<label><input id="e0_9" type="checkbox" value="Annoyed">Annoyed</label>
+<label><input id="e0_10" type="checkbox" value="Patient">Patient</label>
+</div></fieldset>
+<fieldset class="scene" hidden><legend>A coworker receives public recognition for their accomplishments while you are in the background achieving the same things and not receiving recognition.</legend><p>What emotions might this situation evoke for you? Select all that apply.</p><div class="emotions"><label><input id="e1_0" type="checkbox" value="Frustration">Frustration</label>
+<label><input id="e1_1" type="checkbox" value="Disappointment">Disappointment</label>
+<label><input id="e1_2" type="checkbox" value="Defensiveness">Defensiveness</label>
+<label><input id="e1_3" type="checkbox" value="Insecurity">Insecurity</label>
+<label><input id="e1_4" type="checkbox" value="Excitement">Excitement</label>
+<label><input id="e1_5" type="checkbox" value="Pride">Pride</label>
+<label><input id="e1_6" type="checkbox" value="Curiosity">Curiosity</label>
+<label><input id="e1_7" type="checkbox" value="Indifference">Indifference</label>
+<label><input id="e1_8" type="checkbox" value="Discouragement">Discouragement</label>
+<label><input id="e1_9" type="checkbox" value="Motivation">Motivation</label>
+<label><input id="e1_10" type="checkbox" value="Energized">Energized</label>
+<label><input id="e1_11" type="checkbox" value="Happy">Happy</label>
+<label><input id="e1_12" type="checkbox" value="Aggravated">Aggravated</label>
+</div></fieldset>
+<fieldset class="scene" hidden><legend>A student becomes emotional and begins expressing frustration.</legend><p>What emotions might this situation evoke for you? Select all that apply.</p><div class="emotions"><label><input id="e2_0" type="checkbox" value="Frustration">Frustration</label>
+<label><input id="e2_1" type="checkbox" value="Disappointment">Disappointment</label>
+<label><input id="e2_2" type="checkbox" value="Anxiety">Anxiety</label>
+<label><input id="e2_3" type="checkbox" value="Defensiveness">Defensiveness</label>
+<label><input id="e2_4" type="checkbox" value="Insecurity">Insecurity</label>
+<label><input id="e2_5" type="checkbox" value="Impatience">Impatience</label>
+<label><input id="e2_6" type="checkbox" value="Compassion">Compassion</label>
+<label><input id="e2_7" type="checkbox" value="Curiosity">Curiosity</label>
+<label><input id="e2_8" type="checkbox" value="Indifference">Indifference</label>
+<label><input id="e2_9" type="checkbox" value="Discouragement">Discouragement</label>
+<label><input id="e2_10" type="checkbox" value="Concern">Concern</label>
+<label><input id="e2_11" type="checkbox" value="Motivation">Motivation</label>
+<label><input id="e2_12" type="checkbox" value="Bitter">Bitter</label>
+<label><input id="e2_13" type="checkbox" value="Cynical">Cynical</label>
+<label><input id="e2_14" type="checkbox" value="Disgruntled">Disgruntled</label>
+</div></fieldset>
+<fieldset class="scene" hidden><legend>You finish an appointment feeling like you didn't accomplish anything during the interaction with the student.</legend><p>What emotions might this situation evoke for you? Select all that apply.</p><div class="emotions"><label><input id="e3_0" type="checkbox" value="Frustration">Frustration</label>
+<label><input id="e3_1" type="checkbox" value="Disappointment">Disappointment</label>
+<label><input id="e3_2" type="checkbox" value="Anxiety">Anxiety</label>
+<label><input id="e3_3" type="checkbox" value="Insecurity">Insecurity</label>
+<label><input id="e3_4" type="checkbox" value="Compassion">Compassion</label>
+<label><input id="e3_5" type="checkbox" value="Curiosity">Curiosity</label>
+<label><input id="e3_6" type="checkbox" value="Discouragement">Discouragement</label>
+<label><input id="e3_7" type="checkbox" value="Concern">Concern</label>
+<label><input id="e3_8" type="checkbox" value="Motivation">Motivation</label>
+<label><input id="e3_9" type="checkbox" value="Exasperated">Exasperated</label>
+<label><input id="e3_10" type="checkbox" value="Grouchy">Grouchy</label>
+<label><input id="e3_11" type="checkbox" value="Irritated">Irritated</label>
+<label><input id="e3_12" type="checkbox" value="Indifference">Indifference</label>
+</div></fieldset>
+<fieldset class="scene" hidden><legend>A coworker shadows your live event and gives you unsolicited feedback about improving your coaching approach.</legend><p>What emotions might this situation evoke for you? Select all that apply.</p><div class="emotions"><label><input id="e4_0" type="checkbox" value="Frustration">Frustration</label>
+<label><input id="e4_1" type="checkbox" value="Anxiety">Anxiety</label>
+<label><input id="e4_2" type="checkbox" value="Defensiveness">Defensiveness</label>
+<label><input id="e4_3" type="checkbox" value="Insecurity">Insecurity</label>
+<label><input id="e4_4" type="checkbox" value="Excitement">Excitement</label>
+<label><input id="e4_5" type="checkbox" value="Curiosity">Curiosity</label>
+<label><input id="e4_6" type="checkbox" value="Indifference">Indifference</label>
+<label><input id="e4_7" type="checkbox" value="Discouragement">Discouragement</label>
+<label><input id="e4_8" type="checkbox" value="Motivation">Motivation</label>
+<label><input id="e4_9" type="checkbox" value="On edge">On edge</label>
+<label><input id="e4_10" type="checkbox" value="Determined">Determined</label>
+<label><input id="e4_11" type="checkbox" value="Interested">Interested</label>
+</div></fieldset>
+<fieldset class="scene" hidden><legend>A student sends you an email attributing their academic success to your support.</legend><p>What emotions might this situation evoke for you? Select all that apply.</p><div class="emotions"><label><input id="e5_0" type="checkbox" value="Excitement">Excitement</label>
+<label><input id="e5_1" type="checkbox" value="Pride">Pride</label>
+<label><input id="e5_2" type="checkbox" value="Curiosity">Curiosity</label>
+<label><input id="e5_3" type="checkbox" value="Indifference">Indifference</label>
+<label><input id="e5_4" type="checkbox" value="Motivation">Motivation</label>
+<label><input id="e5_5" type="checkbox" value="Hesitant">Hesitant</label>
+<label><input id="e5_6" type="checkbox" value="Appreciative">Appreciative</label>
+<label><input id="e5_7" type="checkbox" value="Delighted">Delighted</label>
+<label><input id="e5_8" type="checkbox" value="Moved">Moved</label>
+<label><input id="e5_9" type="checkbox" value="Encouraged">Encouraged</label>
+<label><input id="e5_10" type="checkbox" value="Optimistic">Optimistic</label>
+</div></fieldset>
+<div id="review" hidden><h3>Your Emotional Responses</h3><p>Look for emotions that appeared more than once. Which situations brought up a mix of feelings?</p><ol id="list"></ol></div>
+<div class="actions"><button type="button" class="value" id="back">Previous</button><button type="button" class="primary" id="next">Next situation</button></div><p class="small" id="instruction" role="status"></p></div><div class="journal"><h3>Reflect on Your Experience</h3><div class="field"><label class="field-label" for="prompt16">Which situations evoked the strongest emotional responses for you?</label><textarea id="prompt16" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="prompt17">What other situations, either professionally or personally, tend to evoke similar emotions?</label><textarea id="prompt17" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="prompt18">Are there certain behaviors in other people that you find particularly challenging to navigate?</label><textarea id="prompt18" rows="3"></textarea></div>
+</div></section>
+<section class="card lesson"><h2 class="section-heading">2. Exploring What Exists Beneath the Emotion</h2>
+<p>Sometimes, what appears to be frustration, impatience, or defensiveness may be connected to an unmet expectation, fear, insecurity, personal value, or previous experience.</p><p>Imagine a student comes back without trying the study plan you built together. You might feel frustrated because you value accountability. You might also wonder whether your time was well spent or whether you helped the student build a realistic plan.</p>
+<h3>What might be contributing to the feeling?</h3><div class="pair"><div><strong>Emotional response</strong>Frustration when someone doesn't follow through</div><div><strong>Possible contributing factor</strong>Strong personal value of accountability</div></div>
+<div class="pair"><div><strong>Emotional response</strong>Defensiveness when receiving feedback</div><div><strong>Possible contributing factor</strong>Fear of being perceived as incompetent</div></div>
+<div class="pair"><div><strong>Emotional response</strong>Discouragement after an unsuccessful appointment</div><div><strong>Possible contributing factor</strong>Connecting personal worth to performance</div></div>
+<div class="pair"><div><strong>Emotional response</strong>Anxiety when asked an unfamiliar question</div><div><strong>Possible contributing factor</strong>Desire to appear knowledgeable</div></div>
+<div class="pair"><div><strong>Emotional response</strong>Irritation when someone challenges your perspective</div><div><strong>Possible contributing factor</strong>Desire to feel respected or understood</div></div>
+<div class="green-callout">Treat each connection as a possibility. What else could explain your reaction?</div><div class="journal"><h3>Reflect on Your Experience</h3><div class="field"><label class="field-label" for="prompt26">Think about a recent experience that evoked a strong emotional response. What happened? What emotion did you initially recognize? What expectations did you have going into that situation?</label><textarea id="prompt26" rows="5"></textarea></div>
+</div></section>
+<section class="card lesson"><h2 class="section-heading">3. The Expectations Behind Our Emotions</h2>
+<p>We often enter interactions with expectations that we haven't consciously acknowledged. When reality differs from those expectations, we may experience frustration, disappointment, anxiety, or discouragement.</p><p>Consider the expectations you might bring into a conversation.</p><ul><li>A productive appointment should result in visible progress.</li><li>An experienced Peer Navigator should know how to navigate every situation.</li><li>Coworkers should demonstrate the same level of commitment.</li><li>A student who requests support should be willing to actively participate.</li></ul><p>These expectations are not necessarily unreasonable, but becoming aware of them allows us to explore whether they are realistic, flexible, or within our control.</p><div class="journal"><h3>Uncovering Your Expectations</h3><p>Finish each sentence with the first thought that comes to mind. Give yourself permission to write what you actually expect, even if it surprises you.</p><div class="field"><label class="field-label" for="prompt39">A successful coaching appointment should always...</label><textarea id="prompt39" rows="2"></textarea></div>
+<div class="field"><label class="field-label" for="prompt40">As an experienced Peer Navigator, I should be able to...</label><textarea id="prompt40" rows="2"></textarea></div>
+<div class="field"><label class="field-label" for="prompt41">When things don't go according to plan, I tend to...</label><textarea id="prompt41" rows="2"></textarea></div>
+<div class="field"><label class="field-label" for="prompt42">When a student schedules an appointment or attends a live event, I expect them to...</label><textarea id="prompt42" rows="2"></textarea></div>
+</div><div class="journal"><h3>Reflect on Your Experience</h3><div class="field"><label class="field-label" for="prompt44">Which of your expectations above are within your control?</label><textarea id="prompt44" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="prompt45">Looking at the expectations you wrote above, how do you typically feel when these expectations are not met?</label><textarea id="prompt45" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="prompt46">Are there expectations you place on yourself that you would not place on another Peer Navigator?</label><textarea id="prompt46" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="prompt47">Which expectations might benefit from greater flexibility?</label><textarea id="prompt47" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="prompt48">How might adjusting an expectation change your emotional experience?</label><textarea id="prompt48" rows="3"></textarea></div>
+</div></section>
+<section class="card lesson"><h2 class="section-heading">4. Recognizing Your Emotional Warning Signs</h2>
+<p>Our emotions can become apparent through physical sensations, changes in our thoughts, and observable behaviors. Becoming familiar with these signals can help us recognize when our emotions may be influencing an interaction.</p><ul class="signs"><li><strong>Thoughts</strong>"We've already talked about this."<br>"This shouldn't be so difficult."<br>"I need to fix this."<br>"I'm not doing a good job."</li><li><strong>Physical Responses</strong>Muscle tension<br>Changes in breathing<br>Increased heart rate<br>Feeling restless</li><li><strong>Communication Changes</strong>Speaking more quickly<br>Interrupting others<br>Changes in tone of voice<br>Providing shorter responses</li><li><strong>Behavioral Changes</strong>Taking control of a conversation<br>Withdrawing from an interaction<br>Rushing through an activity<br>Offering solutions prematurely</li></ul><div class="callout">Imagine catching yourself thinking, “I need to fix this.” What might you notice in your voice or posture just before you step in?</div><div class="journal"><h3>Reflect on Your Experience</h3><div class="field"><label class="field-label" for="prompt73">How do you typically recognize that you are becoming frustrated or uncomfortable?</label><textarea id="prompt73" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="prompt74">What changes do you notice in your thoughts when you experience a strong emotion? How might your communication style change?</label><textarea id="prompt74" rows="3"></textarea></div>
+</div></section>
+<section class="card lesson"><h2 class="section-heading">5. Exploring How Emotions Influence Coaching Behaviors</h2>
+<p>Think about what a student might notice when your feelings change. You may feel anxious inside while the student hears you speaking more quickly or offering several suggestions at once.</p><div class="pair"><div><strong>Emotional experience</strong>Discomfort with silence</div><div><strong>Potential coaching response</strong>Rephrasing questions before students have adequate processing time</div></div>
+<div class="pair"><div><strong>Emotional experience</strong>Frustration</div><div><strong>Potential coaching response</strong>Becoming more directive or less curious</div></div>
+<div class="pair"><div><strong>Emotional experience</strong>Anxiety</div><div><strong>Potential coaching response</strong>Overexplaining strategies or relying heavily on a script</div></div>
+<div class="pair"><div><strong>Emotional experience</strong>Compassion</div><div><strong>Potential coaching response</strong>Rescuing students from productive struggle</div></div>
+<div class="green-callout"><strong>Consider compassion.</strong> When a student struggles to explain an idea, you may want to finish their sentence. A pause followed by “What part feels clear so far?” can offer support while giving them room to think.</div><div class="journal"><h3>Reflect on Your Experience</h3><div class="field"><label class="field-label" for="prompt81">Can you recall an appointment in which your emotions influenced your approach? How did your behaviors change throughout the interaction?</label><textarea id="prompt81" rows="5"></textarea></div>
+</div></section>
+<section class="card" aria-labelledby="downloadTitle"><h2 id="downloadTitle" class="section-heading">Download Your Reflection Journal</h2><p>Download your selected emotions for each situation, and written reflections as a Word document. You can download a copy at any point, even if you have not completed the journal.</p><p>When you have completed your reflections, download your final Word document and submit it on the next page in Canvas. Then return here to request your reflection meeting.</p><div class="actions"><button type="button" id="downloadButton" class="primary">Download Reflection Journal (.docx)</button></div><p id="downloadStatus" class="status" role="status" aria-live="polite"></p></section><section class="card" aria-labelledby="requestTitle"><h2 id="requestTitle" class="section-heading">Request a Reflection Meeting</h2><p>After completing and submitting your reflection journal on the next page, return here to request a reflection meeting with a member of the Development Program team.</p><form id="requestForm"><div class="field"><label class="field-label" for="internName">Full Name</label><input id="internName" type="text" autocomplete="name" maxlength="150" required placeholder="Enter your full name"></div><label class="checkline"><input type="checkbox" id="submittedCheck" required><span>I have submitted my completed Emotional Triggers and Responses reflection journal on the next page in Canvas.</span></label><button class="primary" id="requestButton" type="submit" disabled>Request Reflection Meeting</button><p class="small" style="margin-top:12px">Confirm your submission above to enable the request button. This request sends your name and meeting request only, not your written reflections.</p><p id="requestStatus" class="status" role="status" aria-live="polite"></p></form></section>
+</main><script>
+const WEBHOOK_URL = "https://emotionaltriggersandresponses.breanna-evenson.workers.dev/";
+const $=id=>document.getElementById(id), all=s=>Array.from(document.querySelectorAll(s));
+const state={confirmed:false}, key='wgu.selfAwareness.emotions.v1';
+let sending=false,sent=false;
+function syncRequest(){ $("submittedCheck").checked=state.confirmed; $("requestButton").disabled=!state.confirmed||sending||sent; }
+
+const controls=all('.lesson input,.lesson textarea'), scenes=all('.scene');
+const chosen=s=>Array.from(s.querySelectorAll('input:checked'),c=>c.value);
+let index=0;
+function refresh(){
+ const review=index===scenes.length;
+ scenes.forEach((s,i)=>s.hidden=i!==index);
+ $('review').hidden=!review;
+ $('step').textContent=review?'Review your choices':'Situation '+(index+1)+' of '+scenes.length;
+ $('progress').value=scenes.filter(s=>chosen(s).length).length;
+ $('back').disabled=index===0;
+ $('next').hidden=review;
+ $('next').disabled=!review&&!chosen(scenes[index]).length;
+ $('next').textContent=index===scenes.length-1?'Review responses':'Next situation';
+ $('instruction').textContent=$('next').disabled?'Select at least one emotion to continue.':'';
+ if(review){
+  $('list').replaceChildren();
+  scenes.forEach((s,i)=>{
+   const item=document.createElement('li'), title=document.createElement('strong'), edit=document.createElement('button');
+   title.textContent=s.querySelector('legend').textContent;
+   edit.className='value';edit.type='button';edit.textContent='Edit situation '+(i+1);
+   edit.onclick=()=>move(i);
+   item.append(title,chosen(s).join(', '),document.createElement('br'),edit);
+   $('list').append(item);
+  });
+ }
+}
+function move(i){
+ index=i;refresh();save();$('step').focus({preventScroll:true});$('activity').scrollIntoView({block:'start'});
+}
+$('next').onclick=()=>{if(index<scenes.length&&chosen(scenes[index]).length)move(index+1)};
+$('back').onclick=()=>{if(index>0)move(index-1)};
+function save(){
+ try{
+  localStorage.setItem(key+".step",String(index));localStorage.setItem(key,JSON.stringify(Object.fromEntries(controls.map(c=>[c.id,c.type==='radio'||c.type==='checkbox'?c.checked:c.value]))));
+  setStatus('storage','success','Saved in this browser.');
+ }catch{setStatus('storage','error','Browser saving is unavailable. Download your Word copy before leaving.')}
+}
+try{
+ const n=Number(localStorage.getItem(key+".step"));if(Number.isInteger(n)&&n>=0&&n<=scenes.length)index=n;
+ const data=JSON.parse(localStorage.getItem(key)||'{}');
+ for(const c of controls)if(c.id in data){if(typeof data[c.id]==='boolean')c.checked=data[c.id];else c.value=data[c.id]}
+}catch{}
+controls.forEach(c=>c.addEventListener('input',()=>{
+ if(c.tagName==='INPUT')refresh();
+ if(!sent){state.confirmed=false;syncRequest()}save()
+}));
+refresh();syncRequest();save();
+const encoder=new TextEncoder();
+function xmlEscape(value) {
+  return String(value)
+    .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\uFFFE\uFFFF]/g, "")
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&apos;");
+}
+function wordParagraph(text, kind = "body") {
+  const formats = {
+    title: { size: 40, color: "003057", bold: true, before: 0, after: 120, keep: true },
+    subtitle: { size: 22, color: "52657D", bold: false, before: 0, after: 260, keep: true },
+    heading: { size: 28, color: "003057", bold: true, before: 300, after: 140, keep: true },
+    question: { size: 22, color: "003057", bold: true, before: 160, after: 65, keep: true },
+    body: { size: 22, color: "243247", bold: false, before: 0, after: 100, keep: false }
+  };
+  const f = formats[kind];
+  const runs = String(text).split("\t").map((part, i) => `${i ? "<w:tab/>" : ""}<w:t xml:space="preserve">${xmlEscape(part)}</w:t>`).join("");
+  return `<w:p><w:pPr>${f.keep ? "<w:keepNext/>" : ""}<w:spacing w:before="${f.before}" w:after="${f.after}" w:line="290" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/>${f.bold ? "<w:b/>" : ""}<w:color w:val="${f.color}"/><w:sz w:val="${f.size}"/></w:rPr>${runs}</w:r></w:p>`;
+}
+function responseParagraphs(text) {
+  return text.replace(/\r\n?/g, "\n").split("\n").map(line => wordParagraph(line)).join("");
+}
+function crc32(bytes) {
+  let crc = 0xffffffff;
+  for (const byte of bytes) {
+    crc ^= byte;
+    for (let i = 0; i < 8; i++) crc = (crc >>> 1) ^ ((crc & 1) ? 0xedb88320 : 0);
+  }
+  return (crc ^ 0xffffffff) >>> 0;
+}
+function zipStore(files) {
+  const chunks = [], directory = [];
+  let offset = 0, directorySize = 0;
+  for (const [name, content] of Object.entries(files)) {
+    const fileName = encoder.encode(name), bytes = encoder.encode(content), crc = crc32(bytes);
+    const local = new Uint8Array(30 + fileName.length), l = new DataView(local.buffer);
+    l.setUint32(0, 0x04034b50, true); l.setUint16(4, 20, true);
+    l.setUint16(12, 33, true); l.setUint32(14, crc, true);
+    l.setUint32(18, bytes.length, true); l.setUint32(22, bytes.length, true);
+    l.setUint16(26, fileName.length, true); local.set(fileName, 30);
+    chunks.push(local, bytes);
+    const central = new Uint8Array(46 + fileName.length), c = new DataView(central.buffer);
+    c.setUint32(0, 0x02014b50, true); c.setUint16(4, 20, true); c.setUint16(6, 20, true);
+    c.setUint16(14, 33, true); c.setUint32(16, crc, true);
+    c.setUint32(20, bytes.length, true); c.setUint32(24, bytes.length, true);
+    c.setUint16(28, fileName.length, true); c.setUint32(42, offset, true); central.set(fileName, 46);
+    directory.push(central); directorySize += central.length; offset += local.length + bytes.length;
+  }
+  const end = new Uint8Array(22), e = new DataView(end.buffer);
+  e.setUint32(0, 0x06054b50, true); e.setUint16(8, directory.length, true); e.setUint16(10, directory.length, true);
+  e.setUint32(12, directorySize, true); e.setUint32(16, offset, true);
+  return new Blob([...chunks, ...directory, end], { type: "application/vnd.openxmlformats-officedocument.wordprocessingml.document" });
+}
+function buildWordDocument(){
+ let body=wordParagraph("Emotional Triggers and Responses","title")+wordParagraph("Peer Navigator Development Program | Advanced Level | Self-Awareness | Reflection Journal","subtitle");
+ const answer=t=>responseParagraphs((t||"").trim()||"[Not yet completed]");
+ for(const section of all('.lesson')){
+  body+=wordParagraph(section.querySelector('h2').textContent,'heading');
+
+  for(const el of section.querySelectorAll('.scene,.field')){
+   if(el.classList.contains('scene')){
+    body+=wordParagraph(el.querySelector('legend').textContent,'question')+answer(chosen(el).join(', '));
+   }else{
+    body+=wordParagraph(el.querySelector('label').textContent,'question')+answer(el.querySelector('textarea').value);
+   }
+  }
+ }
+ const doc=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="1080" w:right="1080" w:bottom="1080" w:left="1080" w:header="720" w:footer="720" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  return zipStore({
+    "[Content_Types].xml": `<?xml version="1.0" encoding="UTF-8"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`,
+    "_rels/.rels": `<?xml version="1.0" encoding="UTF-8"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`,
+    "word/document.xml": doc
+  });
+}
+
+function setStatus(id,type,message){$(id).className="status "+type;$(id).textContent=message;}
+$("downloadButton").addEventListener("click",()=>{try{const file=buildWordDocument();const url=URL.createObjectURL(file);const a=document.createElement("a");a.href=url;a.download="Emotional-Triggers-and-Responses-Reflection-Journal.docx";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);setStatus("downloadStatus","success","Your Word download has been started. Save a copy for your records and submit the completed journal on the next page.");}catch(e){setStatus("downloadStatus","error","Unable to create the document. Copy your responses before leaving this page and try again.");}});
+$("submittedCheck").addEventListener("change",()=>{state.confirmed=$("submittedCheck").checked;save();syncRequest();});
+$("requestForm").addEventListener("submit",async e=>{e.preventDefault();if(!state.confirmed||sending||sent)return;const name=$("internName").value.trim();if(!name||name.length>150){setStatus("requestStatus","error","Please enter your full name.");$("internName").focus();return;}if(!WEBHOOK_URL.startsWith("https://")){setStatus("requestStatus","error","The meeting request service is not yet configured. Please contact Development Program leadership.");return;}sending=true;syncRequest();$("requestButton").textContent="Submitting Request...";$("submittedCheck").disabled=true;$("internName").readOnly=true;setStatus("requestStatus","","Sending your meeting request...");try{const response=await fetch(WEBHOOK_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name,developmentLevel:"Advanced",learningPath:"Self-Awareness",activity:"Emotional Triggers and Responses",requestType:"Reflection Meeting",reflectionSubmitted:true,submittedAt:new Date().toISOString()})});if(!response.ok)throw new Error("Request not accepted");const result=await response.json();if(result.success!==true)throw new Error("Request not confirmed");sent=true;setStatus("requestStatus","success","Your reflection meeting request has been submitted. Watch for communication from Development Program leadership.");}catch(e){setStatus("requestStatus","error","We could not confirm your request. Please contact Development Program leadership before trying again to avoid duplicate requests.");}finally{sending=false;$("requestButton").textContent=sent?"Request Submitted":"Request Reflection Meeting";$("submittedCheck").disabled=sent;$("internName").readOnly=sent;syncRequest();}});
+if(window.parent!==window){
+ let last=0;
+ function resizeIframe(){
+  const height=Math.ceil(document.body.getBoundingClientRect().height)+20;
+  if(height===last)return;
+  last=height;window.parent.postMessage({subject:"lti.frameResize",height},"*");
+ }
+ new ResizeObserver(resizeIframe).observe(document.body);
+ window.addEventListener('load',resizeIframe);resizeIframe();
+}
+</script></body></html>
