@@ -1,0 +1,414 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Performance Self-Evaluation | Self-Awareness</title><style>
+:root{--navy:#003057;--dark-navy:#00213f;--blue:#0070F0;--lime:#A4D65E;--ink:#243247;--muted:#52647b;--line:#dce4ee;--bg:#f0f5fc;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Arial,Helvetica,sans-serif;overflow-wrap:break-word}
+header{background:linear-gradient(120deg,var(--dark-navy),var(--navy) 65%,#005aaf);color:white;padding:38px 28px;border-bottom:5px solid var(--lime)}
+.header-inner{max-width:1100px;margin:auto}
+.eyebrow{color:var(--lime);font-size:12px;font-weight:bold;letter-spacing:1.6px;text-transform:uppercase;margin:0 0 10px}
+h1{font-size:clamp(28px,4vw,36px);line-height:1.25;margin:0 0 14px}
+header p{color:#e1ecfa;max-width:850px;font-size:17px;margin:0}
+main{max-width:1150px;margin:auto;padding:28px 24px 36px}
+.card{background:white;border:1px solid var(--line);border-radius:15px;padding:28px;margin-bottom:24px;box-shadow:0 4px 14px rgba(0,48,87,.05)}
+h2{color:var(--navy);font-size:23px;line-height:1.3;margin:0 0 18px}
+h3{color:var(--navy);font-size:18px;line-height:1.4;margin:0 0 10px}
+p{margin:0 0 16px}p:last-child{margin-bottom:0}
+.section-heading{display:flex;align-items:center;gap:12px}.section-heading::before{content:"";width:5px;height:25px;border-radius:4px;background:var(--lime);flex-shrink:0}
+
+
+[hidden]{display:none!important}
+main,.header-inner{max-width:1020px}
+header{padding:30px 24px}h1{margin:0}
+.notice{border-left:5px solid var(--blue);background:#fff;padding:16px 20px;border-radius:0 12px 12px 0;margin-bottom:22px}
+strong,label,legend,dt{color:var(--navy)}
+.field{margin-top:18px;min-width:0}
+.field label{display:block;font-weight:bold;line-height:1.45;margin-bottom:7px}
+textarea,select,input:not([type=radio]){display:block;width:100%;min-width:0;max-width:100%;padding:11px 12px;font:inherit;line-height:1.5;border:1px solid #97aec7;border-radius:8px;color:var(--ink);background:white}
+textarea{resize:vertical}
+.grid,dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}
+.grid .field{margin:0 0 15px}
+dl{gap:10px;margin:12px 0 25px}
+dl div{background:#eff5fc;border-radius:8px;padding:13px 16px}
+dt{font-weight:bold}dd{margin:3px 0 0;line-height:1.45;font-size:15px}
+fieldset{margin:0;padding:18px 0;border:0;min-width:0}
+fieldset+fieldset{border-top:1px solid var(--line)}
+legend{float:left;padding:0;margin:0 0 14px;font-weight:bold;width:100%;line-height:1.5}
+legend span{display:block;color:#0058b6;font-size:13px;letter-spacing:.6px;text-transform:uppercase;margin-bottom:5px}
+.options{clear:both;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.options label{display:flex;align-items:center;gap:9px;padding:12px 9px;font-size:15px;line-height:1.35;border-radius:9px;border:1px solid #a8bed6;cursor:pointer;overflow-wrap:anywhere}
+.options label:hover{border-color:var(--blue)}
+.options label:has(:checked){background:#edf8df;border-color:#567e23;font-weight:bold}
+input[type=radio]{width:17px;height:17px;flex:none;margin:0;accent-color:var(--navy)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.follow{background:#f4f8fd;padding:1px 18px 18px;margin-top:15px;border-left:4px solid var(--blue);border-radius:0 9px 9px 0}
+#progress{font-size:15px;font-weight:bold;color:var(--navy);margin:0}
+progress{display:block;width:100%;height:12px;accent-color:#005ba9;margin:6px 0 8px}
+footer{background:var(--navy);color:#fff;border-bottom:5px solid var(--lime);border-radius:14px;padding:26px}
+footer h2{color:white;margin-bottom:10px}
+button{background:var(--lime);color:var(--dark-navy);font:inherit;font-weight:bold;border:0;padding:12px 20px;border-radius:8px;cursor:pointer}
+button:hover{background:#b9e680}button:focus-visible{outline-color:white}
+#status:not(:empty){margin-top:14px}
+@media(max-width:890px){.options{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){main{padding:16px 10px}.card,footer{padding:18px}header{padding:24px 18px}.grid,dl{grid-template-columns:1fr}.section-heading{align-items:start}.options label{font-size:14px}.follow{padding:1px 12px 12px}}
+@media(max-width:470px){.options{grid-template-columns:1fr}}
+</style></head>
+<body>
+<header><div class="header-inner"><p class="eyebrow">Advanced Level &bull; Self-Awareness</p>
+<h1 id="title">Performance Self-Evaluation</h1></div></header>
+<main>
+<div class="notice"><strong>Before you begin</strong><br>Use one recording for this evaluation. Your responses are not saved automatically. Before leaving or refreshing this page, <a href="#download">download a Word copy</a> of your work. You can finish a partial copy in Word.</div>
+<noscript>Enable JavaScript to see follow-up questions and download your evaluation.</noscript>
+<form id="evaluation" autocomplete="off">
+<section class="card"><h2 class="section-heading">1. Interaction Overview</h2>
+<div class="grid"><div class="field"><label for="i0">Intern Name</label><input id="i0" type="text" autocomplete="off"></div>
+<div class="field"><label for="i1">Date of Interaction</label><input id="i1" type="date" autocomplete="off"></div>
+<div class="field"><label for="i2">Interaction Type</label><select id="i2"><option value="">Select an interaction type</option><option>Appointment</option><option>Outreach</option><option>Live Event</option></select></div>
+<div class="field"><label for="i3">Recording Link</label><input id="i3" type="text" autocomplete="off"></div>
+</div><div class="field"><label for="i4">What was the primary purpose of this interaction?</label><textarea id="i4" rows="3"></textarea></div>
+<div class="field"><label for="i5">What did you initially hope to accomplish?</label><textarea id="i5" rows="3"></textarea></div>
+<div class="field"><label for="i6">What was the actual outcome of the interaction?</label><textarea id="i6" rows="3"></textarea></div>
+</section>
+<section class="card"><h2 class="section-heading">2. Coaching Behaviors</h2>
+<p>Rate each behavior based on what you saw or heard in the recording. When follow-up questions appear, describe the specific action you took or missed and what you should have done instead.</p>
+<h3>Rating Scale</h3><dl><div><dt>Consistently Demonstrated</dt><dd>Demonstrated effectively throughout applicable opportunities.</dd></div><div><dt>Inconsistently Demonstrated</dt><dd>Demonstrated during some applicable opportunities but missed others.</dd></div><div><dt>Not Demonstrated</dt><dd>Had an opportunity to demonstrate this behavior but did not.</dd></div><div><dt>Not Applicable</dt><dd>The interaction did not present an appropriate opportunity to demonstrate this behavior.</dd></div></dl>
+<p id="progress" role="status">0 of 15 behaviors rated</p><progress id="bar" max="15" value="0" aria-label="Behaviors rated"></progress><fieldset><legend><span>01 &nbsp; Active Listening</span>I allowed others to finish expressing their thoughts before responding.</legend><div class="options"><label><input type="radio" name="rating0" value="0" autocomplete="off">Consistently Demonstrated</label>
+<label><input type="radio" name="rating0" value="1" autocomplete="off">Inconsistently Demonstrated</label>
+<label><input type="radio" name="rating0" value="2" autocomplete="off">Not Demonstrated</label>
+<label><input type="radio" name="rating0" value="3" autocomplete="off">Not Applicable</label>
+</div><div class="follow" id="follow0" hidden><div class="field"><label for="f0_0">What specific behavior influenced your rating?</label><textarea id="f0_0" rows="3"></textarea></div>
+<div class="field"><label for="f0_1">What should you have done differently?</label><textarea id="f0_1" rows="3"></textarea></div>
+</div></fieldset>
+<fieldset><legend><span>02 &nbsp; Active Listening</span>I acknowledged relevant information shared throughout the interaction.</legend><div class="options"><label><input type="radio" name="rating1" value="0" autocomplete="off">Consistently Demonstrated</label>
+<label><input type="radio" name="rating1" value="1" autocomplete="off">Inconsistently Demonstrated</label>
+<label><input type="radio" name="rating1" value="2" autocomplete="off">Not Demonstrated</label>
+<label><input type="radio" name="rating1" value="3" autocomplete="off">Not Applicable</label>
+</div><div class="follow" id="follow1" hidden><div class="field"><label for="f1_0">What specific behavior influenced your rating?</label><textarea id="f1_0" rows="3"></textarea></div>
+<div class="field"><label for="f1_1">What should you have done differently?</label><textarea id="f1_1" rows="3"></textarea></div>
+</div></fieldset>
+<fieldset><legend><span>03 &nbsp; Curiosity</span>I asked follow-up questions to deepen my understanding.</legend><div class="options"><label><input type="radio" name="rating2" value="0" autocomplete="off">Consistently Demonstrated</label>
+<label><input type="radio" name="rating2" value="1" autocomplete="off">Inconsistently Demonstrated</label>
+<label><input type="radio" name="rating2" value="2" autocomplete="off">Not Demonstrated</label>
+<label><input type="radio" name="rating2" value="3" autocomplete="off">Not Applicable</label>
+</div><div class="follow" id="follow2" hidden><div class="field"><label for="f2_0">What specific behavior influenced your rating?</label><textarea id="f2_0" rows="3"></textarea></div>
+<div class="field"><label for="f2_1">What should you have done differently?</label><textarea id="f2_1" rows="3"></textarea></div>
+</div></fieldset>
+<fieldset><legend><span>04 &nbsp; Powerful Questions</span>I asked questions that encouraged independent thinking and reflection.</legend><div class="options"><label><input type="radio" name="rating3" value="0" autocomplete="off">Consistently Demonstrated</label>
+<label><input type="radio" name="rating3" value="1" autocomplete="off">Inconsistently Demonstrated</label>
+<label><input type="radio" name="rating3" value="2" autocomplete="off">Not Demonstrated</label>
+<label><input type="radio" name="rating3" value="3" autocomplete="off">Not Applicable</label>
+</div><div class="follow" id="follow3" hidden><div class="field"><label for="f3_0">What specific behavior influenced your rating?</label><textarea id="f3_0" rows="3"></textarea></div>
+<div class="field"><label for="f3_1">What should you have done differently?</label><textarea id="f3_1" rows="3"></textarea></div>
+</div></fieldset>
+<fieldset><legend><span>05 &nbsp; Processing Time</span>I allowed adequate time for individuals to process and respond.</legend><div class="options"><label><input type="radio" name="rating4" value="0" autocomplete="off">Consistently Demonstrated</label>
+<label><input type="radio" name="rating4" value="1" autocomplete="off">Inconsistently Demonstrated</label>
+<label><input type="radio" name="rating4" value="2" autocomplete="off">Not Demonstrated</label>
+<label><input type="radio" name="rating4" value="3" autocomplete="off">Not Applicable</label>
+</div><div class="follow" id="follow4" hidden><div class="field"><label for="f4_0">What specific behavior influenced your rating?</label><textarea id="f4_0" rows="3"></textarea></div>
+<div class="field"><label for="f4_1">What should you have done differently?</label><textarea id="f4_1" rows="3"></textarea></div>
+</div></fieldset>
+<fieldset><legend><span>06 &nbsp; Adaptability</span>I adjusted my approach based on emerging needs and responses.</legend><div class="options"><label><input type="radio" name="rating5" value="0" autocomplete="off">Consistently Demonstrated</label>
+<label><input type="radio" name="rating5" value="1" autocomplete="off">Inconsistently Demonstrated</label>
+<label><input type="radio" name="rating5" value="2" autocomplete="off">Not Demonstrated</label>
+<label><input type="radio" name="rating5" value="3" autocomplete="off">Not Applicable</label>
+</div><div class="follow" id="follow5" hidden><div class="field"><label for="f5_0">What specific behavior influenced your rating?</label><textarea id="f5_0" rows="3"></textarea></div>
+<div class="field"><label for="f5_1">What should you have done differently?</label><textarea id="f5_1" rows="3"></textarea></div>
+</div></fieldset>
+<fieldset><legend><span>07 &nbsp; Intentionality</span>My questions, activities, and recommendations served a clear purpose.</legend><div class="options"><label><input type="radio" name="rating6" value="0" autocomplete="off">Consistently Demonstrated</label>
+<label><input type="radio" name="rating6" value="1" autocomplete="off">Inconsistently Demonstrated</label>
+<label><input type="radio" name="rating6" value="2" autocomplete="off">Not Demonstrated</label>
+<label><input type="radio" name="rating6" value="3" autocomplete="off">Not Applicable</label>
+</div><div class="follow" id="follow6" hidden><div class="field"><label for="f6_0">What specific behavior influenced your rating?</label><textarea id="f6_0" rows="3"></textarea></div>
+<div class="field"><label for="f6_1">What should you have done differently?</label><textarea id="f6_1" rows="3"></textarea></div>
+</div></fieldset>
+<fieldset><legend><span>08 &nbsp; Student Ownership</span>I created opportunities for students to independently identify solutions and make decisions.</legend><div class="options"><label><input type="radio" name="rating7" value="0" autocomplete="off">Consistently Demonstrated</label>
+<label><input type="radio" name="rating7" value="1" autocomplete="off">Inconsistently Demonstrated</label>
+<label><input type="radio" name="rating7" value="2" autocomplete="off">Not Demonstrated</label>
+<label><input type="radio" name="rating7" value="3" autocomplete="off">Not Applicable</label>
+</div><div class="follow" id="follow7" hidden><div class="field"><label for="f7_0">What specific behavior influenced your rating?</label><textarea id="f7_0" rows="3"></textarea></div>
+<div class="field"><label for="f7_1">What should you have done differently?</label><textarea id="f7_1" rows="3"></textarea></div>
+</div></fieldset>
+<fieldset><legend><span>09 &nbsp; Productive Struggle</span>I allowed students to experience manageable challenges without prematurely intervening.</legend><div class="options"><label><input type="radio" name="rating8" value="0" autocomplete="off">Consistently Demonstrated</label>
+<label><input type="radio" name="rating8" value="1" autocomplete="off">Inconsistently Demonstrated</label>
+<label><input type="radio" name="rating8" value="2" autocomplete="off">Not Demonstrated</label>
+<label><input type="radio" name="rating8" value="3" autocomplete="off">Not Applicable</label>
+</div><div class="follow" id="follow8" hidden><div class="field"><label for="f8_0">What specific behavior influenced your rating?</label><textarea id="f8_0" rows="3"></textarea></div>
+<div class="field"><label for="f8_1">What should you have done differently?</label><textarea id="f8_1" rows="3"></textarea></div>
+</div></fieldset>
+<fieldset><legend><span>10 &nbsp; Coaching Boundaries</span>I remained within the scope of my role as a Peer Navigator.</legend><div class="options"><label><input type="radio" name="rating9" value="0" autocomplete="off">Consistently Demonstrated</label>
+<label><input type="radio" name="rating9" value="1" autocomplete="off">Inconsistently Demonstrated</label>
+<label><input type="radio" name="rating9" value="2" autocomplete="off">Not Demonstrated</label>
+<label><input type="radio" name="rating9" value="3" autocomplete="off">Not Applicable</label>
+</div><div class="follow" id="follow9" hidden><div class="field"><label for="f9_0">What specific behavior influenced your rating?</label><textarea id="f9_0" rows="3"></textarea></div>
+<div class="field"><label for="f9_1">What should you have done differently?</label><textarea id="f9_1" rows="3"></textarea></div>
+</div></fieldset>
+<fieldset><legend><span>11 &nbsp; Engagement</span>I created meaningful opportunities for active participation.</legend><div class="options"><label><input type="radio" name="rating10" value="0" autocomplete="off">Consistently Demonstrated</label>
+<label><input type="radio" name="rating10" value="1" autocomplete="off">Inconsistently Demonstrated</label>
+<label><input type="radio" name="rating10" value="2" autocomplete="off">Not Demonstrated</label>
+<label><input type="radio" name="rating10" value="3" autocomplete="off">Not Applicable</label>
+</div><div class="follow" id="follow10" hidden><div class="field"><label for="f10_0">What specific behavior influenced your rating?</label><textarea id="f10_0" rows="3"></textarea></div>
+<div class="field"><label for="f10_1">What should you have done differently?</label><textarea id="f10_1" rows="3"></textarea></div>
+</div></fieldset>
+<fieldset><legend><span>12 &nbsp; Emotional Awareness</span>I recognized and responded appropriately to emotional or verbal cues.</legend><div class="options"><label><input type="radio" name="rating11" value="0" autocomplete="off">Consistently Demonstrated</label>
+<label><input type="radio" name="rating11" value="1" autocomplete="off">Inconsistently Demonstrated</label>
+<label><input type="radio" name="rating11" value="2" autocomplete="off">Not Demonstrated</label>
+<label><input type="radio" name="rating11" value="3" autocomplete="off">Not Applicable</label>
+</div><div class="follow" id="follow11" hidden><div class="field"><label for="f11_0">What specific behavior influenced your rating?</label><textarea id="f11_0" rows="3"></textarea></div>
+<div class="field"><label for="f11_1">What should you have done differently?</label><textarea id="f11_1" rows="3"></textarea></div>
+</div></fieldset>
+<fieldset><legend><span>13 &nbsp; Checking Understanding</span>I used observable evidence to assess understanding.</legend><div class="options"><label><input type="radio" name="rating12" value="0" autocomplete="off">Consistently Demonstrated</label>
+<label><input type="radio" name="rating12" value="1" autocomplete="off">Inconsistently Demonstrated</label>
+<label><input type="radio" name="rating12" value="2" autocomplete="off">Not Demonstrated</label>
+<label><input type="radio" name="rating12" value="3" autocomplete="off">Not Applicable</label>
+</div><div class="follow" id="follow12" hidden><div class="field"><label for="f12_0">What specific behavior influenced your rating?</label><textarea id="f12_0" rows="3"></textarea></div>
+<div class="field"><label for="f12_1">What should you have done differently?</label><textarea id="f12_1" rows="3"></textarea></div>
+</div></fieldset>
+<fieldset><legend><span>14 &nbsp; Time Management</span>I maintained an appropriate balance between pacing, exploration, and engagement.</legend><div class="options"><label><input type="radio" name="rating13" value="0" autocomplete="off">Consistently Demonstrated</label>
+<label><input type="radio" name="rating13" value="1" autocomplete="off">Inconsistently Demonstrated</label>
+<label><input type="radio" name="rating13" value="2" autocomplete="off">Not Demonstrated</label>
+<label><input type="radio" name="rating13" value="3" autocomplete="off">Not Applicable</label>
+</div><div class="follow" id="follow13" hidden><div class="field"><label for="f13_0">What specific behavior influenced your rating?</label><textarea id="f13_0" rows="3"></textarea></div>
+<div class="field"><label for="f13_1">What should you have done differently?</label><textarea id="f13_1" rows="3"></textarea></div>
+</div></fieldset>
+<fieldset><legend><span>15 &nbsp; Next Steps</span>I supported the identification of meaningful and actionable next steps.</legend><div class="options"><label><input type="radio" name="rating14" value="0" autocomplete="off">Consistently Demonstrated</label>
+<label><input type="radio" name="rating14" value="1" autocomplete="off">Inconsistently Demonstrated</label>
+<label><input type="radio" name="rating14" value="2" autocomplete="off">Not Demonstrated</label>
+<label><input type="radio" name="rating14" value="3" autocomplete="off">Not Applicable</label>
+</div><div class="follow" id="follow14" hidden><div class="field"><label for="f14_0">What specific behavior influenced your rating?</label><textarea id="f14_0" rows="3"></textarea></div>
+<div class="field"><label for="f14_1">What should you have done differently?</label><textarea id="f14_1" rows="3"></textarea></div>
+</div></fieldset>
+</section><section class="card"><h2 class="section-heading">3. Demonstrated Strength</h2><div class="field"><label for="s0">Identify a moment when your coaching approach contributed positively to the interaction.</label><textarea id="s0" rows="3"></textarea></div>
+<div class="field"><label for="s1">What evidence suggests your approach was effective?</label><textarea id="s1" rows="3"></textarea></div>
+<div class="field"><label for="s2">What internal beliefs, values, or strengths might have influenced your actions?</label><textarea id="s2" rows="3"></textarea></div>
+</section><section class="card"><h2 class="section-heading">4. Missed Opportunity</h2><div class="field"><label for="m0">Identify a moment when you could have explored something further, responded differently, or taken a different approach.</label><textarea id="m0" rows="3"></textarea></div>
+<div class="field"><label for="m1">What could you have done differently?</label><textarea id="m1" rows="3"></textarea></div>
+<div class="field"><label for="m2">How might that alternative response have influenced the interaction?</label><textarea id="m2" rows="3"></textarea></div>
+<div class="field"><label for="m3">What internal beliefs, values, or tendencies might have influenced the actions that led to this missed opportunity?</label><textarea id="m3" rows="3"></textarea></div>
+</section></form>
+<footer id="download"><h2>Download Your Self-Evaluation</h2>
+<p>Download a copy at any time. When you’re finished, submit the completed Word document on the corresponding Canvas assignment page.</p>
+<button type="button" id="downloadButton">Download Self-Evaluation (.docx)</button>
+<div id="status" role="status"></div></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const form=$('evaluation');
+const param=new URLSearchParams(location.search).get('evaluation');
+const number=['1','2','3'].includes(param)?param:'1';
+const title='Performance Self-Evaluation '+number;
+$('title').textContent=title;
+document.title=title+' | Self-Awareness';
+const filename='Performance-Self-Evaluation-'+number+'.docx';
+const [intro,behaviors,ratings,follow,strength,miss]=[
+ [
+  "Intern Name",
+  "Date of Interaction",
+  "Interaction Type",
+  "Recording Link",
+  "What was the primary purpose of this interaction?",
+  "What did you initially hope to accomplish?",
+  "What was the actual outcome of the interaction?"
+ ],
+ [
+  [
+   "Active Listening",
+   "I allowed others to finish expressing their thoughts before responding."
+  ],
+  [
+   "Active Listening",
+   "I acknowledged relevant information shared throughout the interaction."
+  ],
+  [
+   "Curiosity",
+   "I asked follow-up questions to deepen my understanding."
+  ],
+  [
+   "Powerful Questions",
+   "I asked questions that encouraged independent thinking and reflection."
+  ],
+  [
+   "Processing Time",
+   "I allowed adequate time for individuals to process and respond."
+  ],
+  [
+   "Adaptability",
+   "I adjusted my approach based on emerging needs and responses."
+  ],
+  [
+   "Intentionality",
+   "My questions, activities, and recommendations served a clear purpose."
+  ],
+  [
+   "Student Ownership",
+   "I created opportunities for students to independently identify solutions and make decisions."
+  ],
+  [
+   "Productive Struggle",
+   "I allowed students to experience manageable challenges without prematurely intervening."
+  ],
+  [
+   "Coaching Boundaries",
+   "I remained within the scope of my role as a Peer Navigator."
+  ],
+  [
+   "Engagement",
+   "I created meaningful opportunities for active participation."
+  ],
+  [
+   "Emotional Awareness",
+   "I recognized and responded appropriately to emotional or verbal cues."
+  ],
+  [
+   "Checking Understanding",
+   "I used observable evidence to assess understanding."
+  ],
+  [
+   "Time Management",
+   "I maintained an appropriate balance between pacing, exploration, and engagement."
+  ],
+  [
+   "Next Steps",
+   "I supported the identification of meaningful and actionable next steps."
+  ]
+ ],
+ [
+  "Consistently Demonstrated",
+  "Inconsistently Demonstrated",
+  "Not Demonstrated",
+  "Not Applicable"
+ ],
+ [
+  "What specific behavior influenced your rating?",
+  "What should you have done differently?"
+ ],
+ [
+  "Identify a moment when your coaching approach contributed positively to the interaction.",
+  "What evidence suggests your approach was effective?",
+  "What internal beliefs, values, or strengths might have influenced your actions?"
+ ],
+ [
+  "Identify a moment when you could have explored something further, responded differently, or taken a different approach.",
+  "What could you have done differently?",
+  "How might that alternative response have influenced the interaction?",
+  "What internal beliefs, values, or tendencies might have influenced the actions that led to this missed opportunity?"
+ ]
+];
+
+function rating(i){return form.elements.namedItem('rating'+i).value}
+function expand(v){return v==='1'||v==='2'}
+function refresh(){
+ let n=0;
+ behaviors.forEach((_,i)=>{
+  const v=rating(i);
+  if(v!=='')n++;
+  $('follow'+i).hidden=!expand(v);
+ });
+ $('progress').textContent=n+' of '+behaviors.length+' behaviors rated';
+ $('bar').value=n;
+}
+function startBlank(){form.reset();refresh();$('status').textContent=''}
+form.addEventListener('submit',e=>e.preventDefault());
+form.addEventListener('change',e=>{if(e.target.type==='radio')refresh()});
+form.addEventListener('input',()=>{$('status').textContent=''});
+startBlank();
+window.addEventListener('pageshow',e=>{if(e.persisted)startBlank()});
+const encoder=new TextEncoder();
+function xmlEscape(value) {
+  return String(value)
+    .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\uFFFE\uFFFF]/g, "")
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&apos;");
+}
+function wordParagraph(text, kind = "body") {
+  const formats = {
+    title: { size: 40, color: "003057", bold: true, before: 0, after: 120, keep: true },
+    subtitle: { size: 22, color: "52657D", bold: false, before: 0, after: 260, keep: true },
+    heading: { size: 28, color: "003057", bold: true, before: 300, after: 140, keep: true },
+    question: { size: 22, color: "003057", bold: true, before: 160, after: 65, keep: true },
+    body: { size: 22, color: "243247", bold: false, before: 0, after: 100, keep: false }
+  };
+  const f = formats[kind];
+  const runs = String(text).split("\t").map((part, i) => `${i ? "<w:tab/>" : ""}<w:t xml:space="preserve">${xmlEscape(part)}</w:t>`).join("");
+  return `<w:p><w:pPr>${f.keep ? "<w:keepNext/>" : ""}<w:spacing w:before="${f.before}" w:after="${f.after}" w:line="290" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/>${f.bold ? "<w:b/>" : ""}<w:color w:val="${f.color}"/><w:sz w:val="${f.size}"/></w:rPr>${runs}</w:r></w:p>`;
+}
+function responseParagraphs(text) {
+  return text.replace(/\r\n?/g, "\n").split("\n").map(line => wordParagraph(line)).join("");
+}
+function crc32(bytes) {
+  let crc = 0xffffffff;
+  for (const byte of bytes) {
+    crc ^= byte;
+    for (let i = 0; i < 8; i++) crc = (crc >>> 1) ^ ((crc & 1) ? 0xedb88320 : 0);
+  }
+  return (crc ^ 0xffffffff) >>> 0;
+}
+function zipStore(files) {
+  const chunks = [], directory = [];
+  let offset = 0, directorySize = 0;
+  for (const [name, content] of Object.entries(files)) {
+    const fileName = encoder.encode(name), bytes = encoder.encode(content), crc = crc32(bytes);
+    const local = new Uint8Array(30 + fileName.length), l = new DataView(local.buffer);
+    l.setUint32(0, 0x04034b50, true); l.setUint16(4, 20, true);
+    l.setUint16(12, 33, true); l.setUint32(14, crc, true);
+    l.setUint32(18, bytes.length, true); l.setUint32(22, bytes.length, true);
+    l.setUint16(26, fileName.length, true); local.set(fileName, 30);
+    chunks.push(local, bytes);
+    const central = new Uint8Array(46 + fileName.length), c = new DataView(central.buffer);
+    c.setUint32(0, 0x02014b50, true); c.setUint16(4, 20, true); c.setUint16(6, 20, true);
+    c.setUint16(14, 33, true); c.setUint32(16, crc, true);
+    c.setUint32(20, bytes.length, true); c.setUint32(24, bytes.length, true);
+    c.setUint16(28, fileName.length, true); c.setUint32(42, offset, true); central.set(fileName, 46);
+    directory.push(central); directorySize += central.length; offset += local.length + bytes.length;
+  }
+  const end = new Uint8Array(22), e = new DataView(end.buffer);
+  e.setUint32(0, 0x06054b50, true); e.setUint16(8, directory.length, true); e.setUint16(10, directory.length, true);
+  e.setUint32(12, directorySize, true); e.setUint32(16, offset, true);
+  return new Blob([...chunks, ...directory, end], { type: "application/vnd.openxmlformats-officedocument.wordprocessingml.document" });
+}
+
+function buildWordDocument(){
+ let body=wordParagraph(title,'title')+wordParagraph('Peer Navigator Development Program | Advanced Level | Self-Awareness','subtitle');
+ const heading=t=>body+=wordParagraph(t,'heading');
+ function write(q,v){body+=wordParagraph(q,'question')+responseParagraphs(v.trim()||'[Not completed]')}
+ function fields(prefix,qs){qs.forEach((q,i)=>write(q,$(prefix+i).value))}
+ heading('1. Interaction Overview');
+ fields('i',intro);
+ heading('2. Coaching Behaviors');
+ behaviors.forEach(([category,desc],i)=>{
+  const value=rating(i);
+  write((i+1)+'. '+category+' — '+desc,ratings[value]||'');
+  if(expand(value))fields('f'+i+'_',follow);
+ });
+ heading('3. Demonstrated Strength');
+ fields('s',strength);
+ heading('4. Missed Opportunity');
+ fields('m',miss);
+ const doc=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="1080" w:right="1080" w:bottom="1080" w:left="1080" w:header="720" w:footer="720" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  return zipStore({
+    "[Content_Types].xml": `<?xml version="1.0" encoding="UTF-8"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`,
+    "_rels/.rels": `<?xml version="1.0" encoding="UTF-8"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`,
+    "word/document.xml": doc
+  });
+}
+
+
+$('downloadButton').addEventListener('click',()=>{
+ try{
+  const url=URL.createObjectURL(buildWordDocument());
+  const link=document.createElement('a');
+  link.href=url;link.download=filename;document.body.appendChild(link);link.click();link.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),60000);
+  $('status').textContent='Download started. Check that '+filename+' is saved before leaving this page.';
+ }catch{
+  $('status').textContent='Unable to create the Word document. Copy your responses before leaving this page.';
+ }
+});
+if(window.parent!==window){
+ let last=0;
+ function resizeIframe(){
+  const height=Math.ceil(document.body.getBoundingClientRect().height)+20;
+  if(height===last)return;
+  last=height;window.parent.postMessage({subject:"lti.frameResize",height},"*");
+ }
+ new ResizeObserver(resizeIframe).observe(document.body);
+ window.addEventListener('load',resizeIframe);resizeIframe();
+}
+</script></body></html>
