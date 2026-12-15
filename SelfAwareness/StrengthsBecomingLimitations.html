@@ -1,0 +1,470 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Strengths Becoming Limitations | Self-Awareness</title><style>
+:root{--navy:#003057;--dark-navy:#00213f;--blue:#0070F0;--lime:#A4D65E;--ink:#243247;--muted:#52647b;--line:#dce4ee;--bg:#f0f5fc;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Arial,Helvetica,sans-serif;overflow-wrap:break-word}
+header{background:linear-gradient(120deg,var(--dark-navy),var(--navy) 65%,#005aaf);color:white;padding:38px 28px;border-bottom:5px solid var(--lime)}
+.header-inner{max-width:1100px;margin:auto}
+.eyebrow{color:var(--lime);font-size:12px;font-weight:bold;letter-spacing:1.6px;text-transform:uppercase;margin:0 0 10px}
+h1{font-size:clamp(28px,4vw,36px);line-height:1.25;margin:0 0 14px}
+header p{color:#e1ecfa;max-width:850px;font-size:17px;margin:0}
+.lesson-badge{display:inline-block;margin-top:20px;padding:6px 14px;border:1px solid rgba(255,255,255,.4);border-radius:30px;background:rgba(255,255,255,.1);font-size:12px;font-weight:bold;letter-spacing:.5px}
+main{max-width:1150px;margin:auto;padding:28px 24px 36px}
+.card{background:white;border:1px solid var(--line);border-radius:15px;padding:28px;margin-bottom:24px;box-shadow:0 4px 14px rgba(0,48,87,.05)}
+h2{color:var(--navy);font-size:23px;line-height:1.3;margin:0 0 18px}
+h3{color:var(--navy);font-size:18px;line-height:1.4;margin:0 0 10px}
+p{margin:0 0 16px}p:last-child{margin-bottom:0}
+.section-heading{display:flex;align-items:center;gap:12px}.section-heading::before{content:"";width:5px;height:25px;border-radius:4px;background:var(--lime);flex-shrink:0}
+.callout{background:#edf5ff;border-left:5px solid var(--blue);border-radius:0 10px 10px 0;padding:20px 22px;margin-top:22px}
+.green-callout{background:#f1f8e8;border-left:5px solid var(--lime);border-radius:0 10px 10px 0;padding:20px 22px;margin-top:22px}
+.callout strong,.green-callout strong{color:var(--navy)}
+.progression{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;list-style:none;margin:24px 0;padding:0}
+.progression li{position:relative;min-width:0;border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:11px;background:#f8fbff;padding:18px}
+.progression li:last-child{background:#f1f8e8;border-top-color:var(--lime)}
+.number{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:var(--navy);color:white;font-weight:bold;margin-bottom:12px}
+.progression li:last-child .number{background:var(--lime);color:var(--dark-navy)}
+.progression p{font-size:15px;line-height:1.6}
+.comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:22px 0}
+.compare-card{min-width:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#f8fbff}
+.compare-card h3{background:#e5edf6;border-bottom:4px solid #b6c7d9;padding:14px 20px;margin:0}
+.compare-card.accent h3{background:var(--navy);color:white;border-bottom-color:var(--lime)}
+.compare-body{padding:20px}.compare-body ul{padding-left:20px;margin:0}.compare-body li{margin-bottom:10px}.compare-body li:last-child{margin-bottom:0}
+.example{border:1px solid var(--line);background:#f8fbff;border-radius:12px;padding:22px;margin:22px 0 0}
+.kicker{color:#0058b8;text-transform:uppercase;font-size:12px;font-weight:bold;letter-spacing:1px;margin-bottom:8px}
+.signs{list-style:none;padding:0;margin:22px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.signs li{border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:9px;background:#f8fbff;padding:16px 18px}
+.signs li:nth-child(even){border-left-color:var(--lime)}.signs strong{display:block;color:var(--navy);margin-bottom:5px}
+.closing{background:linear-gradient(120deg,var(--dark-navy),var(--navy));color:white;border-radius:14px;padding:30px;border-bottom:5px solid var(--lime)}
+.closing h2{color:white}.closing p{color:#e1ecfa}.closing .emphasis{color:var(--lime);font-size:19px;font-weight:bold;margin-top:20px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:0 20px 25px}
+@media(max-width:900px){.progression{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){main{padding:20px 14px}header{padding:30px 22px}.card,.closing{padding:20px}.progression,.comparison,.signs{grid-template-columns:1fr}.callout,.green-callout,.example{padding:16px}}
+
+
+.journal{background:#f8fbff;border:1px solid var(--line);border-radius:12px;padding:23px;margin-top:22px}
+.journal h3{margin-bottom:8px}.journal .kicker{margin-bottom:5px}
+.field{margin-top:19px}label.field-label{display:block;color:var(--navy);font-weight:bold;line-height:1.5;margin-bottom:8px}
+textarea,input[type=text]{font:inherit;color:var(--ink);background:white;border:1px solid #a9bbcf;border-radius:8px;padding:12px;width:100%}textarea{min-height:110px;resize:vertical;display:block}textarea::placeholder,input::placeholder{color:#68788b}
+button{font:inherit;font-weight:bold;cursor:pointer;border-radius:8px;border:1px solid transparent;padding:11px 19px;line-height:1.4}button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #0070F0;outline-offset:3px}
+.primary{background:var(--navy);color:white}.primary:hover:not(:disabled){background:#004b85}.primary:disabled{background:#dce4ee;color:#52647b;border-color:#c8d3df;cursor:not-allowed}
+.values{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0}.value{background:white;border-color:#b9c9da;color:var(--navy);padding:9px 14px;font-size:15px}.value[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:white}.value:disabled{opacity:.65;cursor:not-allowed}.value:hover:not(:disabled){border-color:#0070F0}
+.selection{border:1px solid var(--line);border-left:5px solid var(--lime);border-radius:10px;background:white;padding:17px 20px;margin-top:15px}.selection ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:8px 0 0}.selection li{padding:5px 11px;background:#e8f3d9;border-radius:20px;color:var(--navy);font-weight:bold;font-size:14px}.selection p{margin:0}.small{font-size:14px;color:var(--muted)}
+.belief-row{display:grid;grid-template-columns:minmax(125px,1fr) minmax(0,3fr);gap:14px;align-items:start;margin:14px 0}.belief-row label{padding-top:10px;color:var(--navy);font-weight:bold}.belief-row textarea{min-height:78px}.examples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}.example-tile{background:#f8fbff;border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:10px;padding:16px}.example-tile strong{display:block;color:var(--navy)}.example-tile p{margin:8px 0 0;font-size:15px}.example-tile .small{font-size:12px;letter-spacing:.5px;text-transform:uppercase}
+.save-status,.status{font-size:14px;margin:10px 0 0;color:var(--muted);min-height:1.5em}.status.error,.save-status.error{color:#a12727}.status.success{color:#215f35}.checkline{display:flex;align-items:flex-start;gap:12px;padding:16px;background:#f1f8e8;border:1px solid #c7dfad;border-radius:9px;margin:18px 0;color:var(--navy);font-weight:bold;cursor:pointer}.checkline input{width:20px;height:20px;flex:none;accent-color:var(--navy);margin-top:4px}.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.objective{color:var(--navy);font-weight:bold}.section-heading{align-items:flex-start}.section-heading::before{margin-top:3px}.plain-list{padding-left:22px}.plain-list li{margin-bottom:8px}
+@media(max-width:650px){.journal{padding:16px}.examples,.belief-row{grid-template-columns:1fr}.belief-row{gap:4px}.belief-row label{padding-top:0}.primary{width:100%}}
+html,body{height:auto;min-height:0}a{color:#0058b8}fieldset{min-width:0;margin:16px 0;border:1px solid var(--line);border-radius:12px;padding:16px}legend{font-weight:bold;color:var(--navy);padding:0 6px;max-width:100%}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:12px 0}.pair div{background:#f7faff;padding:14px}.pair div+div{background:#f3f9ed}.pair strong{display:block;color:var(--navy);font-size:14px}
+
+[hidden]{display:none!important}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:12px;margin:16px 0}
+.tile{display:block;text-align:left;background:#f7faff;border:1px solid #afc4dc;color:var(--navy);padding:15px;min-height:62px}
+.tile:hover:not(:disabled){border-color:var(--blue);box-shadow:0 0 0 1px var(--blue)}
+.tile[aria-pressed=true]{background:var(--lime);color:var(--dark-navy);border-color:#537e24}
+.tile[aria-pressed=true] b:before{content:"✓ ";font-weight:bold}
+.tile:disabled{cursor:default;opacity:1;color:var(--navy)}
+.tile span{display:block;font-weight:400;font-size:15px;line-height:1.55;margin-top:8px}
+.tile small{display:block;font-weight:bold;font-size:12px;margin-bottom:4px}
+.tendency{background:#f8fbff;border-color:var(--line);margin:0;font-weight:400}
+.tendency:has(:checked){background:#eff9e3;border-color:#719e36}
+.tendency:focus-within{outline:3px solid var(--blue)}
+#choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+fieldset .comparison{margin:0}
+.example-tile strong{margin-top:4px}
+[hidden]{display:none!important}
+@media(max-width:700px){#choices,.comparison{grid-template-columns:1fr}fieldset{padding:12px}}
+</style></head><body>
+<header><div class="header-inner"><p class="eyebrow">Advanced Level &bull; Self-Awareness</p><h1>Strengths Becoming Limitations</h1><p>Explore how the qualities that help you succeed as a Peer Navigator can sometimes get in the way of what a student needs.</p><span class="lesson-badge">LOOKING BENEATH THE SURFACE &bull; REFLECTION JOURNAL</span></div></header>
+<main><section class="card"><h2 class="section-heading">Before You Begin</h2><p>Approach this journal with curiosity and an open mind. Give yourself room to notice patterns without judging them. You might discover something new about a quality you’ve always valued in yourself.</p>
+<div class="callout"><strong>Finishing in more than one session?</strong> This journal saves responses in this browser when local storage is available. Return on the same device and browser. Clearing site data, cookies or cache may remove your work. Before leaving, <a href="#downloadTitle">download a Word copy</a> as a backup. You can download again after you finish.</div><p id="storage" class="status" role="status"></p></section>
+<section class="card lesson" id="part1"><h2 class="section-heading">1. Understanding the Dual Nature of Strengths</h2>
+<p>Sometimes, our greatest opportunities for development exist within the very qualities we are most proud of.</p>
+<p>Think about the characteristics that have contributed to your success as a Peer Navigator. Perhaps you are naturally empathetic, exceptionally organized, knowledgeable, encouraging, or particularly skilled at solving problems. These qualities likely contribute to your ability to support students effectively.</p>
+<p>When a strength works well for us, we may begin relying on it automatically. Even a familiar strength can become a limitation when we overuse it or overlook what a particular situation calls for.</p>
+<h3 id="pickTitle" tabindex="-1">Identifying Your Strengths</h3>
+<p id="directions">Select the five strengths that contribute most to your effectiveness as a Peer Navigator. Select a card again to remove it. Choose <strong>Submit Strengths</strong> to reveal the potential blind spots.</p>
+<div class="grid" id="cards" role="group" aria-labelledby="pickTitle"><button type="button" class="tile" id="s0" aria-pressed="false"><b>Empathy</b><span id="blind0" hidden><small>Potential blind spot</small>Avoiding challenging conversations because you don’t want to make someone uncomfortable.</span></button>
+<button type="button" class="tile" id="s1" aria-pressed="false"><b>Confidence</b><span id="blind1" hidden><small>Potential blind spot</small>Assuming your approach is the best approach.</span></button>
+<button type="button" class="tile" id="s2" aria-pressed="false"><b>Efficiency</b><span id="blind2" hidden><small>Potential blind spot</small>Moving through conversations too quickly.</span></button>
+<button type="button" class="tile" id="s3" aria-pressed="false"><b>Helpfulness</b><span id="blind3" hidden><small>Potential blind spot</small>Doing too much of the thinking for students.</span></button>
+<button type="button" class="tile" id="s4" aria-pressed="false"><b>Organization</b><span id="blind4" hidden><small>Potential blind spot</small>Becoming overly attached to your session plan.</span></button>
+<button type="button" class="tile" id="s5" aria-pressed="false"><b>Adaptability</b><span id="blind5" hidden><small>Potential blind spot</small>Allowing conversations to lose focus or direction.</span></button>
+<button type="button" class="tile" id="s6" aria-pressed="false"><b>Positivity</b><span id="blind6" hidden><small>Potential blind spot</small>Overlooking or minimizing a student’s frustration.</span></button>
+<button type="button" class="tile" id="s7" aria-pressed="false"><b>Content knowledge</b><span id="blind7" hidden><small>Potential blind spot</small>Unintentionally transitioning from coaching into teaching.</span></button>
+<button type="button" class="tile" id="s8" aria-pressed="false"><b>Patience</b><span id="blind8" hidden><small>Potential blind spot</small>Allowing students to remain stagnant without appropriately challenging them.</span></button>
+<button type="button" class="tile" id="s9" aria-pressed="false"><b>Accountability</b><span id="blind9" hidden><small>Potential blind spot</small>Becoming overly focused on commitments without exploring barriers.</span></button>
+<button type="button" class="tile" id="s10" aria-pressed="false"><b>Thoroughness</b><span id="blind10" hidden><small>Potential blind spot</small>Overwhelming students with information or resources.</span></button>
+<button type="button" class="tile" id="s11" aria-pressed="false"><b>Independence</b><span id="blind11" hidden><small>Potential blind spot</small>Hesitating to seek support or collaborate with others.</span></button>
+<button type="button" class="tile" id="s12" aria-pressed="false"><b>Initiative</b><span id="blind12" hidden><small>Potential blind spot</small>Taking ownership of responsibilities or decisions that belong to someone else.</span></button>
+<button type="button" class="tile" id="s13" aria-pressed="false"><b>Attention to detail</b><span id="blind13" hidden><small>Potential blind spot</small>Becoming so focused on individual details that you lose sight of the larger goal.</span></button>
+<button type="button" class="tile" id="s14" aria-pressed="false"><b>Creativity</b><span id="blind14" hidden><small>Potential blind spot</small>Introducing unnecessary complexity into otherwise simple situations.</span></button>
+<button type="button" class="tile" id="s15" aria-pressed="false"><b>Dependability</b><span id="blind15" hidden><small>Potential blind spot</small>Overcommitting yourself or struggling to establish boundaries.</span></button>
+<button type="button" class="tile" id="s16" aria-pressed="false"><b>Relatability</b><span id="blind16" hidden><small>Potential blind spot</small>Assuming your personal experiences accurately represent a student’s experience.</span></button>
+<button type="button" class="tile" id="s17" aria-pressed="false"><b>Communication</b><span id="blind17" hidden><small>Potential blind spot</small>Dominating conversations because you are comfortable expressing yourself.</span></button>
+<button type="button" class="tile" id="s18" aria-pressed="false"><b>Problem-solving</b><span id="blind18" hidden><small>Potential blind spot</small>Moving toward solutions before fully understanding the problem.</span></button>
+<button type="button" class="tile" id="s19" aria-pressed="false"><b>Resilience</b><span id="blind19" hidden><small>Potential blind spot</small>Underestimating how challenging an experience may be for someone else.</span></button>
+<button type="button" class="tile" id="s20" aria-pressed="false"><b>High personal standards</b><span id="blind20" hidden><small>Potential blind spot</small>Expecting others to demonstrate the same level of performance or commitment.</span></button>
+<button type="button" class="tile" id="s21" aria-pressed="false"><b>Self-awareness</b><span id="blind21" hidden><small>Potential blind spot</small>Overanalyzing your performance or becoming excessively self-critical.</span></button>
+</div><div class="actions"><button type="button" id="submit" class="primary" disabled>Submit Strengths</button><span id="count" class="objective" role="status"></span></div>
+<div class="green-callout" hidden id="insight">Your five strengths are highlighted in lime green. Consider each blind spot a possibility to explore. Which ones fit your experience, and which ones don’t?</div><div class="journal"><h3>Reflect on Your Experience</h3><div class="field"><label class="field-label" for="q0">What experiences or feedback have contributed to your perception of these qualities as strengths?</label><textarea id="q0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="q1">Which of these strengths do you rely on most frequently?</label><textarea id="q1" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="q2">Were there any potential blind spots that surprised you?</label><textarea id="q2" rows="3"></textarea></div>
+</div></section><section class="card lesson" id="part2"><h2 class="section-heading">2. When Strengths Become Part of Our Identity</h2>
+<p>Over time, our strengths can become closely connected to how we perceive ourselves and how we want others to perceive us.</p>
+<p>Someone who takes pride in being dependable may struggle to decline additional responsibilities. Someone who identifies as knowledgeable may feel uncomfortable acknowledging uncertainty. Someone who considers themselves compassionate may struggle to hold others accountable when doing so creates discomfort.</p>
+<p>When a strength becomes closely connected to our identity, adjusting how we use that strength can feel like compromising a part of who we are. That can make it difficult to hear feedback about a quality we value.</p><div class="journal"><h3>Completing the Thought</h3><p>Finish each sentence with your first honest reaction. What comes to mind before you have time to edit your answer?</p><div class="field"><label class="field-label" for="q3">I take pride in being someone who…</label><textarea id="q3" rows="2"></textarea></div>
+<div class="field"><label class="field-label" for="q4">I want my coworkers to see me as someone who…</label><textarea id="q4" rows="2"></textarea></div>
+<div class="field"><label class="field-label" for="q5">I want my direct leader to see me as someone who…</label><textarea id="q5" rows="2"></textarea></div>
+<div class="field"><label class="field-label" for="q6">I want students to remember me as someone who…</label><textarea id="q6" rows="2"></textarea></div>
+<div class="field"><label class="field-label" for="q7">I would feel disappointed in myself if…</label><textarea id="q7" rows="2"></textarea></div>
+<div class="field"><label class="field-label" for="q8">I would struggle to receive feedback suggesting that I am…</label><textarea id="q8" rows="2"></textarea></div>
+</div><div class="journal"><h3>Reflect on Your Experience</h3><div class="field"><label class="field-label" for="q9">What connections do you notice between your strengths and how you want others to perceive you?</label><textarea id="q9" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="q10">Are there certain qualities you feel pressure to consistently demonstrate?</label><textarea id="q10" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="q11">How might that pressure influence your decisions or behaviors?</label><textarea id="q11" rows="3"></textarea></div>
+</div></section><section class="card lesson" id="part3"><h2 class="section-heading">3. Exploring Your Personal Blind Spots</h2>
+<p>Think about a time you felt especially helpful. What did you do? What did the student have an opportunity to do for themselves? Looking at both sides of an interaction can help you recognize patterns you’ve always seen as positive.</p>
+<h3>Recognizing Your Tendencies</h3><p>Select all statements that resonate with you. Each selection will appear under <strong>Exploring the Connection</strong> below.</p><div id="choices"><label class="checkline tendency"><input type="checkbox" id="t0"><span>I feel uncomfortable ending an appointment without providing a solution.</span></label>
+<label class="checkline tendency"><input type="checkbox" id="t1"><span>I sometimes feel responsible for a student’s success.</span></label>
+<label class="checkline tendency"><input type="checkbox" id="t2"><span>I find it difficult to watch someone struggle when I know how to help.</span></label>
+<label class="checkline tendency"><input type="checkbox" id="t3"><span>I become frustrated when others do not demonstrate the same level of commitment I do.</span></label>
+<label class="checkline tendency"><input type="checkbox" id="t4"><span>I sometimes continue explaining something after a student has indicated they understand.</span></label>
+<label class="checkline tendency"><input type="checkbox" id="t5"><span>I feel more accomplished when I can visibly demonstrate my contribution.</span></label>
+<label class="checkline tendency"><input type="checkbox" id="t6"><span>I struggle to abandon something I spent significant time preparing.</span></label>
+<label class="checkline tendency"><input type="checkbox" id="t7"><span>I sometimes assume that what worked for me will work for someone else.</span></label>
+<label class="checkline tendency"><input type="checkbox" id="t8"><span>I feel uncomfortable allowing someone to leave an interaction disappointed.</span></label>
+<label class="checkline tendency"><input type="checkbox" id="t9"><span>I sometimes offer reassurance before fully exploring someone’s concerns.</span></label>
+<label class="checkline tendency"><input type="checkbox" id="t10"><span>I have difficulty declining opportunities to help others.</span></label>
+<label class="checkline tendency"><input type="checkbox" id="t11"><span>I feel pressure to demonstrate my knowledge or capabilities.</span></label>
+<label class="checkline tendency"><input type="checkbox" id="t12"><span>I sometimes interpret a student’s lack of progress as a reflection of my effectiveness.</span></label>
+<label class="checkline tendency"><input type="checkbox" id="t13"><span>I find myself taking on more responsibility when others are struggling.</span></label>
+<label class="checkline tendency"><input type="checkbox" id="t14"><span>I occasionally focus more on completing an activity than understanding what the student is gaining from it.</span></label>
+</div><div class="field"><label class="field-label" for="other">Other tendency (optional)</label><input type="text" id="other" placeholder="Describe another pattern you’ve noticed"></div>
+<div class="journal"><h3>Exploring the Connection</h3><p id="notice" role="status"></p><fieldset id="connection0" hidden><legend id="legend0">I feel uncomfortable ending an appointment without providing a solution.</legend><div class="comparison"><div class="field"><label class="field-label" for="a0_0">What strength might be contributing to this behavior?</label><textarea id="a0_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="a0_1">What could be the unintentional impact of this behavior?</label><textarea id="a0_1" rows="3"></textarea></div>
+</div></fieldset><fieldset id="connection1" hidden><legend id="legend1">I sometimes feel responsible for a student’s success.</legend><div class="comparison"><div class="field"><label class="field-label" for="a1_0">What strength might be contributing to this behavior?</label><textarea id="a1_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="a1_1">What could be the unintentional impact of this behavior?</label><textarea id="a1_1" rows="3"></textarea></div>
+</div></fieldset><fieldset id="connection2" hidden><legend id="legend2">I find it difficult to watch someone struggle when I know how to help.</legend><div class="comparison"><div class="field"><label class="field-label" for="a2_0">What strength might be contributing to this behavior?</label><textarea id="a2_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="a2_1">What could be the unintentional impact of this behavior?</label><textarea id="a2_1" rows="3"></textarea></div>
+</div></fieldset><fieldset id="connection3" hidden><legend id="legend3">I become frustrated when others do not demonstrate the same level of commitment I do.</legend><div class="comparison"><div class="field"><label class="field-label" for="a3_0">What strength might be contributing to this behavior?</label><textarea id="a3_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="a3_1">What could be the unintentional impact of this behavior?</label><textarea id="a3_1" rows="3"></textarea></div>
+</div></fieldset><fieldset id="connection4" hidden><legend id="legend4">I sometimes continue explaining something after a student has indicated they understand.</legend><div class="comparison"><div class="field"><label class="field-label" for="a4_0">What strength might be contributing to this behavior?</label><textarea id="a4_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="a4_1">What could be the unintentional impact of this behavior?</label><textarea id="a4_1" rows="3"></textarea></div>
+</div></fieldset><fieldset id="connection5" hidden><legend id="legend5">I feel more accomplished when I can visibly demonstrate my contribution.</legend><div class="comparison"><div class="field"><label class="field-label" for="a5_0">What strength might be contributing to this behavior?</label><textarea id="a5_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="a5_1">What could be the unintentional impact of this behavior?</label><textarea id="a5_1" rows="3"></textarea></div>
+</div></fieldset><fieldset id="connection6" hidden><legend id="legend6">I struggle to abandon something I spent significant time preparing.</legend><div class="comparison"><div class="field"><label class="field-label" for="a6_0">What strength might be contributing to this behavior?</label><textarea id="a6_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="a6_1">What could be the unintentional impact of this behavior?</label><textarea id="a6_1" rows="3"></textarea></div>
+</div></fieldset><fieldset id="connection7" hidden><legend id="legend7">I sometimes assume that what worked for me will work for someone else.</legend><div class="comparison"><div class="field"><label class="field-label" for="a7_0">What strength might be contributing to this behavior?</label><textarea id="a7_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="a7_1">What could be the unintentional impact of this behavior?</label><textarea id="a7_1" rows="3"></textarea></div>
+</div></fieldset><fieldset id="connection8" hidden><legend id="legend8">I feel uncomfortable allowing someone to leave an interaction disappointed.</legend><div class="comparison"><div class="field"><label class="field-label" for="a8_0">What strength might be contributing to this behavior?</label><textarea id="a8_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="a8_1">What could be the unintentional impact of this behavior?</label><textarea id="a8_1" rows="3"></textarea></div>
+</div></fieldset><fieldset id="connection9" hidden><legend id="legend9">I sometimes offer reassurance before fully exploring someone’s concerns.</legend><div class="comparison"><div class="field"><label class="field-label" for="a9_0">What strength might be contributing to this behavior?</label><textarea id="a9_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="a9_1">What could be the unintentional impact of this behavior?</label><textarea id="a9_1" rows="3"></textarea></div>
+</div></fieldset><fieldset id="connection10" hidden><legend id="legend10">I have difficulty declining opportunities to help others.</legend><div class="comparison"><div class="field"><label class="field-label" for="a10_0">What strength might be contributing to this behavior?</label><textarea id="a10_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="a10_1">What could be the unintentional impact of this behavior?</label><textarea id="a10_1" rows="3"></textarea></div>
+</div></fieldset><fieldset id="connection11" hidden><legend id="legend11">I feel pressure to demonstrate my knowledge or capabilities.</legend><div class="comparison"><div class="field"><label class="field-label" for="a11_0">What strength might be contributing to this behavior?</label><textarea id="a11_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="a11_1">What could be the unintentional impact of this behavior?</label><textarea id="a11_1" rows="3"></textarea></div>
+</div></fieldset><fieldset id="connection12" hidden><legend id="legend12">I sometimes interpret a student’s lack of progress as a reflection of my effectiveness.</legend><div class="comparison"><div class="field"><label class="field-label" for="a12_0">What strength might be contributing to this behavior?</label><textarea id="a12_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="a12_1">What could be the unintentional impact of this behavior?</label><textarea id="a12_1" rows="3"></textarea></div>
+</div></fieldset><fieldset id="connection13" hidden><legend id="legend13">I find myself taking on more responsibility when others are struggling.</legend><div class="comparison"><div class="field"><label class="field-label" for="a13_0">What strength might be contributing to this behavior?</label><textarea id="a13_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="a13_1">What could be the unintentional impact of this behavior?</label><textarea id="a13_1" rows="3"></textarea></div>
+</div></fieldset><fieldset id="connection14" hidden><legend id="legend14">I occasionally focus more on completing an activity than understanding what the student is gaining from it.</legend><div class="comparison"><div class="field"><label class="field-label" for="a14_0">What strength might be contributing to this behavior?</label><textarea id="a14_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="a14_1">What could be the unintentional impact of this behavior?</label><textarea id="a14_1" rows="3"></textarea></div>
+</div></fieldset><fieldset id="connection15" hidden><legend id="legend15">Other</legend><div class="comparison"><div class="field"><label class="field-label" for="a15_0">What strength might be contributing to this behavior?</label><textarea id="a15_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="a15_1">What could be the unintentional impact of this behavior?</label><textarea id="a15_1" rows="3"></textarea></div>
+</div></fieldset></div></section><section class="card lesson" id="part4"><h2 class="section-heading">4. Developing Complementary Strengths</h2>
+<p>You don’t need to become less empathetic, less helpful, less knowledgeable, or less enthusiastic. Sometimes the most effective way to manage a strength is to develop a complementary one.</p>
+<div class="examples"><div class="example-tile"><span class="small">Existing strength</span><strong>Empathy</strong><p class="small">Complementary strength</p><strong>Accountability</strong><p>“That sounds like a difficult week. What commitment feels realistic for you now?”</p></div><div class="example-tile"><span class="small">Existing strength</span><strong>Helpfulness</strong><p class="small">Complementary strength</p><strong>Restraint</strong><p>When a student pauses, give them time to try the next step. Ask what they’ve considered before offering a hint.</p></div><div class="example-tile"><span class="small">Existing strength</span><strong>Positivity</strong><p class="small">Complementary strength</p><strong>Emotional validation</strong><p>“I hear how disappointing that result was after all the time you put in.” Pause and listen before offering encouragement.</p></div></div><h3>Balancing My Strengths</h3><p>Choose two of your five strengths to explore in more depth. Select a strength again to change your choice.</p><a href="#pickTitle" id="return">Select and submit five strengths in Section 1.</a><div class="grid" id="focusGrid"><button class="tile" id="f0" type="button" aria-pressed="false" hidden><b>Empathy</b></button>
+<button class="tile" id="f1" type="button" aria-pressed="false" hidden><b>Confidence</b></button>
+<button class="tile" id="f2" type="button" aria-pressed="false" hidden><b>Efficiency</b></button>
+<button class="tile" id="f3" type="button" aria-pressed="false" hidden><b>Helpfulness</b></button>
+<button class="tile" id="f4" type="button" aria-pressed="false" hidden><b>Organization</b></button>
+<button class="tile" id="f5" type="button" aria-pressed="false" hidden><b>Adaptability</b></button>
+<button class="tile" id="f6" type="button" aria-pressed="false" hidden><b>Positivity</b></button>
+<button class="tile" id="f7" type="button" aria-pressed="false" hidden><b>Content knowledge</b></button>
+<button class="tile" id="f8" type="button" aria-pressed="false" hidden><b>Patience</b></button>
+<button class="tile" id="f9" type="button" aria-pressed="false" hidden><b>Accountability</b></button>
+<button class="tile" id="f10" type="button" aria-pressed="false" hidden><b>Thoroughness</b></button>
+<button class="tile" id="f11" type="button" aria-pressed="false" hidden><b>Independence</b></button>
+<button class="tile" id="f12" type="button" aria-pressed="false" hidden><b>Initiative</b></button>
+<button class="tile" id="f13" type="button" aria-pressed="false" hidden><b>Attention to detail</b></button>
+<button class="tile" id="f14" type="button" aria-pressed="false" hidden><b>Creativity</b></button>
+<button class="tile" id="f15" type="button" aria-pressed="false" hidden><b>Dependability</b></button>
+<button class="tile" id="f16" type="button" aria-pressed="false" hidden><b>Relatability</b></button>
+<button class="tile" id="f17" type="button" aria-pressed="false" hidden><b>Communication</b></button>
+<button class="tile" id="f18" type="button" aria-pressed="false" hidden><b>Problem-solving</b></button>
+<button class="tile" id="f19" type="button" aria-pressed="false" hidden><b>Resilience</b></button>
+<button class="tile" id="f20" type="button" aria-pressed="false" hidden><b>High personal standards</b></button>
+<button class="tile" id="f21" type="button" aria-pressed="false" hidden><b>Self-awareness</b></button>
+</div><p id="focusCount" class="objective" role="status"></p><fieldset hidden id="balance0"><legend>Empathy</legend><div class="comparison"><div class="field"><label class="field-label" for="d0_0">How does this strength contribute to my effectiveness?</label><textarea id="d0_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d0_1">How might this strength become a limitation?</label><textarea id="d0_1" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d0_2">What complementary strength could I develop?</label><textarea id="d0_2" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d0_3">What might demonstrating both strengths at the same time look like?</label><textarea id="d0_3" rows="3"></textarea></div>
+</div></fieldset><fieldset hidden id="balance1"><legend>Confidence</legend><div class="comparison"><div class="field"><label class="field-label" for="d1_0">How does this strength contribute to my effectiveness?</label><textarea id="d1_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d1_1">How might this strength become a limitation?</label><textarea id="d1_1" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d1_2">What complementary strength could I develop?</label><textarea id="d1_2" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d1_3">What might demonstrating both strengths at the same time look like?</label><textarea id="d1_3" rows="3"></textarea></div>
+</div></fieldset><fieldset hidden id="balance2"><legend>Efficiency</legend><div class="comparison"><div class="field"><label class="field-label" for="d2_0">How does this strength contribute to my effectiveness?</label><textarea id="d2_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d2_1">How might this strength become a limitation?</label><textarea id="d2_1" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d2_2">What complementary strength could I develop?</label><textarea id="d2_2" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d2_3">What might demonstrating both strengths at the same time look like?</label><textarea id="d2_3" rows="3"></textarea></div>
+</div></fieldset><fieldset hidden id="balance3"><legend>Helpfulness</legend><div class="comparison"><div class="field"><label class="field-label" for="d3_0">How does this strength contribute to my effectiveness?</label><textarea id="d3_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d3_1">How might this strength become a limitation?</label><textarea id="d3_1" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d3_2">What complementary strength could I develop?</label><textarea id="d3_2" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d3_3">What might demonstrating both strengths at the same time look like?</label><textarea id="d3_3" rows="3"></textarea></div>
+</div></fieldset><fieldset hidden id="balance4"><legend>Organization</legend><div class="comparison"><div class="field"><label class="field-label" for="d4_0">How does this strength contribute to my effectiveness?</label><textarea id="d4_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d4_1">How might this strength become a limitation?</label><textarea id="d4_1" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d4_2">What complementary strength could I develop?</label><textarea id="d4_2" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d4_3">What might demonstrating both strengths at the same time look like?</label><textarea id="d4_3" rows="3"></textarea></div>
+</div></fieldset><fieldset hidden id="balance5"><legend>Adaptability</legend><div class="comparison"><div class="field"><label class="field-label" for="d5_0">How does this strength contribute to my effectiveness?</label><textarea id="d5_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d5_1">How might this strength become a limitation?</label><textarea id="d5_1" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d5_2">What complementary strength could I develop?</label><textarea id="d5_2" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d5_3">What might demonstrating both strengths at the same time look like?</label><textarea id="d5_3" rows="3"></textarea></div>
+</div></fieldset><fieldset hidden id="balance6"><legend>Positivity</legend><div class="comparison"><div class="field"><label class="field-label" for="d6_0">How does this strength contribute to my effectiveness?</label><textarea id="d6_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d6_1">How might this strength become a limitation?</label><textarea id="d6_1" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d6_2">What complementary strength could I develop?</label><textarea id="d6_2" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d6_3">What might demonstrating both strengths at the same time look like?</label><textarea id="d6_3" rows="3"></textarea></div>
+</div></fieldset><fieldset hidden id="balance7"><legend>Content knowledge</legend><div class="comparison"><div class="field"><label class="field-label" for="d7_0">How does this strength contribute to my effectiveness?</label><textarea id="d7_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d7_1">How might this strength become a limitation?</label><textarea id="d7_1" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d7_2">What complementary strength could I develop?</label><textarea id="d7_2" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d7_3">What might demonstrating both strengths at the same time look like?</label><textarea id="d7_3" rows="3"></textarea></div>
+</div></fieldset><fieldset hidden id="balance8"><legend>Patience</legend><div class="comparison"><div class="field"><label class="field-label" for="d8_0">How does this strength contribute to my effectiveness?</label><textarea id="d8_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d8_1">How might this strength become a limitation?</label><textarea id="d8_1" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d8_2">What complementary strength could I develop?</label><textarea id="d8_2" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d8_3">What might demonstrating both strengths at the same time look like?</label><textarea id="d8_3" rows="3"></textarea></div>
+</div></fieldset><fieldset hidden id="balance9"><legend>Accountability</legend><div class="comparison"><div class="field"><label class="field-label" for="d9_0">How does this strength contribute to my effectiveness?</label><textarea id="d9_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d9_1">How might this strength become a limitation?</label><textarea id="d9_1" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d9_2">What complementary strength could I develop?</label><textarea id="d9_2" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d9_3">What might demonstrating both strengths at the same time look like?</label><textarea id="d9_3" rows="3"></textarea></div>
+</div></fieldset><fieldset hidden id="balance10"><legend>Thoroughness</legend><div class="comparison"><div class="field"><label class="field-label" for="d10_0">How does this strength contribute to my effectiveness?</label><textarea id="d10_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d10_1">How might this strength become a limitation?</label><textarea id="d10_1" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d10_2">What complementary strength could I develop?</label><textarea id="d10_2" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d10_3">What might demonstrating both strengths at the same time look like?</label><textarea id="d10_3" rows="3"></textarea></div>
+</div></fieldset><fieldset hidden id="balance11"><legend>Independence</legend><div class="comparison"><div class="field"><label class="field-label" for="d11_0">How does this strength contribute to my effectiveness?</label><textarea id="d11_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d11_1">How might this strength become a limitation?</label><textarea id="d11_1" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d11_2">What complementary strength could I develop?</label><textarea id="d11_2" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d11_3">What might demonstrating both strengths at the same time look like?</label><textarea id="d11_3" rows="3"></textarea></div>
+</div></fieldset><fieldset hidden id="balance12"><legend>Initiative</legend><div class="comparison"><div class="field"><label class="field-label" for="d12_0">How does this strength contribute to my effectiveness?</label><textarea id="d12_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d12_1">How might this strength become a limitation?</label><textarea id="d12_1" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d12_2">What complementary strength could I develop?</label><textarea id="d12_2" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d12_3">What might demonstrating both strengths at the same time look like?</label><textarea id="d12_3" rows="3"></textarea></div>
+</div></fieldset><fieldset hidden id="balance13"><legend>Attention to detail</legend><div class="comparison"><div class="field"><label class="field-label" for="d13_0">How does this strength contribute to my effectiveness?</label><textarea id="d13_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d13_1">How might this strength become a limitation?</label><textarea id="d13_1" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d13_2">What complementary strength could I develop?</label><textarea id="d13_2" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d13_3">What might demonstrating both strengths at the same time look like?</label><textarea id="d13_3" rows="3"></textarea></div>
+</div></fieldset><fieldset hidden id="balance14"><legend>Creativity</legend><div class="comparison"><div class="field"><label class="field-label" for="d14_0">How does this strength contribute to my effectiveness?</label><textarea id="d14_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d14_1">How might this strength become a limitation?</label><textarea id="d14_1" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d14_2">What complementary strength could I develop?</label><textarea id="d14_2" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d14_3">What might demonstrating both strengths at the same time look like?</label><textarea id="d14_3" rows="3"></textarea></div>
+</div></fieldset><fieldset hidden id="balance15"><legend>Dependability</legend><div class="comparison"><div class="field"><label class="field-label" for="d15_0">How does this strength contribute to my effectiveness?</label><textarea id="d15_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d15_1">How might this strength become a limitation?</label><textarea id="d15_1" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d15_2">What complementary strength could I develop?</label><textarea id="d15_2" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d15_3">What might demonstrating both strengths at the same time look like?</label><textarea id="d15_3" rows="3"></textarea></div>
+</div></fieldset><fieldset hidden id="balance16"><legend>Relatability</legend><div class="comparison"><div class="field"><label class="field-label" for="d16_0">How does this strength contribute to my effectiveness?</label><textarea id="d16_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d16_1">How might this strength become a limitation?</label><textarea id="d16_1" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d16_2">What complementary strength could I develop?</label><textarea id="d16_2" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d16_3">What might demonstrating both strengths at the same time look like?</label><textarea id="d16_3" rows="3"></textarea></div>
+</div></fieldset><fieldset hidden id="balance17"><legend>Communication</legend><div class="comparison"><div class="field"><label class="field-label" for="d17_0">How does this strength contribute to my effectiveness?</label><textarea id="d17_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d17_1">How might this strength become a limitation?</label><textarea id="d17_1" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d17_2">What complementary strength could I develop?</label><textarea id="d17_2" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d17_3">What might demonstrating both strengths at the same time look like?</label><textarea id="d17_3" rows="3"></textarea></div>
+</div></fieldset><fieldset hidden id="balance18"><legend>Problem-solving</legend><div class="comparison"><div class="field"><label class="field-label" for="d18_0">How does this strength contribute to my effectiveness?</label><textarea id="d18_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d18_1">How might this strength become a limitation?</label><textarea id="d18_1" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d18_2">What complementary strength could I develop?</label><textarea id="d18_2" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d18_3">What might demonstrating both strengths at the same time look like?</label><textarea id="d18_3" rows="3"></textarea></div>
+</div></fieldset><fieldset hidden id="balance19"><legend>Resilience</legend><div class="comparison"><div class="field"><label class="field-label" for="d19_0">How does this strength contribute to my effectiveness?</label><textarea id="d19_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d19_1">How might this strength become a limitation?</label><textarea id="d19_1" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d19_2">What complementary strength could I develop?</label><textarea id="d19_2" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d19_3">What might demonstrating both strengths at the same time look like?</label><textarea id="d19_3" rows="3"></textarea></div>
+</div></fieldset><fieldset hidden id="balance20"><legend>High personal standards</legend><div class="comparison"><div class="field"><label class="field-label" for="d20_0">How does this strength contribute to my effectiveness?</label><textarea id="d20_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d20_1">How might this strength become a limitation?</label><textarea id="d20_1" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d20_2">What complementary strength could I develop?</label><textarea id="d20_2" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d20_3">What might demonstrating both strengths at the same time look like?</label><textarea id="d20_3" rows="3"></textarea></div>
+</div></fieldset><fieldset hidden id="balance21"><legend>Self-awareness</legend><div class="comparison"><div class="field"><label class="field-label" for="d21_0">How does this strength contribute to my effectiveness?</label><textarea id="d21_0" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d21_1">How might this strength become a limitation?</label><textarea id="d21_1" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d21_2">What complementary strength could I develop?</label><textarea id="d21_2" rows="3"></textarea></div>
+<div class="field"><label class="field-label" for="d21_3">What might demonstrating both strengths at the same time look like?</label><textarea id="d21_3" rows="3"></textarea></div>
+</div></fieldset></section><section class="card" aria-labelledby="downloadTitle"><h2 id="downloadTitle" class="section-heading">Download Your Reflection Journal</h2><p>Download your selected strengths, tendencies, and written reflections as a Word document. You can download a copy at any point, even if you have not completed the journal.</p><p>When you have completed your reflections, download your final Word document and submit it on the next page in Canvas. Then return here to request your reflection meeting.</p><div class="actions"><button type="button" id="downloadButton" class="primary">Download Reflection Journal (.docx)</button></div><p id="downloadStatus" class="status" role="status" aria-live="polite"></p></section><section class="card" aria-labelledby="requestTitle"><h2 id="requestTitle" class="section-heading">Request a Reflection Meeting</h2><p>After completing and submitting your reflection journal on the next page, return here to request a reflection meeting with a member of the Development Program team.</p><form id="requestForm"><div class="field"><label class="field-label" for="internName">Full Name</label><input id="internName" type="text" autocomplete="name" maxlength="150" required placeholder="Enter your full name"></div><label class="checkline"><input type="checkbox" id="submittedCheck" required><span>I have submitted my completed Strengths Becoming Limitations reflection journal on the next page in Canvas.</span></label><button class="primary" id="requestButton" type="submit" disabled>Request Reflection Meeting</button><p class="small" style="margin-top:12px">Confirm your submission above to enable the request button. This request sends your name and meeting request only, not your written reflections.</p><p id="requestStatus" class="status" role="status" aria-live="polite"></p></form></section>
+</main><script>
+const WEBHOOK_URL = "https://strengthsbecominglimitations.breanna-evenson.workers.dev/";
+const $=id=>document.getElementById(id), all=s=>Array.from(document.querySelectorAll(s));
+const state={confirmed:false}, key='wgu.selfAwareness.strengths.v1';
+let sending=false,sent=false;
+function syncRequest(){ $("submittedCheck").checked=state.confirmed; $("requestButton").disabled=!state.confirmed||sending||sent; }
+
+const [strengths,tendencies,questions,connections,balanceQuestions,titles]=[[["Empathy", "Avoiding challenging conversations because you don’t want to make someone uncomfortable."], ["Confidence", "Assuming your approach is the best approach."], ["Efficiency", "Moving through conversations too quickly."], ["Helpfulness", "Doing too much of the thinking for students."], ["Organization", "Becoming overly attached to your session plan."], ["Adaptability", "Allowing conversations to lose focus or direction."], ["Positivity", "Overlooking or minimizing a student’s frustration."], ["Content knowledge", "Unintentionally transitioning from coaching into teaching."], ["Patience", "Allowing students to remain stagnant without appropriately challenging them."], ["Accountability", "Becoming overly focused on commitments without exploring barriers."], ["Thoroughness", "Overwhelming students with information or resources."], ["Independence", "Hesitating to seek support or collaborate with others."], ["Initiative", "Taking ownership of responsibilities or decisions that belong to someone else."], ["Attention to detail", "Becoming so focused on individual details that you lose sight of the larger goal."], ["Creativity", "Introducing unnecessary complexity into otherwise simple situations."], ["Dependability", "Overcommitting yourself or struggling to establish boundaries."], ["Relatability", "Assuming your personal experiences accurately represent a student’s experience."], ["Communication", "Dominating conversations because you are comfortable expressing yourself."], ["Problem-solving", "Moving toward solutions before fully understanding the problem."], ["Resilience", "Underestimating how challenging an experience may be for someone else."], ["High personal standards", "Expecting others to demonstrate the same level of performance or commitment."], ["Self-awareness", "Overanalyzing your performance or becoming excessively self-critical."]], ["I feel uncomfortable ending an appointment without providing a solution.", "I sometimes feel responsible for a student’s success.", "I find it difficult to watch someone struggle when I know how to help.", "I become frustrated when others do not demonstrate the same level of commitment I do.", "I sometimes continue explaining something after a student has indicated they understand.", "I feel more accomplished when I can visibly demonstrate my contribution.", "I struggle to abandon something I spent significant time preparing.", "I sometimes assume that what worked for me will work for someone else.", "I feel uncomfortable allowing someone to leave an interaction disappointed.", "I sometimes offer reassurance before fully exploring someone’s concerns.", "I have difficulty declining opportunities to help others.", "I feel pressure to demonstrate my knowledge or capabilities.", "I sometimes interpret a student’s lack of progress as a reflection of my effectiveness.", "I find myself taking on more responsibility when others are struggling.", "I occasionally focus more on completing an activity than understanding what the student is gaining from it."], ["What experiences or feedback have contributed to your perception of these qualities as strengths?", "Which of these strengths do you rely on most frequently?", "Were there any potential blind spots that surprised you?", "I take pride in being someone who…", "I want my coworkers to see me as someone who…", "I want my direct leader to see me as someone who…", "I want students to remember me as someone who…", "I would feel disappointed in myself if…", "I would struggle to receive feedback suggesting that I am…", "What connections do you notice between your strengths and how you want others to perceive you?", "Are there certain qualities you feel pressure to consistently demonstrate?", "How might that pressure influence your decisions or behaviors?"], ["What strength might be contributing to this behavior?", "What could be the unintentional impact of this behavior?"], ["How does this strength contribute to my effectiveness?", "How might this strength become a limitation?", "What complementary strength could I develop?", "What might demonstrating both strengths at the same time look like?"], ["Understanding the Dual Nature of Strengths", "When Strengths Become Part of Our Identity", "Exploring Your Personal Blind Spots", "Developing Complementary Strengths"]];
+
+const controls=all('.lesson textarea,.lesson input');
+let picks=[], focusIds=[], submitted=false;
+const active=()=>[...tendencies,$('other').value.trim()].map((s,i)=>i===15?s:$('t'+i).checked?s:'');
+function save(){
+ try{
+  const values=Object.fromEntries(controls.map(c=>[c.id,c.type==='checkbox'?c.checked:c.value]));
+  localStorage.setItem(key,JSON.stringify({values,picks,focusIds,submitted}));
+  setStatus('storage','success','Saved in this browser.');
+ }catch{setStatus('storage','error','Browser saving is unavailable. Download your Word copy before leaving.')}
+}
+function changed(){
+ if(!sent){state.confirmed=false;syncRequest()}
+ save();
+}
+function updateConnections(){
+ const list=active(), n=list.filter(Boolean).length;
+ list.forEach((s,i)=>$('connection'+i).hidden=!s);
+ $('legend15').textContent=list[15]||'Other';
+ $('notice').textContent=n?'Reflect on each tendency you selected.':'Select a statement or enter another tendency above to see your reflection questions.';
+}
+function render(){
+ const ready=submitted&&focusIds.length===2;
+ strengths.forEach(([s],i)=>{
+  const selected=picks.includes(i), focused=focusIds.includes(i);
+  $('s'+i).setAttribute('aria-pressed',String(selected));
+  $('s'+i).disabled=submitted||(!selected&&picks.length===5);
+  $('blind'+i).hidden=!submitted;
+  $('f'+i).hidden=!submitted||!selected;
+  $('f'+i).setAttribute('aria-pressed',String(focused));
+  $('f'+i).disabled=!focused&&focusIds.length===2;
+  $('balance'+i).hidden=!ready||!focused;
+ });
+ $('submit').disabled=picks.length!==5;
+ $('submit').textContent=submitted?'Edit Strengths':'Submit Strengths';
+ $('insight').hidden=!submitted;
+ $('directions').hidden=submitted;
+ $('count').textContent=submitted?'All potential blind spots revealed.':picks.length+' of 5 selected';
+ $('return').hidden=submitted;
+ $('focusGrid').hidden=!submitted;
+ $('focusCount').textContent=submitted?focusIds.length+' of 2 selected':'';
+}
+function toggle(arr,i,max){
+ if(arr.includes(i))return arr.filter(x=>x!==i);
+ return arr.length<max?[...arr,i]:arr;
+}
+strengths.forEach((_,i)=>{
+ $('s'+i).onclick=()=>{
+  if(submitted)return;
+  picks=toggle(picks,i,5);focusIds=focusIds.filter(x=>picks.includes(x));render();changed();
+ };
+ $('f'+i).onclick=()=>{
+  if(!submitted||!picks.includes(i))return;
+  focusIds=toggle(focusIds,i,2);render();changed();
+ };
+});
+$('submit').onclick=()=>{
+ if(picks.length!==5)return;
+ submitted=!submitted;render();changed();$('pickTitle').focus();$('pickTitle').scrollIntoView({block:'start'});
+};
+try{
+ const data=JSON.parse(localStorage.getItem(key)||'{}');
+ const ids=a=>[...new Set(Array.isArray(a)?a:[])].filter(i=>Number.isInteger(i)&&i>=0&&i<strengths.length);
+ picks=ids(data.picks).slice(0,5);focusIds=ids(data.focusIds).filter(i=>picks.includes(i)).slice(0,2);
+ submitted=data.submitted===true&&picks.length===5;
+ for(const c of controls){
+  const v=data.values?.[c.id];
+  if(c.type==='checkbox')c.checked=v===true;
+  else if(typeof v==='string')c.value=v;
+ }
+}catch{}
+controls.forEach(c=>c.addEventListener('input',()=>{
+ if(c.tagName==='INPUT')updateConnections();
+ changed();
+}));
+render();updateConnections();syncRequest();save();
+const encoder=new TextEncoder();
+function xmlEscape(value) {
+  return String(value)
+    .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\uFFFE\uFFFF]/g, "")
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&apos;");
+}
+function wordParagraph(text, kind = "body") {
+  const formats = {
+    title: { size: 40, color: "003057", bold: true, before: 0, after: 120, keep: true },
+    subtitle: { size: 22, color: "52657D", bold: false, before: 0, after: 260, keep: true },
+    heading: { size: 28, color: "003057", bold: true, before: 300, after: 140, keep: true },
+    question: { size: 22, color: "003057", bold: true, before: 160, after: 65, keep: true },
+    body: { size: 22, color: "243247", bold: false, before: 0, after: 100, keep: false }
+  };
+  const f = formats[kind];
+  const runs = String(text).split("\t").map((part, i) => `${i ? "<w:tab/>" : ""}<w:t xml:space="preserve">${xmlEscape(part)}</w:t>`).join("");
+  return `<w:p><w:pPr>${f.keep ? "<w:keepNext/>" : ""}<w:spacing w:before="${f.before}" w:after="${f.after}" w:line="290" w:lineRule="auto"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/>${f.bold ? "<w:b/>" : ""}<w:color w:val="${f.color}"/><w:sz w:val="${f.size}"/></w:rPr>${runs}</w:r></w:p>`;
+}
+function responseParagraphs(text) {
+  return text.replace(/\r\n?/g, "\n").split("\n").map(line => wordParagraph(line)).join("");
+}
+function crc32(bytes) {
+  let crc = 0xffffffff;
+  for (const byte of bytes) {
+    crc ^= byte;
+    for (let i = 0; i < 8; i++) crc = (crc >>> 1) ^ ((crc & 1) ? 0xedb88320 : 0);
+  }
+  return (crc ^ 0xffffffff) >>> 0;
+}
+function zipStore(files) {
+  const chunks = [], directory = [];
+  let offset = 0, directorySize = 0;
+  for (const [name, content] of Object.entries(files)) {
+    const fileName = encoder.encode(name), bytes = encoder.encode(content), crc = crc32(bytes);
+    const local = new Uint8Array(30 + fileName.length), l = new DataView(local.buffer);
+    l.setUint32(0, 0x04034b50, true); l.setUint16(4, 20, true);
+    l.setUint16(12, 33, true); l.setUint32(14, crc, true);
+    l.setUint32(18, bytes.length, true); l.setUint32(22, bytes.length, true);
+    l.setUint16(26, fileName.length, true); local.set(fileName, 30);
+    chunks.push(local, bytes);
+    const central = new Uint8Array(46 + fileName.length), c = new DataView(central.buffer);
+    c.setUint32(0, 0x02014b50, true); c.setUint16(4, 20, true); c.setUint16(6, 20, true);
+    c.setUint16(14, 33, true); c.setUint32(16, crc, true);
+    c.setUint32(20, bytes.length, true); c.setUint32(24, bytes.length, true);
+    c.setUint16(28, fileName.length, true); c.setUint32(42, offset, true); central.set(fileName, 46);
+    directory.push(central); directorySize += central.length; offset += local.length + bytes.length;
+  }
+  const end = new Uint8Array(22), e = new DataView(end.buffer);
+  e.setUint32(0, 0x06054b50, true); e.setUint16(8, directory.length, true); e.setUint16(10, directory.length, true);
+  e.setUint32(12, directorySize, true); e.setUint32(16, offset, true);
+  return new Blob([...chunks, ...directory, end], { type: "application/vnd.openxmlformats-officedocument.wordprocessingml.document" });
+}
+function buildWordDocument(){
+ let body=wordParagraph("Strengths Becoming Limitations","title")+wordParagraph("Peer Navigator Development Program | Advanced Level | Self-Awareness | Reflection Journal","subtitle");
+ const answer=t=>responseParagraphs((t||"").trim()||"[Not yet completed]");
+
+ const heading=i=>body+=wordParagraph((i+1)+'. '+titles[i],'heading');
+ const add=(q,v)=>body+=wordParagraph(q,'question')+answer(v);
+ heading(0);
+ add(submitted?'My five strengths':'My strengths (draft)',picks.map(i=>strengths[i][0]).join(', '));
+ if(submitted)for(const i of picks)add(strengths[i][0]+' — potential blind spot',strengths[i][1]);
+ questions.forEach((q,i)=>{if(i===3)heading(1);add(q,$('q'+i).value)});
+ heading(2);
+ const list=active();
+ if(!list.some(Boolean))body+=answer('No tendencies selected.');
+ list.forEach((s,i)=>{
+  if(!s)return;
+  body+=wordParagraph(s,'heading');
+  connections.forEach((q,j)=>add(q,$('a'+i+'_'+j).value));
+ });
+ heading(3);
+ const selected=submitted?focusIds:[];
+ add('Strengths to explore',selected.map(i=>strengths[i][0]).join(', '));
+ if(selected.length===2)for(const i of selected){
+  body+=wordParagraph(strengths[i][0],'heading');
+  balanceQuestions.forEach((q,j)=>add(q,$('d'+i+'_'+j).value));
+ }
+ const doc=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>${body}<w:sectPr><w:pgSz w:w="12240" w:h="15840"/><w:pgMar w:top="1080" w:right="1080" w:bottom="1080" w:left="1080" w:header="720" w:footer="720" w:gutter="0"/></w:sectPr></w:body></w:document>`;
+  return zipStore({
+    "[Content_Types].xml": `<?xml version="1.0" encoding="UTF-8"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>`,
+    "_rels/.rels": `<?xml version="1.0" encoding="UTF-8"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>`,
+    "word/document.xml": doc
+  });
+}
+
+function setStatus(id,type,message){$(id).className="status "+type;$(id).textContent=message;}
+$("downloadButton").addEventListener("click",()=>{try{const file=buildWordDocument();const url=URL.createObjectURL(file);const a=document.createElement("a");a.href=url;a.download="Strengths-Becoming-Limitations-Reflection-Journal.docx";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);setStatus("downloadStatus","success","Your Word download has been started. Save a copy for your records and submit the completed journal on the next page.");}catch(e){setStatus("downloadStatus","error","Unable to create the document. Copy your responses before leaving this page and try again.");}});
+$("submittedCheck").addEventListener("change",()=>{state.confirmed=$("submittedCheck").checked;save();syncRequest();});
+$("requestForm").addEventListener("submit",async e=>{e.preventDefault();if(!state.confirmed||sending||sent)return;const name=$("internName").value.trim();if(!name||name.length>150){setStatus("requestStatus","error","Please enter your full name.");$("internName").focus();return;}if(!WEBHOOK_URL.startsWith("https://")){setStatus("requestStatus","error","The meeting request service is not yet configured. Please contact Development Program leadership.");return;}sending=true;syncRequest();$("requestButton").textContent="Submitting Request...";$("submittedCheck").disabled=true;$("internName").readOnly=true;setStatus("requestStatus","","Sending your meeting request...");try{const response=await fetch(WEBHOOK_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name,developmentLevel:"Advanced",learningPath:"Self-Awareness",activity:"Strengths Becoming Limitations",requestType:"Reflection Meeting",reflectionSubmitted:true,submittedAt:new Date().toISOString()})});if(!response.ok)throw new Error("Request not accepted");const result=await response.json();if(result.success!==true)throw new Error("Request not confirmed");sent=true;setStatus("requestStatus","success","Your reflection meeting request has been submitted. Watch for communication from Development Program leadership.");}catch(e){setStatus("requestStatus","error","We could not confirm your request. Please contact Development Program leadership before trying again to avoid duplicate requests.");}finally{sending=false;$("requestButton").textContent=sent?"Request Submitted":"Request Reflection Meeting";$("submittedCheck").disabled=sent;$("internName").readOnly=sent;syncRequest();}});
+if(window.parent!==window){
+ let last=0;
+ function resizeIframe(){
+  const height=Math.ceil(document.body.getBoundingClientRect().height)+20;
+  if(height===last)return;
+  last=height;window.parent.postMessage({subject:"lti.frameResize",height},"*");
+ }
+ new ResizeObserver(resizeIframe).observe(document.body);
+ window.addEventListener('load',resizeIframe);resizeIframe();
+}
+</script></body></html>
