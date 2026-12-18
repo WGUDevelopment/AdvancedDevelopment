@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mystery Student Challenge | Adult Learning Path</title>
+<title>Mystery Student Challenge · Peer intern</title>
 <style>:root{color-scheme:light;--navy:#001731;--ink:#002855;--blue:#0070F0;--sky:#46B1EF;--lime:#97E142;--ice:#EEF6F9;--gray:#F1F1F1;--line:#B8CDDC;--text:#1a1a1a}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
@@ -126,113 +126,93 @@ form{max-width:720px}
 .step output{min-width:2ch;text-align:center;font-weight:800;font-size:20px}
 .total{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:var(--lime);color:var(--navy);border-radius:14px;padding:18px 24px;font-weight:800;font-size:20px}
 .total output{font-size:40px}
-.flip .inner{display:grid;height:auto}.flip .face{position:relative;grid-area:1/1}.flip{font:inherit}.flip:focus-visible{outline-color:#005bbf}</style></head>
-<body><main>
-<section class="white"><div class="wrap"><p class="kicker">Adult Learning Path · Step 9</p><h1 class="big">Mystery Student Challenge</h1>
-<div class="body">
-<p class="lead">Coach a "mystery student" whose real struggles are hidden. You have to use questions to uncover them. It pulls in all 8 modules and works in the same groups of 4.</p>
-<div class="g3">
-<div class="card top num"><div class="n">1</div><div>Use questions to uncover what's really going on with a student.</div></div>
-<div class="card top num"><div class="n">2</div><div>Pull ideas from any of the 8 modules in a live conversation.</div></div>
-<div class="card top num"><div class="n">3</div><div>Coach without giving advice.</div></div>
-</div>
-<h3 class="t">Setup (about 60 minutes per group of 4)</h3>
-<div class="g3">
-<div class="card left"><h4>Secret cards</h4><p>Each person gets a secret Mystery Student card. The opening line is on the front. Hidden struggles are on the back, with no one else seeing it.</p></div>
-<div class="card left"><h4>Rotating roles</h4><p><strong>Student</strong> plays the card. <strong>Coach</strong> asks questions. Two <strong>Scouts</strong> listen and score.</p></div>
-<div class="card left"><h4>Timing</h4><p>Four rounds of about 10 minutes, so everyone plays each role. Then a 15-minute debrief.</p></div>
-</div>
-<h3 class="t">How a round works</h3>
-<div class="g4">
-<div class="card left num"><div class="n">1</div><div>The Student reads only the opening line.</div></div>
-<div class="card left num"><div class="n">2</div><div>The Coach has 8 minutes. The Student only gives up a hidden struggle when the Coach asks a question that gets close to it.</div></div>
-<div class="card left num"><div class="n">3</div><div>Scouts tick off each module they hear on the scorecard.</div></div>
-<div class="card left num"><div class="n">4</div><div>At the end, the Coach guesses the hidden struggles. The Student flips the card.</div></div>
-</div>
-<h3 class="t">Sample Mystery Student cards</h3>
-<p>Click a card to flip it. Student only: don't show the back.</p>
-<div class="flips" id="flips"></div>
-<p style="margin-top:16px;color:#5b6b7d">You can also write your own cards based on real (anonymous) students you've coached.</p>
-
-<div class="panel"><span class="tag">Scout scorecard</span><h3>Tick each module you hear</h3>
-<p style="color:#c9d8e8">Use one scorecard per round. Reset between rounds.</p>
-<div class="sc" id="sc"></div>
+.flip .inner{display:grid;height:auto}.flip .face{position:relative;grid-area:1/1}.flip{font:inherit}.flip:focus-visible{outline-color:#005bbf}</style><style>
+h2.t{font-size:clamp(1.3rem,2.4vw,1.6rem);color:var(--ink);margin:40px 0 16px}main .card,main .card p{display:block}
+.steps{padding-left:1.5em}.steps li{padding:5px 0 5px 6px}.steps li::marker{color:#005cbf;font-weight:bold}
+.actions,.ct{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.actions{margin:16px 0}.actions button[aria-pressed=true]{background:var(--navy);color:white;border-color:var(--navy);box-shadow:inset 0 -5px var(--lime)}
+.actions button:focus-visible,input:focus-visible{outline:3px solid #1482bd;outline-offset:3px}
+.roundcard{background:#fff;border:2px solid var(--navy);border-radius:16px;overflow:hidden;max-width:720px;margin:auto;box-shadow:0 6px 20px #00285510}
+.roundcard header{background:var(--navy);color:white;padding:20px 24px;border-bottom:5px solid var(--lime)}
+.roundcard header b{color:var(--lime);text-transform:uppercase;letter-spacing:1.5px;font-size:14px}
+.roundcard h3{font-size:clamp(22px,3vw,31px);line-height:1.2;color:white;margin:8px 0 0}
+.roundcard section{padding:20px 24px;background:white}.roundcard ol{padding-left:23px;margin:8px 0 14px}.roundcard li{margin:6px 0}
+.roundcard footer{background:#eaf5fd;color:var(--navy);font-size:15px;text-align:left;padding:12px 24px}
+[hidden]{display:none!important}.clock{text-align:center;margin:22px auto;max-width:720px;padding:22px}.clock .actions{justify-content:center;margin-bottom:0}
+#time{display:block;color:var(--lime);font:bold clamp(52px,9vw,80px)/1.1 Arial;font-variant-numeric:tabular-nums}
+.clock .btn:first-child{background:var(--lime);color:var(--navy)}
+.board{display:grid;gap:12px}.row{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:14px;background:#eff6fa;border-radius:12px;padding:16px;align-items:end}
+.row label,.row div{min-width:0;font-size:15px;font-weight:bold;color:var(--navy)}
+.row input,.row output{display:block;margin-top:5px;width:100%;border:1px solid #94acbf;border-radius:8px;background:white;font:18px Arial;padding:11px 8px;color:var(--navy)}
+.row output{background:var(--navy);color:white;font-weight:bold;text-align:center}
+.notice{background:#eaf5fd;border-left:5px solid var(--blue);border-radius:8px;padding:17px 20px;margin:18px 0;overflow-wrap:anywhere}
+.reward{background:#effbe1;border-color:#75b331}
+@media(max-width:680px){.row{grid-template-columns:1fr 1fr}.row label:first-child,.row div{grid-column:1/-1}.actions .btn{padding:10px 13px}.chk{flex-wrap:wrap}.chk .m{min-width:0}.roundcard section{padding:16px}}
+</style></head>
+<body><main><section class="white"><div class="wrap"><p class="kicker">Step 9 · Peer intern</p><h1 class="big">Mystery Student Challenge</h1><div class="body"><p class="lead">What’s behind a student’s opening comment? You have eight minutes to uncover three hidden struggles through questions. Draw on all eight lessons and help the student choose a next step.</p>
+<div class="notice reward"><strong>Play for Motivosity!</strong> The intern with the highest coaching score after four rounds wins Motivosity from the Development Program Supervisor.</div>
+<h2 class="t">Meet your team</h2><p>Plan for about 60 minutes in Teams. A Senior Peer Navigator or the Development Program Supervisor will facilitate and assign the four interns numbers.</p>
+<div class="g3"><div class="card left"><h4>Coach</h4><p>Listen closely and follow up on the student’s words. Leave the decisions to the student. If you see a Teams reaction, pause and turn your suggestion into a question.</p></div>
+<div class="card left"><h4>Student</h4><p>Read only the opening line aloud. Stay in character. Reveal each hidden struggle naturally when a question gets close to it. Let the coach explore the rest.</p></div>
+<div class="card left"><h4>Two scouts</h4><p>Each of you uses your own scorecard below. Whenever you hear advice, use any Teams reaction of your choice and record one deduction. Keep the conversation going without interrupting.</p></div></div>
+<h2 class="t">Role rotation</h2><p>Keep the same intern number throughout the game. Each intern coaches once, plays the student once, and scouts twice.</p>
+<div class="tcard"><table class="stack"><thead><tr><th>Round</th><th>Coach</th><th>Student</th><th>Scout 1</th><th>Scout 2</th></tr></thead><tbody><tr><td>1</td><td>Intern 1</td><td>Intern 2</td><td>Intern 3</td><td>Intern 4</td></tr><tr><td>2</td><td>Intern 2</td><td>Intern 3</td><td>Intern 4</td><td>Intern 1</td></tr><tr><td>3</td><td>Intern 3</td><td>Intern 4</td><td>Intern 1</td><td>Intern 2</td></tr><tr><td>4</td><td>Intern 4</td><td>Intern 1</td><td>Intern 2</td><td>Intern 3</td></tr></tbody></table></div><h2 class="t">How to play a round</h2>
+<ol class="steps"><li><strong>Review the card privately.</strong> The facilitator sends a screenshot in a separate Teams group chat with the student and both scouts. The coach stays out of that chat. Keep the card off the meeting screen and out of the meeting chat.</li>
+<li><strong>Start the conversation.</strong> Once all three readers are ready, the student reads the opening line. The facilitator starts the eight-minute timer and the coach begins asking questions.</li>
+<li><strong>Reveal the mystery.</strong> When time is up, the coach summarizes the struggles they uncovered. The student reveals the three struggles. Scouts finish scoring based on what came out during the conversation.</li>
+<li><strong>Report and rotate.</strong> Each scout privately sends the facilitator the round number and their own total in Teams. Wait for confirmation before switching roles. After all four interns have coached, stay for the group debrief.</li></ol>
+<h2 class="t">How scoring works</h2>
+<p>Each scout scores the coach independently. The facilitator averages the two totals. Each coach can earn up to <strong>12 points</strong>.</p>
+<div class="g4"><div class="card top"><h4>+1 per struggle</h4><p>Count each of the three hidden struggles the coach uncovers through questions.</p></div><div class="card top"><h4>+1 per lesson</h4><p>Count each of the eight lesson concepts once when the coach uses it.</p></div><div class="card top"><h4>+1 for choice</h4><p>Award one point if the student chooses their own next step.</p></div><div class="card top"><h4>−1 for advice</h4><p>Deduct once for each time the coach gives advice. Two reactions to the same advice still count as one deduction on each scorecard.</p></div></div><div class="panel"><span class="tag">Scout scorecard</span><h3>Check each lesson you hear the coach use</h3>
+<p style="color:#c9d8e8">Select the round you’re scouting. Each round has its own scorecard on this device.</p>
+<div class="actions" id="rounds"></div><p id="role"></p><div class="sc" id="sc"></div>
 <div class="tally">
 <div class="ct"><div class="lab">Hidden struggles found<small>+1 each</small></div><div class="step"><button data-c="s" data-d="-1" aria-label="Fewer struggles">−</button><output id="cs">0</output><button data-c="s" data-d="1" aria-label="More struggles">+</button></div></div>
-<div class="ct"><div class="lab">"Advice!" calls<small>−1 each</small></div><div class="step"><button data-c="a" data-d="-1" aria-label="Fewer advice calls">−</button><output id="ca">0</output><button data-c="a" data-d="1" aria-label="More advice calls">+</button></div></div>
+<div class="ct"><div class="lab">Advice given<small>−1 each</small></div><div class="step"><button data-c="a" data-d="-1" aria-label="Fewer instances of advice">−</button><output id="ca">0</output><button data-c="a" data-d="1" aria-label="More instances of advice">+</button></div></div>
 <label class="ct" style="cursor:pointer"><div class="lab">Student made their own choice<small>+1</small></div><input type="checkbox" id="cc" style="width:26px;height:26px;accent-color:var(--lime)"></label>
 </div>
 <div class="total"><span>Round score</span><output id="tot">0</output></div>
-<div style="margin-top:18px"><button class="btn gray" id="rs">Reset scorecard</button></div>
+<div style="margin-top:18px"><button class="btn gray" id="rs">Reset this round</button></div>
 </div>
 
-<h3 class="t">Scoring</h3>
-<div class="g4">
-<div class="card top"><h4>+1</h4><p>For each hidden struggle the Coach uncovers.</p></div>
-<div class="card top"><h4>+1</h4><p>For each module the Scouts heard used.</p></div>
-<div class="card top"><h4>+1</h4><p>If the student ends with a choice they made themselves.</p></div>
-<div class="card top"><h4>−1</h4><p>Each time the Coach gives advice instead of asking. Scouts call it out with "Advice!"</p></div>
-</div>
-<p style="margin-top:18px">Highest total after 4 rounds wins bragging rights, or a small prize.</p>
-<h3 class="t">Debrief questions</h3>
-<div class="qs">
-<div class="q">Which question opened up the most? Why do you think it worked?</div>
-<div class="q">When did you feel the pull to give advice? What did you do instead?</div>
-<div class="q">Which module was easiest to use? Which one did you forget?</div>
-<div class="q">What's one thing you'll try on your next real call?</div>
-</div>
-</div></div></section>
-</main>
-<script>
+<p class="notice">Your scorecard doesn’t send results automatically. Share the total with the facilitator before closing the page.</p></div></div></section></main><script>
 document.querySelectorAll('table.stack').forEach(t=>{const hd=t.tHead?[...t.tHead.rows[0].cells].map(c=>c.textContent):null;[...t.tBodies[0].rows].forEach(r=>[...r.cells].forEach((c,i)=>c.dataset.l=hd?hd[i]:''))});
-const cards=[
- {line:"Gen ed is a waste of my time.",hidden:"Hasn't been in school in 15 years, feels like everyone else is smarter, and doesn't see how writing connects to the IT job they want.",mods:[4,5,6,7]},
- {line:"I just need to study harder.",hidden:"Rereads the chapter 3 times, crams on Saturdays, failed the OA once and now thinks \u201cI'm just bad at math.\u201d",mods:[4,8]},
- {line:"I'm fine, just busy.",hidden:"New baby, works nights, forgot why they started, feels alone and hasn't told anyone they're struggling.",mods:[2,3,5,7]},
- {line:"Can you just tell me what to do?",hidden:"Managed a team for 10 years, feels talked down to by the course, wants it to connect to a promotion they're up for.",mods:[1,2,3,6]}
-];
+
+const $=id=>document.getElementById(id);
+function restore(key,fallback){try{return JSON.parse(sessionStorage.getItem(key))||fallback}catch{return fallback}}
+function store(key,data){try{sessionStorage.setItem(key,JSON.stringify(data))}catch{}}
 const score=[
- ['1. Andragogy','Asks why it matters; student picks the plan'],
+ ['1. Andragogy','Explores why learning matters and lets the student direct it'],
  ['2. Motivation','Finds the student\u2019s deeper \u201cwhy\u201d'],
  ['3. Self-determination','Gives choice, points out progress, shows connection'],
- ['4. Self-efficacy','Turns \u201cI\u2019m not smart\u201d into something fixable'],
+ ['4. Adult learner beliefs','Turns \u201cI\u2019m not smart\u201d into something fixable'],
  ['5. Adult learner experience','Asks about life outside school'],
  ['6. Relevance and value','Student finds their own reason the course matters'],
  ['7. Belonging','Makes it safe to share; normalizes struggle'],
  ['8. Learning strategies','Student picks a strategy and an if-then plan']
 ];
-const $=id=>document.getElementById(id);
-$('flips').innerHTML=cards.map((c,i)=>`<button class="flip" aria-pressed="false" aria-label="Mystery Student card ${i+1}"><div class="inner"><div class="face front"><span class="who">Mystery Student ${i+1}</span><span class="line">\u201c${c.line}\u201d</span><span class="hint">Click to flip</span></div><div class="face back"><b>Hidden struggles</b><span>${c.hidden}</span><div class="mods">${c.mods.map(m=>`<span>Module ${m}</span>`).join('')}</div></div></div></button>`).join('');
 $('sc').innerHTML=score.map((s,i)=>`<label class="chk"><input type="checkbox" id="sm${i}"><span class="m">${s[0]}</span><span class="w">${s[1]}</span></label>`).join('');
 
-let st={s:0,a:0,c:false,m:[],f:[]};
-try{Object.assign(st,JSON.parse(sessionStorage.getItem('adult-challenge-v1')||'{}'))}catch{}
-function save(){try{sessionStorage.setItem('adult-challenge-v1',JSON.stringify(st))}catch{}}
-function render(){
-document.querySelectorAll('.flip').forEach((el,i)=>{
- const flipped=st.f.includes(i);
- el.setAttribute('aria-pressed',String(flipped));
- el.setAttribute('aria-label','Mystery Student '+(i+1)+'. '+(flipped?cards[i].hidden+' Modules '+cards[i].mods.join(', '):cards[i].line)+'. Flip card.');
-});
- score.forEach((_,i)=>$('sm'+i).checked=st.m.includes(i));
+
+const key='mystery-scout-2';
+const blank=()=>({s:0,a:0,c:false,m:[]});
+let all=restore(key,Array.from({length:4},blank)),i=0;
+function draw(){
+ const st=all[i];
+ [...$('rounds').children].forEach((b,k)=>b.setAttribute('aria-pressed',String(k===i)));
+ $('role').textContent='Round '+(i+1)+' · Scoring Intern '+(i+1);
+ score.forEach((_,k)=>$('sm'+k).checked=st.m.includes(k));
  $('cs').value=st.s;$('ca').value=st.a;$('cc').checked=st.c;
- $('tot').value=st.s+st.m.length+(st.c?1:0)-st.a;
+ $('tot').value=st.s+st.m.length+Number(st.c)-st.a;
+ store(key,all);
 }
-document.addEventListener('click',e=>{
- const f=e.target.closest('.flip');
- if(f){const i=[...document.querySelectorAll('.flip')].indexOf(f);st.f=st.f.includes(i)?st.f.filter(x=>x!==i):[...st.f,i];save();render();return}
- const c=e.target.closest('[data-c]');
- if(c){const k=c.dataset.c;st[k]=Math.max(0,st[k]+ +c.dataset.d);save();render();return}
- if(e.target.id==='rs'){st.s=0;st.a=0;st.c=false;st.m=[];save();render()}
-});
-document.addEventListener('change',e=>{
- const t=e.target;
- if(t.id==='cc'){st.c=t.checked}
- else if(/^sm\d$/.test(t.id)){const i=+t.id.slice(2);st.m=t.checked?[...new Set([...st.m,i])]:st.m.filter(x=>x!==i)}
- else return;
- save();render();
-});
-render();
+for(let k=0;k<4;k++){let b=document.createElement('button');b.className='btn gray';b.textContent='Round '+(k+1);b.onclick=()=>{i=k;draw()};$('rounds').append(b)}
+document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{let k=b.dataset.c;all[i][k]=Math.min(k==='s'?3:Infinity,Math.max(0,all[i][k]+Number(b.dataset.d)));draw()});
+function check(){all[i].m=score.map((_,k)=>k).filter(k=>$('sm'+k).checked);all[i].c=$('cc').checked;draw()}
+$('cc').onchange=check;score.forEach((_,k)=>$('sm'+k).onchange=check);
+$('rs').onclick=()=>{if(confirm('Clear only this round’s scorecard?')){all[i]=blank();draw()}};
+draw();
+
 </script>
 <script>
 (function () {
