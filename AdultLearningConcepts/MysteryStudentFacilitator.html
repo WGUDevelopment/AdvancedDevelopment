@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mystery Student Challenge · Facilitator</title>
+<style>:root{color-scheme:light;--navy:#001731;--ink:#002855;--blue:#0070F0;--sky:#46B1EF;--lime:#97E142;--ice:#EEF6F9;--gray:#F1F1F1;--line:#B8CDDC;--text:#1a1a1a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:#fff;color:var(--text);font:16px/1.6 Arial,Helvetica,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{margin:0;font-family:Arial,Helvetica,sans-serif}
+p{margin:0 0 14px}
+strong{color:var(--ink)}
+.wrap{max-width:1180px;margin:0 auto}
+section{padding:70px 40px}
+@media(max-width:700px){section{padding:48px 18px}}
+.ice{background:var(--ice)}.gray{background:var(--gray)}.white{background:#fff}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:90px 40px 70px}
+@media(max-width:700px){.hero{padding:84px 18px 52px}}
+.big{font-size:clamp(2.8rem,8vw,5.8rem);font-weight:800;line-height:.98;letter-spacing:-.02em;color:var(--blue);text-transform:uppercase}
+.hero .big{color:#fff;text-transform:none}
+.hero .sub{font-size:clamp(1.1rem,2.2vw,1.45rem);margin:22px 0 30px;max-width:760px;color:#dfe9f5}
+.dur{background:rgba(255,255,255,.09);border-left:5px solid var(--lime);border-radius:12px;padding:20px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;max-width:900px}
+.dur b{display:block;color:var(--lime);font-size:13px;letter-spacing:.04em}
+.dur span{font-size:17px;font-weight:700}
+
+/* headings */
+.sh{font-size:clamp(1.8rem,4.2vw,3rem);font-weight:700;color:var(--ink);line-height:1.08;margin:8px 0 18px}
+.lead{font-size:18px;max-width:760px;margin-bottom:34px}
+h3.t{font-size:clamp(1.3rem,2.4vw,1.6rem);color:var(--ink);margin:46px 0 18px}
+.card h4{font-size:18.7px;color:var(--ink);margin-bottom:8px}
+
+/* grids + cards */
+.g2,.g3,.g4{display:grid;gap:22px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.card{background:#fff;border-radius:14px;padding:25px;box-shadow:0 8px 24px rgba(0,23,49,.08);border:1px solid rgba(0,40,85,.06)}
+.top{border-top:5px solid var(--sky)}
+.left{border-left:6px solid var(--sky)}
+.card p:last-child,.card ul:last-child{margin-bottom:0}
+.num{display:flex;gap:16px;align-items:flex-start}
+.n{flex:none;width:42px;height:42px;border-radius:50%;background:var(--lime);color:var(--navy);font-weight:800;display:grid;place-items:center;font-size:18px}
+ul{margin:0 0 14px;padding-left:22px}li{margin-bottom:6px}
+.k{color:var(--ink);font-weight:700}
+
+/* tables */
+.tcard{background:#fff;border-radius:14px;box-shadow:0 8px 24px rgba(0,23,49,.08);overflow:hidden}
+table{border-collapse:collapse;width:100%}
+th{background:var(--ink);color:#fff;text-align:left;padding:14px 16px;font-size:15px}
+td{padding:13px 16px;border-top:1px solid #e3e9ef;vertical-align:top}
+td:first-child{color:var(--ink);font-weight:700}
+@media(max-width:700px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding:10px 14px;border-top:1px solid #e3e9ef}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em}.stack td[data-l=""]{padding-inline-start:0}.stack td[data-l=""]::before{display:none}.stack td::before{content:attr(data-l);float:left;width:8em;margin-left:-8.5em;color:#5b6b7d;font-weight:700;font-size:13px}}
+
+/* quotes + example */
+.qs{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.q{background:#fff;border-radius:12px;padding:18px 20px;border-left:5px solid var(--blue);box-shadow:0 4px 14px rgba(0,23,49,.06);font-size:16.5px;color:var(--ink)}
+.q small{display:block;color:#5b6b7d;font-size:13px;margin-top:6px}
+.ex{background:var(--ice);border-radius:14px;padding:26px;border-left:6px solid var(--lime)}
+.white .ex,.gray .ex{background:#fff}
+.ex .lbl{font-weight:800;color:var(--blue);margin-bottom:8px}
+.bar{background:var(--navy);color:#fff;border-radius:14px;padding:22px 26px;font-weight:700;text-align:center;font-size:clamp(1.1rem,2.4vw,1.5rem);border-bottom:6px solid var(--lime);margin-top:34px}
+
+/* activity panel */
+.panel{background:var(--navy);color:#fff;border-radius:18px;padding:32px;margin-top:46px}
+@media(max-width:700px){.panel{padding:22px}}
+.panel h3{color:#fff;font-size:clamp(1.3rem,2.4vw,1.7rem);margin-bottom:6px}
+.panel .tag{display:inline-block;background:var(--lime);color:var(--navy);font-weight:800;font-size:13px;border-radius:999px;padding:4px 12px;margin-bottom:14px}
+.panel strong{color:var(--lime)}
+.panel ol,.panel ul{padding-left:22px}
+.chips{display:grid;gap:10px;margin-top:10px}
+.chip{background:#174A79;border:2px solid var(--sky);border-radius:12px;padding:12px 16px}
+
+/* buttons */
+.btn{appearance:none;border:0;background:var(--blue);color:#fff;font:700 16px Arial,sans-serif;border-radius:9px;padding:14px 24px;min-height:48px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible,.flip:focus-visible,.chk:focus-within{outline:3px solid var(--lime);outline-offset:3px}
+.btn.ghost{background:#fff;color:var(--ink);border:2px solid var(--ink)}
+.btn.gray{background:var(--gray);color:var(--ink);border:2px solid var(--line)}
+.btn[disabled]{background:#A6A6A6;cursor:default;filter:none}
+.done-row{margin-top:40px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.okmsg{background:#EAF7DF;border-left:5px solid var(--lime);color:#234E00;border-radius:10px;padding:12px 18px;font-weight:700}
+
+
+main{display:flow-root;overflow-wrap:anywhere}
+section,.hero{padding-block:clamp(28px,4vw,54px)}
+.big{font-size:clamp(2rem,5vw,4rem);line-height:1.1;text-transform:none;color:var(--ink)}
+.kicker{color:#005bbf;font-weight:bold;letter-spacing:.09em;text-transform:uppercase;font-size:.9rem;margin-bottom:10px}
+h1.big{margin-bottom:24px}
+.btn{background:#005cbf}
+.panel strong{color:white}
+.requirement{display:grid;grid-template-columns:26% 1fr;gap:20px;align-items:center;margin:14px 0}
+.requirement p{margin:0}
+input[type=text],textarea{width:100%;padding:12px;font:inherit;border:1px solid #829ab5;border-radius:8px;margin:8px 0 14px}
+textarea{min-height:140px}
+form{max-width:720px}
+[role=status]{margin-top:14px;font-weight:bold}
+@media(max-width:700px){.requirement{grid-template-columns:1fr;gap:8px}.dur{grid-template-columns:1fr}.tally .ct{flex-wrap:wrap}}
+/* mystery student */
+.flips{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.flip{appearance:none;border:0;padding:0;background:none;text-align:left;cursor:pointer;perspective:1000px;min-height:300px;font:inherit}
+.inner{position:relative;width:100%;height:100%;min-height:300px;transition:transform .6s;transform-style:preserve-3d}
+.flip[aria-pressed=true] .inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:16px;padding:24px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column}
+.front{background:#fff;border-top:5px solid var(--sky);box-shadow:0 8px 24px rgba(0,23,49,.1);justify-content:space-between}
+.front .who{font-size:13px;font-weight:800;color:var(--blue)}
+.front .line{font-size:22px;font-weight:700;color:var(--ink);line-height:1.25}
+.front .hint{font-size:14px;color:#5b6b7d}
+.back{background:#174A79;color:#fff;transform:rotateY(180deg);border:2px solid var(--sky);gap:10px;font-size:15.5px}
+.back b{color:var(--lime)}
+.mods{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.mods span{background:var(--lime);color:var(--navy);font-weight:800;font-size:12.5px;border-radius:999px;padding:3px 10px}
+.sc{display:grid;gap:10px}
+.chk{display:flex;gap:14px;align-items:center;background:rgba(255,255,255,.06);border:2px solid rgba(70,177,239,.5);border-radius:12px;padding:12px 16px;cursor:pointer;min-height:52px}
+.chk input{width:22px;height:22px;accent-color:var(--lime);flex:none}
+.chk .m{font-weight:700;min-width:12em}
+.chk .w{color:#c9d8e8;font-size:15px}
+@media(max-width:700px){.chk{flex-wrap:wrap}.chk .m{min-width:0}}
+.tally{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin:22px 0}
+.ct{background:rgba(255,255,255,.06);border-radius:12px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ct .lab{font-weight:700;font-size:15px}
+.ct .lab small{display:block;color:#c9d8e8;font-weight:400}
+.step{display:flex;align-items:center;gap:8px}
+.step button{width:44px;height:44px;border-radius:50%;border:2px solid var(--sky);background:#174A79;color:#fff;font-size:20px;font-weight:800;cursor:pointer}
+.step output{min-width:2ch;text-align:center;font-weight:800;font-size:20px}
+.total{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:var(--lime);color:var(--navy);border-radius:14px;padding:18px 24px;font-weight:800;font-size:20px}
+.total output{font-size:40px}
+.flip .inner{display:grid;height:auto}.flip .face{position:relative;grid-area:1/1}.flip{font:inherit}.flip:focus-visible{outline-color:#005bbf}</style><style>
+h2.t{font-size:clamp(1.3rem,2.4vw,1.6rem);color:var(--ink);margin:40px 0 16px}main .card,main .card p{display:block}
+.steps{padding-left:1.5em}.steps li{padding:5px 0 5px 6px}.steps li::marker{color:#005cbf;font-weight:bold}
+.actions,.ct{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.actions{margin:16px 0}.actions button[aria-pressed=true]{background:var(--navy);color:white;border-color:var(--navy);box-shadow:inset 0 -5px var(--lime)}
+.actions button:focus-visible,input:focus-visible{outline:3px solid #1482bd;outline-offset:3px}
+.roundcard{background:#fff;border:2px solid var(--navy);border-radius:16px;overflow:hidden;max-width:720px;margin:auto;box-shadow:0 6px 20px #00285510}
+.roundcard header{background:var(--navy);color:white;padding:20px 24px;border-bottom:5px solid var(--lime)}
+.roundcard header b{color:var(--lime);text-transform:uppercase;letter-spacing:1.5px;font-size:14px}
+.roundcard h3{font-size:clamp(22px,3vw,31px);line-height:1.2;color:white;margin:8px 0 0}
+.roundcard section{padding:20px 24px;background:white}.roundcard ol{padding-left:23px;margin:8px 0 14px}.roundcard li{margin:6px 0}
+.roundcard footer{background:#eaf5fd;color:var(--navy);font-size:15px;text-align:left;padding:12px 24px}
+[hidden]{display:none!important}.clock{text-align:center;margin:22px auto;max-width:720px;padding:22px}.clock .actions{justify-content:center;margin-bottom:0}
+#time{display:block;color:var(--lime);font:bold clamp(52px,9vw,80px)/1.1 Arial;font-variant-numeric:tabular-nums}
+.clock .btn:first-child{background:var(--lime);color:var(--navy)}
+.board{display:grid;gap:12px}.row{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:14px;background:#eff6fa;border-radius:12px;padding:16px;align-items:end}
+.row label,.row div{min-width:0;font-size:15px;font-weight:bold;color:var(--navy)}
+.row input,.row output{display:block;margin-top:5px;width:100%;border:1px solid #94acbf;border-radius:8px;background:white;font:18px Arial;padding:11px 8px;color:var(--navy)}
+.row output{background:var(--navy);color:white;font-weight:bold;text-align:center}
+.notice{background:#eaf5fd;border-left:5px solid var(--blue);border-radius:8px;padding:17px 20px;margin:18px 0;overflow-wrap:anywhere}
+.reward{background:#effbe1;border-color:#75b331}
+@media(max-width:680px){.row{grid-template-columns:1fr 1fr}.row label:first-child,.row div{grid-column:1/-1}.actions .btn{padding:10px 13px}.chk{flex-wrap:wrap}.chk .m{min-width:0}.roundcard section{padding:16px}}
+</style></head>
+<body><main><section class="white"><div class="wrap"><p class="kicker">Step 9 · Facilitator</p><h1 class="big">Mystery Student Challenge</h1><div class="body"><p class="lead">Facilitator guide for the Senior Peer Navigator or Development Program Supervisor. Lead four interns through four rounds in Teams. Allow about five minutes for setup, ten minutes per round, and fifteen minutes for discussion.</p>
+<p class="notice"><strong>Keep this page private.</strong> Share only the current card screenshot with the student and two scouts. Keep your screen and notifications out of view of the coach.</p>
+<h2 class="t">Set up the game</h2>
+<p>Enter the four names in the <a href="#tracker">score tracker</a> in coaching order. Give each intern their number and ask them to open the peer intern page. Review the scoring rules and remind scouts that any Teams reaction signals advice. The winner receives Motivosity.</p><h2 class="t">Role rotation</h2><p>Keep the same intern number throughout the game. Each intern coaches once, plays the student once, and scouts twice.</p>
+<div class="tcard"><table class="stack"><thead><tr><th>Round</th><th>Coach</th><th>Student</th><th>Scout 1</th><th>Scout 2</th></tr></thead><tbody><tr><td>1</td><td>Intern 1</td><td>Intern 2</td><td>Intern 3</td><td>Intern 4</td></tr><tr><td>2</td><td>Intern 2</td><td>Intern 3</td><td>Intern 4</td><td>Intern 1</td></tr><tr><td>3</td><td>Intern 3</td><td>Intern 4</td><td>Intern 1</td><td>Intern 2</td></tr><tr><td>4</td><td>Intern 4</td><td>Intern 1</td><td>Intern 2</td><td>Intern 3</td></tr></tbody></table></div>
+<h2 class="t">Run each round</h2>
+<ol class="steps"><li><strong>Send the screenshot.</strong> Select the round below. In Teams, start a separate group chat with only that round’s student and two scouts. Check the recipients against the lineup. Leave the coach out. Send a screenshot of just the card. Use a separate chat each round so nobody gains access to a previous chat’s history.</li>
+<li><strong>Wait for all three to be ready.</strong> Give them time to read. Ask the scouts to select the correct round on their scorecards. Have the student read only the opening line aloud, then start the eight-minute timer for the coach’s questions.</li>
+<li><strong>Watch for advice.</strong> Both scouts use any Teams reaction of their choice whenever they hear advice. They score independently without interrupting the conversation.</li>
+<li><strong>Call time.</strong> Ask the coach to summarize what they uncovered, then have the student reveal all three struggles. Collect both scouts’ totals privately, enter them below and rotate. After the fourth round, lead the debrief.</li></ol>
+<h2 class="t">Mystery student cards</h2>
+<div class="actions" id="selector"><button class="btn gray" id="pick0">Round 1</button><button class="btn gray" id="pick1">Round 2</button><button class="btn gray" id="pick2">Round 3</button><button class="btn gray" id="pick3">Round 4</button></div>
+<p id="lineup" class="notice"></p><article class="roundcard" id="card0" hidden><header><b>Mystery student 1 · Opening line</b><h3>“Gen ed is a waste of my time.”</h3></header><section><strong>Hidden struggles · One point each</strong><ol><li>You’re returning to school after 15 years away.</li><li>You feel like everyone else is smarter than you.</li><li>You don’t see how writing connects to the IT job you want.</li></ol>Student, share each detail only when a question leads you there.</section><footer><b>Scouts</b> · Listen for lessons 4, 5, 6, 7. Any of the eight can earn points.</footer></article><article class="roundcard" id="card1" hidden><header><b>Mystery student 2 · Opening line</b><h3>“I just need to study harder.”</h3></header><section><strong>Hidden struggles · One point each</strong><ol><li>You reread the chapter three times without testing yourself.</li><li>You cram all your studying into Saturdays.</li><li>After failing the OA once, you’re convinced you’re bad at math.</li></ol>Student, share each detail only when a question leads you there.</section><footer><b>Scouts</b> · Listen for lessons 4, 8. Any of the eight can earn points.</footer></article><article class="roundcard" id="card2" hidden><header><b>Mystery student 3 · Opening line</b><h3>“I’m fine, just busy.”</h3></header><section><strong>Hidden struggles · One point each</strong><ol><li>You’re juggling night shifts and a new baby.</li><li>You’ve lost sight of why you started your degree.</li><li>You feel alone and haven’t told anyone you’re struggling.</li></ol>Student, share each detail only when a question leads you there.</section><footer><b>Scouts</b> · Listen for lessons 2, 3, 5, 7. Any of the eight can earn points.</footer></article><article class="roundcard" id="card3" hidden><header><b>Mystery student 4 · Opening line</b><h3>“Can you just tell me what to do?”</h3></header><section><strong>Hidden struggles · One point each</strong><ol><li>You’ve managed a team for ten years and feel your experience is overlooked.</li><li>You feel talked down to by the way the course explains things.</li><li>You want to see how this course connects to a promotion you’re up for.</li></ol>Student, share each detail only when a question leads you there.</section><footer><b>Scouts</b> · Listen for lessons 1, 2, 3, 6. Any of the eight can earn points.</footer></article>
+<div class="panel clock"><span id="phase" role="status"></span><div id="time" role="timer">08:00</div><div class="actions"><button class="btn" id="go">Start timer</button><button class="btn gray" id="reset">Reset timer</button></div></div>
+<h2 class="t" id="tracker">Score tracker</h2><p>Use each scout’s whole-number total, including zero or negative scores. Both totals are required for an average. The highest average wins. Keep this tab open and record the result before closing it.</p>
+<div class="board"><div class="row"><label>Intern 1 · Coach in round 1<input id="name0" autocomplete="off" placeholder="Intern name"></label><label>Scout 1<input id="a0" aria-label="Round 1 Scout 1" type="number" step="1" max="12"></label><label>Scout 2<input id="b0" aria-label="Round 1 Scout 2" type="number" step="1" max="12"></label><div>Average<output id="avg0" aria-label="Round 1 average">—</output></div></div><div class="row"><label>Intern 2 · Coach in round 2<input id="name1" autocomplete="off" placeholder="Intern name"></label><label>Scout 1<input id="a1" aria-label="Round 2 Scout 1" type="number" step="1" max="12"></label><label>Scout 2<input id="b1" aria-label="Round 2 Scout 2" type="number" step="1" max="12"></label><div>Average<output id="avg1" aria-label="Round 2 average">—</output></div></div><div class="row"><label>Intern 3 · Coach in round 3<input id="name2" autocomplete="off" placeholder="Intern name"></label><label>Scout 1<input id="a2" aria-label="Round 3 Scout 1" type="number" step="1" max="12"></label><label>Scout 2<input id="b2" aria-label="Round 3 Scout 2" type="number" step="1" max="12"></label><div>Average<output id="avg2" aria-label="Round 3 average">—</output></div></div><div class="row"><label>Intern 4 · Coach in round 4<input id="name3" autocomplete="off" placeholder="Intern name"></label><label>Scout 1<input id="a3" aria-label="Round 4 Scout 1" type="number" step="1" max="12"></label><label>Scout 2<input id="b3" aria-label="Round 4 Scout 2" type="number" step="1" max="12"></label><div>Average<output id="avg3" aria-label="Round 4 average">—</output></div></div></div>
+<div class="notice reward" id="result" role="status"></div><button class="btn gray" id="clear">Clear game</button>
+<h2 class="t">How scoring works</h2>
+<p>Each scout scores the coach independently. The facilitator averages the two totals. Each coach can earn up to <strong>12 points</strong>.</p>
+<div class="g4"><div class="card top"><h4>+1 per struggle</h4><p>Count each of the three hidden struggles the coach uncovers through questions.</p></div><div class="card top"><h4>+1 per lesson</h4><p>Count each of the eight lesson concepts once when the coach uses it.</p></div><div class="card top"><h4>+1 for choice</h4><p>Award one point if the student chooses their own next step.</p></div><div class="card top"><h4>−1 for advice</h4><p>Deduct once for each time the coach gives advice. Two reactions to the same advice still count as one deduction on each scorecard.</p></div></div><h2 class="t">Debrief · 15 minutes</h2><p>Once everyone has coached, invite each intern to reflect on their experience.</p><div class="qs">
+<div class="q">Which question opened up the most? Why do you think it worked?</div>
+<div class="q">When did you feel the pull to give advice? What did you do instead?</div>
+<div class="q">Which lesson was easiest to use? Which one did you forget?</div>
+<div class="q">What's one thing you'll try on your next student interaction?</div>
+</div>
+<div class="notice reward"><strong>Celebrate the winner!</strong> Announce the result and tell the Development Program Supervisor who won so they can send Motivosity. If you’re the supervisor, send the award directly.</div></div></div></section></main><script>
+document.querySelectorAll('table.stack').forEach(t=>{const hd=t.tHead?[...t.tHead.rows[0].cells].map(c=>c.textContent):null;[...t.tBodies[0].rows].forEach(r=>[...r.cells].forEach((c,i)=>c.dataset.l=hd?hd[i]:''))});
+
+const $=id=>document.getElementById(id);
+function restore(key,fallback){try{return JSON.parse(sessionStorage.getItem(key))||fallback}catch{return fallback}}
+function store(key,data){try{sessionStorage.setItem(key,JSON.stringify(data))}catch{}}
+
+const key='mystery-facilitator-1', fresh=()=>({r:0,left:480000,end:0,fields:{}});
+let g=restore(key,fresh());
+const ids=Array.from({length:4},(_,i)=>i);
+const nameAt=i=>$('name'+i).value.trim()||'Intern '+(i+1);
+function scores(){
+ const totals=[];
+ for(const i of ids){
+ const a=$('a'+i),b=$('b'+i);
+ const valid=[a,b].every(el=>el.value!==''&&el.validity.valid);
+ const value=valid?(+a.value+ +b.value)/2:null;
+ $('avg'+i).value=valid?value:'—';
+ if(valid)totals.push([i,value]);
+ }
+ const n=g.r;
+ $('lineup').textContent='Coach · '+nameAt(n)+'   |   Student · '+nameAt((n+1)%4)+'   |   Scouts · '+nameAt((n+2)%4)+' and '+nameAt((n+3)%4);
+ const high=Math.max(...totals.map(t=>t[1]));
+ const best=totals.filter(t=>t[1]===high).map(t=>nameAt(t[0]));
+ $('result').textContent=totals.length<4?totals.length+' of 4 rounds scored. Enter both scores for each round.':(best.length>1?'Tie for first · ':'Winner · ')+best.join(' and ')+' · '+high+' points';
+ store(key,g);
+}
+function fields(){
+ for(const i of ids)for(const k of ['name','a','b']){
+ const id=k+i,e=$(id);e.value=g.fields[id]??'';
+ e.oninput=()=>{g.fields[id]=e.value;scores()};
+ }
+}
+function tick(){
+ if(g.end){g.left=Math.max(0,g.end-Date.now());if(!g.left){g.end=0;store(key,g)}}
+ let sec=Math.ceil(g.left/1000);
+ const display=[Math.floor(sec/60),sec%60].map(x=>String(x).padStart(2,'0')).join(':');
+ if($('time').textContent!==display)$('time').textContent=display;
+ const phase='Round '+(g.r+1)+' · '+(!g.left?'Time’s up! Ask for the coach’s summary.':g.end?'Coaching in progress':g.left===480000?'Ready when all three have reviewed the card':'Paused');
+ if($('phase').textContent!==phase){
+ $('phase').textContent=phase;
+ $('go').textContent=g.end?'Pause':g.left===480000?'Start timer':'Resume';
+ $('go').disabled=!g.left;
+ }
+}
+function displayRound(){
+ ids.forEach(i=>{$('card'+i).hidden=i!==g.r;$('pick'+i).setAttribute('aria-pressed',String(i===g.r))});scores();tick();
+}
+function reset(){g.left=480000;g.end=0;displayRound()}
+ids.forEach(i=>$('pick'+i).onclick=()=>{if(g.r===i)return;if((g.end||g.left>0&&g.left<480000)&&!confirm('Switch rounds and reset the timer? Scores will stay.'))return;g.r=i;reset()});
+$('go').onclick=()=>{tick();if(!g.left)return;g.end=g.end?0:Date.now()+g.left;store(key,g);tick()};
+$('reset').onclick=()=>{if(!g.left||confirm('Reset this timer to eight minutes?'))reset()};
+$('clear').onclick=()=>{if(confirm('Erase all names, scores and timer progress?')){g=fresh();fields();displayRound()}};
+fields();displayRound();setInterval(tick,250);
+
+</script>
+<script>
+(function () {
+  let lastHeight = 0;
+
+  function resizeIframe() {
+    const content = document.querySelector("main");
+
+    if (!content) return;
+
+    const height = Math.ceil(
+      content.getBoundingClientRect().height
+    ) + 10;
+
+    if (Math.abs(height - lastHeight) > 2) {
+      lastHeight = height;
+
+      window.parent.postMessage({
+        subject: "lti.frameResize",
+        height: height
+      }, "*");
+    }
+  }
+
+  window.addEventListener("load", resizeIframe);
+  window.addEventListener("resize", resizeIframe);
+
+  const observer = new ResizeObserver(resizeIframe);
+  observer.observe(document.querySelector("main"));
+
+  if (document.fonts) {
+    document.fonts.ready.then(resizeIframe);
+  }
+
+  resizeIframe();
+})();
+</script>
+</body></html>
