@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Adult Learner Experience | Adult Learning Path</title>
+<style>:root{color-scheme:light;--navy:#001731;--ink:#002855;--blue:#0070F0;--sky:#46B1EF;--lime:#97E142;--ice:#EEF6F9;--gray:#F1F1F1;--line:#B8CDDC;--text:#1a1a1a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:#fff;color:var(--text);font:16px/1.6 Arial,Helvetica,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{margin:0;font-family:Arial,Helvetica,sans-serif}
+p{margin:0 0 14px}
+strong{color:var(--ink)}
+.wrap{max-width:1180px;margin:0 auto}
+section{padding:70px 40px}
+@media(max-width:700px){section{padding:48px 18px}}
+.ice{background:var(--ice)}.gray{background:var(--gray)}.white{background:#fff}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:90px 40px 70px}
+@media(max-width:700px){.hero{padding:84px 18px 52px}}
+.big{font-size:clamp(2.8rem,8vw,5.8rem);font-weight:800;line-height:.98;letter-spacing:-.02em;color:var(--blue);text-transform:uppercase}
+.hero .big{color:#fff;text-transform:none}
+.hero .sub{font-size:clamp(1.1rem,2.2vw,1.45rem);margin:22px 0 30px;max-width:760px;color:#dfe9f5}
+.dur{background:rgba(255,255,255,.09);border-left:5px solid var(--lime);border-radius:12px;padding:20px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;max-width:900px}
+.dur b{display:block;color:var(--lime);font-size:13px;letter-spacing:.04em}
+.dur span{font-size:17px;font-weight:700}
+
+/* headings */
+.sh{font-size:clamp(1.8rem,4.2vw,3rem);font-weight:700;color:var(--ink);line-height:1.08;margin:8px 0 18px}
+.lead{font-size:18px;max-width:760px;margin-bottom:34px}
+h3.t{font-size:clamp(1.3rem,2.4vw,1.6rem);color:var(--ink);margin:46px 0 18px}
+.card h4{font-size:18.7px;color:var(--ink);margin-bottom:8px}
+
+/* grids + cards */
+.g2,.g3,.g4{display:grid;gap:22px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.card{background:#fff;border-radius:14px;padding:25px;box-shadow:0 8px 24px rgba(0,23,49,.08);border:1px solid rgba(0,40,85,.06)}
+.top{border-top:5px solid var(--sky)}
+.left{border-left:6px solid var(--sky)}
+.card p:last-child,.card ul:last-child{margin-bottom:0}
+.num{display:flex;gap:16px;align-items:flex-start}
+.n{flex:none;width:42px;height:42px;border-radius:50%;background:var(--lime);color:var(--navy);font-weight:800;display:grid;place-items:center;font-size:18px}
+ul{margin:0 0 14px;padding-left:22px}li{margin-bottom:6px}
+.k{color:var(--ink);font-weight:700}
+
+/* tables */
+.tcard{background:#fff;border-radius:14px;box-shadow:0 8px 24px rgba(0,23,49,.08);overflow:hidden}
+table{border-collapse:collapse;width:100%}
+th{background:var(--ink);color:#fff;text-align:left;padding:14px 16px;font-size:15px}
+td{padding:13px 16px;border-top:1px solid #e3e9ef;vertical-align:top}
+td:first-child{color:var(--ink);font-weight:700}
+@media(max-width:700px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding:10px 14px;border-top:1px solid #e3e9ef}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em}.stack td[data-l=""]{padding-inline-start:0}.stack td[data-l=""]::before{display:none}.stack td::before{content:attr(data-l);float:left;width:8em;margin-left:-8.5em;color:#5b6b7d;font-weight:700;font-size:13px}}
+
+/* quotes + example */
+.qs{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.q{background:#fff;border-radius:12px;padding:18px 20px;border-left:5px solid var(--blue);box-shadow:0 4px 14px rgba(0,23,49,.06);font-size:16.5px;color:var(--ink)}
+.q small{display:block;color:#5b6b7d;font-size:13px;margin-top:6px}
+.ex{background:var(--ice);border-radius:14px;padding:26px;border-left:6px solid var(--lime)}
+.white .ex,.gray .ex{background:#fff}
+.ex .lbl{font-weight:800;color:var(--blue);margin-bottom:8px}
+.bar{background:var(--navy);color:#fff;border-radius:14px;padding:22px 26px;font-weight:700;text-align:center;font-size:clamp(1.1rem,2.4vw,1.5rem);border-bottom:6px solid var(--lime);margin-top:34px}
+
+/* activity panel */
+.panel{background:var(--navy);color:#fff;border-radius:18px;padding:32px;margin-top:46px}
+@media(max-width:700px){.panel{padding:22px}}
+.panel h3{color:#fff;font-size:clamp(1.3rem,2.4vw,1.7rem);margin-bottom:6px}
+.panel .tag{display:inline-block;background:var(--lime);color:var(--navy);font-weight:800;font-size:13px;border-radius:999px;padding:4px 12px;margin-bottom:14px}
+.panel strong{color:var(--lime)}
+.panel ol,.panel ul{padding-left:22px}
+.chips{display:grid;gap:10px;margin-top:10px}
+.chip{background:#174A79;border:2px solid var(--sky);border-radius:12px;padding:12px 16px}
+
+/* buttons */
+.btn{appearance:none;border:0;background:var(--blue);color:#fff;font:700 16px Arial,sans-serif;border-radius:9px;padding:14px 24px;min-height:48px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible,.flip:focus-visible,.chk:focus-within{outline:3px solid var(--lime);outline-offset:3px}
+.btn.ghost{background:#fff;color:var(--ink);border:2px solid var(--ink)}
+.btn.gray{background:var(--gray);color:var(--ink);border:2px solid var(--line)}
+.btn[disabled]{background:#A6A6A6;cursor:default;filter:none}
+.done-row{margin-top:40px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.okmsg{background:#EAF7DF;border-left:5px solid var(--lime);color:#234E00;border-radius:10px;padding:12px 18px;font-weight:700}
+
+
+main{display:flow-root;overflow-wrap:anywhere}
+section,.hero{padding-block:clamp(28px,4vw,54px)}
+.big{font-size:clamp(2rem,5vw,4rem);line-height:1.1;text-transform:none;color:var(--ink)}
+.kicker{color:#005bbf;font-weight:bold;letter-spacing:.09em;text-transform:uppercase;font-size:.9rem;margin-bottom:10px}
+h1.big{margin-bottom:24px}
+.btn{background:#005cbf}
+.panel strong{color:white}
+.requirement{display:grid;grid-template-columns:26% 1fr;gap:20px;align-items:center;margin:14px 0}
+.requirement p{margin:0}
+input[type=text],textarea{width:100%;padding:12px;font:inherit;border:1px solid #829ab5;border-radius:8px;margin:8px 0 14px}
+textarea{min-height:140px}
+form{max-width:720px}
+[role=status]{margin-top:14px;font-weight:bold}
+@media(max-width:700px){.requirement{grid-template-columns:1fr;gap:8px}.dur{grid-template-columns:1fr}.tally .ct{flex-wrap:wrap}}
+</style></head>
+<body><main>
+<section class="white"><div class="wrap"><p class="kicker">Adult Learning Path · Step 5</p><h1 class="big">The Adult Learner Experience</h1>
+<div class="body">
+<p class="lead">Adult students bring jobs, families, and years of life into every course. That's both a strength and a strain. Coaches who see the whole person ask better questions and build plans that fit real life.</p>
+<div class="g2">
+<div class="card top num"><div class="n">1</div><div>Describe what makes adult learners different from traditional students.</div></div>
+<div class="card top num"><div class="n">2</div><div>Name the common pressures: competing responsibilities, time away, many roles, academic anxiety, and pressure to succeed.</div></div>
+<div class="card top num"><div class="n">3</div><div>Ask about a student's life without prying or judging.</div></div>
+<div class="card top num"><div class="n">4</div><div>Adjust a plan so it fits the student's real life.</div></div>
+</div>
+<h3 class="t">Who adult learners are</h3>
+<div class="g2">
+<div class="card left"><p><strong>Common traits:</strong> over 24, working full time, studying part time, paying their own way, raising kids or caring for others, single parents, or holding a GED. Most college students today have at least one of these.</p></div>
+<div class="card left"><p>Each trait adds risk of stopping. <strong>Not because of ability, but because of time and load.</strong></p></div>
+<div class="card left"><p>Life outside school decides whether they stay more than anything else: work hours, family, money, and support at home.</p></div>
+<div class="card left"><p>They also bring <strong>real strengths:</strong> work experience, maturity, clear goals, and the habit of managing their own lives.</p></div>
+</div>
+<h3 class="t">The five pressures</h3>
+<div class="tcard"><table class="stack"><thead><tr><th>Pressure</th><th>What it looks like</th><th>What you might hear</th><th>What helps</th></tr></thead><tbody>
+<tr><td>Competing responsibilities</td><td>Work shifts, kids, aging parents, and bills all compete with school. When something gives, it's usually school.</td><td>"I just didn't have time this week."</td><td>Treat time as the real limit, not motivation. Plan around the week they actually have.</td></tr>
+<tr><td>Returning after a long time away</td><td>Rusty study skills, new tech, and feeling like an outsider. Over time many go from "I don't belong" to "I can do this" as they use their life experience.</td><td>"I forgot how to be a student."</td><td>Treat them as a real student from day one. Point to skills they already use at work.</td></tr>
+<tr><td>Many roles</td><td>Parent, employee, partner, caregiver, student. Roles clash (a sick kid on exam day), pile up (too much total), and spill over (work stress follows them to the study desk). Women often carry more of the load.</td><td>"I feel like I'm failing at everything."</td><td>Name the roles together. Ask who can help carry one. Support from family and friends is a big reason students stay.</td></tr>
+<tr><td>Academic anxiety</td><td>Fear of tests, of math, of looking dumb, and of not knowing the "rules" of college. Anxiety uses up mental energy, so it lowers performance directly.</td><td>"I freeze up as soon as the exam starts."</td><td>Normalize it, make the unknown known (how the OA works, where to get help), and build small wins (see Module 4).</td></tr>
+<tr><td>Pressure to succeed</td><td>Money spent, family watching, an employer paying, or being the first in the family. High stakes can push people forward or freeze them.</td><td>"I can't mess this up. Everyone's counting on me."</td><td>Help separate "this matters" from "this has to be perfect."</td></tr>
+</tbody></table></div>
+<p style="margin-top:18px">Many adult students think about quitting because of role conflict, but most push through. <strong>A coach who notices the strain early</strong> can help them find the support they need to stay.</p>
+<h3 class="t">Coaching questions</h3>
+<div class="qs">
+<div class="q">"What else is on your plate right now besides school?"</div>
+<div class="q">"What does a normal week look like for you? Where does school fit?"</div>
+<div class="q">"How long has it been since you were last in school? What feels different?"</div>
+<div class="q">"What from your job or life could help you in this course?"</div>
+<div class="q">"Who's in your corner at home or at work?"</div>
+<div class="q">"What would happen if this term took a little longer? What would change?"</div>
+</div>
+<h3 class="t">Quick example</h3>
+<div class="ex"><div class="lbl">On a call</div><p>A student keeps missing study goals. The coach asks what else is going on. The student shares they just took on care for a parent. The coach asks who else could help with that, and the student mentions a sister nearby. The plan shifts from "study more" to "what's realistic this month," with two study blocks on the days the sister covers.</p></div>
+<div class="panel"><span class="tag">Practice activity · 15 minutes · groups of 4</span><h3>A Week in Their Shoes</h3>
+<p>Each person gets a student profile and maps out that student's real week: work, sleep, family, commute, and everything else. Then they find <strong>where study time actually fits.</strong> The group shares and comes up with the best questions to ask that student.</p>
+<div class="chips">
+<div class="chip">A single dad working 50 hours a week in retail management, with two kids under 10.</div>
+<div class="chip">A 52-year-old returning after 30 years, caring for a parent with dementia.</div>
+<div class="chip">A night-shift nursing assistant, first in the family to go to college, whose family keeps asking when she'll finish.</div>
+<div class="chip">A military spouse who just moved, has a new baby, and works part time from home.</div>
+</div></div>
+</div></div></section>
+</main>
+<script>
+document.querySelectorAll('table.stack').forEach(t=>{const hd=t.tHead?[...t.tHead.rows[0].cells].map(c=>c.textContent):null;[...t.tBodies[0].rows].forEach(r=>[...r.cells].forEach((c,i)=>c.dataset.l=hd?hd[i]:''))});
+
+</script>
+<script>
+(function () {
+  let lastHeight = 0;
+
+  function resizeIframe() {
+    const content = document.querySelector("main");
+
+    if (!content) return;
+
+    const height = Math.ceil(
+      content.getBoundingClientRect().height
+    ) + 10;
+
+    if (Math.abs(height - lastHeight) > 2) {
+      lastHeight = height;
+
+      window.parent.postMessage({
+        subject: "lti.frameResize",
+        height: height
+      }, "*");
+    }
+  }
+
+  window.addEventListener("load", resizeIframe);
+  window.addEventListener("resize", resizeIframe);
+
+  const observer = new ResizeObserver(resizeIframe);
+  observer.observe(document.querySelector("main"));
+
+  if (document.fonts) {
+    document.fonts.ready.then(resizeIframe);
+  }
+
+  resizeIframe();
+})();
+</script>
+</body></html>
