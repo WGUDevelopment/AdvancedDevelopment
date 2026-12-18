@@ -1,5 +1,4 @@
 <!doctype html>
-
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Relevance and Value | Adult Learning Path</title>
@@ -40,7 +39,7 @@ h3.t{font-size:clamp(1.3rem,2.4vw,1.6rem);color:var(--ink);margin:46px 0 18px}
 .card{background:#fff;border-radius:14px;padding:25px;box-shadow:0 8px 24px rgba(0,23,49,.08);border:1px solid rgba(0,40,85,.06)}
 .top{border-top:5px solid var(--sky)}
 .left{border-left:6px solid var(--sky)}
-.card p:last-child,.card ul
+.card p:last-child,.card ul:last-child{margin-bottom:0}
 .num{display:flex;gap:16px;align-items:flex-start}
 .n{flex:none;width:42px;height:42px;border-radius:50%;background:var(--lime);color:var(--navy);font-weight:800;display:grid;place-items:center;font-size:18px}
 ul{margin:0 0 14px;padding-left:22px}li{margin-bottom:6px}
@@ -83,6 +82,7 @@ td:first-child{color:var(--ink);font-weight:700}
 .done-row{margin-top:40px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
 .okmsg{background:#EAF7DF;border-left:5px solid var(--lime);color:#234E00;border-radius:10px;padding:12px 18px;font-weight:700}
 
+
 main{display:flow-root;overflow-wrap:anywhere}
 section,.hero{padding-block:clamp(28px,4vw,54px)}
 .big{font-size:clamp(2rem,5vw,4rem);line-height:1.1;text-transform:none;color:var(--ink)}
@@ -102,8 +102,11 @@ form{max-width:720px}
 .interest li.num{margin:0;padding:20px 0;border-top:1px solid #bbcfdc}
 .interest h4{margin:5px 0 8px;color:var(--navy);font-size:1.2rem}
 .interest p{margin:0}
+</style><style>
+main .g3 .card.left,main .g3 .card.left>h4,main .g3 .card.left>p,main p.relevance-text{display:block;min-width:0;white-space:normal;word-break:normal}
+main .g3 .card.left>h4{font-weight:700;line-height:1.3;margin:0 0 12px}
+main p.relevance-text strong{display:inline}
 </style></head>
-
 <body><main>
 <section class="ice"><div class="wrap"><p class="kicker">Step 6</p><h1 class="big">Relevance and Value</h1>
 <div class="body">
@@ -111,9 +114,9 @@ form{max-width:720px}
 <h3 class="t">Expectancy-value theory</h3>
 <div class="bar" style="margin-top:0">Effort = "Can I do this?" × "Is it worth it?"<br><span style="font-weight:400;font-size:.72em">A student who answers “no” to either question may struggle to get started or keep going.</span></div>
 <div class="g3" style="margin-top:22px">
-<div class="card left"><p><strong>What will it cost me?</strong> A student might see the value in a course and still hesitate to invest time in it. Studying could mean missing family dinners, adding stress to a busy week, or risking another disappointing result.</p></div>
-<div class="card left"><p>Students’ answers to “Can I do this?” and “Is it worth it?” are shaped by past experience and by messages from those around them. A student who often heard “You’re a natural at writing” may feel ready to tackle an essay. Hearing a coworker dismiss the course as busywork could make that same student question its value.</p></div>
-<div class="card left"><p><strong>“This is pointless” doesn’t always mean a student doubts the value of the work.</strong> Sometimes you’re hearing frustration. A student who has tried the same problem several times may be wondering, “Can I do this?” Ask what was happening just before they started feeling that way.</p></div>
+<div class="card left"><h4>What will it cost me?</h4><p>A student might see the value in a course and still hesitate to invest time in it. Studying could mean missing family dinners, adding stress to a busy week, or risking another disappointing result.</p></div>
+<div class="card left"><h4>What shapes a student’s answers?</h4><p>Students’ answers to “Can I do this?” and “Is it worth it?” are shaped by past experience and by messages from those around them. A student who often heard “You’re a natural at writing” may feel ready to tackle an essay. Hearing a coworker dismiss the course as busywork could make that same student question its value.</p></div>
+<div class="card left"><h4>“This is pointless” doesn’t always mean a student doubts the value of the work.</h4><p>Sometimes you’re hearing frustration. A student who has tried the same problem several times may be wondering, “Can I do this?” Ask what was happening just before they started feeling that way.</p></div>
 </div>
 <h3 class="t">What makes a course worth the effort?</h3>
 <p>Three students might value the same writing course for different reasons. One enjoys telling stories. Another wants to become a manager who can explain decisions clearly. A third might see an immediate use for the next assignment at work. As you listen, notice which kinds of value the student describes and what they feel they’ll have to give up to pursue them.</p>
@@ -124,9 +127,7 @@ form{max-width:720px}
 <tr><td>Cost</td><td>What do I have to give up?</td><td>"This takes time from my kids." "I'm scared I'll fail."</td></tr>
 </tbody></table></div>
 <h3 class="t">Perceived relevance</h3>
-<p>Perceived relevance is the connection a student sees between what they’re learning and something that matters to them. You might see a dozen uses for statistics, but which of those would make a difference in this student’s life? <strong>Give the student room to make that connection in their own words.</strong></p>
-<p>For example, a student who manages a retail team might mention that sales went up after a schedule change. Ask what they’d want to know before deciding whether to keep the new schedule. As they talk through which weeks they’d compare and why, they may recognize a use for the data skills they’re practicing in class.</p>
-<p>Revisit that connection as the course progresses. The next time you meet, ask whether anything they’ve learned has changed how they look at their sales reports. Their answer can help you discover what they’re curious about now.</p>
+<p class="relevance-text">Perceived relevance is the connection a student sees between what they’re learning and something that matters to them. You might see a dozen uses for statistics, but which of those would make a difference in this student’s life? <strong>Give the student room to make that connection in their own words.</strong> For example, a student who manages a retail team might mention that sales went up after a schedule change. Ask what they’d want to know before deciding whether to keep the new schedule. As they talk through which weeks they’d compare and why, they may recognize a use for the data skills they’re practicing in class. Revisit that connection as the course progresses. The next time you meet, ask whether anything they’ve learned has changed how they look at their sales reports. Their answer can help you discover what they’re curious about now.</p>
 <h3 class="t">Gen ed courses</h3>
 <p>Students sometimes see general education courses as requirements to get through before they can focus on their chosen field. A student preparing for a career in healthcare might wonder why they need a humanities course. They may already know how important it is to understand a patient’s perspective, even if they haven’t connected that skill to the course.</p>
 <p><strong>Peer navigators can help students explore the skills behind the course title.</strong> Ask what situations they expect to face at work and what those situations will require of them. Use the examples below to recognize possible connections as you listen. Let the student decide which ones feel relevant.</p>
@@ -169,38 +170,36 @@ document.querySelectorAll('table.stack').forEach(t=>{const hd=t.tHead?[...t.tHea
 (function () {
   let lastHeight = 0;
 
-function resizeIframe() {
-const content = document.querySelector("main");
+  function resizeIframe() {
+    const content = document.querySelector("main");
 
-if (!content) return;
+    if (!content) return;
 
-const height = Math.ceil(
-  content.getBoundingClientRect().height
-) + 10;
+    const height = Math.ceil(
+      content.getBoundingClientRect().height
+    ) + 10;
 
-if (Math.abs(height - lastHeight) > 2) {
-  lastHeight = height;
+    if (Math.abs(height - lastHeight) > 2) {
+      lastHeight = height;
 
-  window.parent.postMessage({
-    subject: "lti.frameResize",
-    height: height
-  }, "*");
-}
+      window.parent.postMessage({
+        subject: "lti.frameResize",
+        height: height
+      }, "*");
+    }
+  }
 
-}
+  window.addEventListener("load", resizeIframe);
+  window.addEventListener("resize", resizeIframe);
 
-window.addEventListener("load", resizeIframe);
-window.addEventListener("resize", resizeIframe);
+  const observer = new ResizeObserver(resizeIframe);
+  observer.observe(document.querySelector("main"));
 
-const observer = new ResizeObserver(resizeIframe);
-observer.observe(document.querySelector("main"));
+  if (document.fonts) {
+    document.fonts.ready.then(resizeIframe);
+  }
 
-if (document.fonts) {
-document.fonts.ready.then(resizeIframe);
-}
-
-resizeIframe();
+  resizeIframe();
 })();
 </script>
-
 </body></html>
