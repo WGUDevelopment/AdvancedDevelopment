@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mystery Student Challenge | Adult Learning Path</title>
+<style>:root{color-scheme:light;--navy:#001731;--ink:#002855;--blue:#0070F0;--sky:#46B1EF;--lime:#97E142;--ice:#EEF6F9;--gray:#F1F1F1;--line:#B8CDDC;--text:#1a1a1a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:#fff;color:var(--text);font:16px/1.6 Arial,Helvetica,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{margin:0;font-family:Arial,Helvetica,sans-serif}
+p{margin:0 0 14px}
+strong{color:var(--ink)}
+.wrap{max-width:1180px;margin:0 auto}
+section{padding:70px 40px}
+@media(max-width:700px){section{padding:48px 18px}}
+.ice{background:var(--ice)}.gray{background:var(--gray)}.white{background:#fff}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:90px 40px 70px}
+@media(max-width:700px){.hero{padding:84px 18px 52px}}
+.big{font-size:clamp(2.8rem,8vw,5.8rem);font-weight:800;line-height:.98;letter-spacing:-.02em;color:var(--blue);text-transform:uppercase}
+.hero .big{color:#fff;text-transform:none}
+.hero .sub{font-size:clamp(1.1rem,2.2vw,1.45rem);margin:22px 0 30px;max-width:760px;color:#dfe9f5}
+.dur{background:rgba(255,255,255,.09);border-left:5px solid var(--lime);border-radius:12px;padding:20px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;max-width:900px}
+.dur b{display:block;color:var(--lime);font-size:13px;letter-spacing:.04em}
+.dur span{font-size:17px;font-weight:700}
+
+/* headings */
+.sh{font-size:clamp(1.8rem,4.2vw,3rem);font-weight:700;color:var(--ink);line-height:1.08;margin:8px 0 18px}
+.lead{font-size:18px;max-width:760px;margin-bottom:34px}
+h3.t{font-size:clamp(1.3rem,2.4vw,1.6rem);color:var(--ink);margin:46px 0 18px}
+.card h4{font-size:18.7px;color:var(--ink);margin-bottom:8px}
+
+/* grids + cards */
+.g2,.g3,.g4{display:grid;gap:22px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.card{background:#fff;border-radius:14px;padding:25px;box-shadow:0 8px 24px rgba(0,23,49,.08);border:1px solid rgba(0,40,85,.06)}
+.top{border-top:5px solid var(--sky)}
+.left{border-left:6px solid var(--sky)}
+.card p:last-child,.card ul:last-child{margin-bottom:0}
+.num{display:flex;gap:16px;align-items:flex-start}
+.n{flex:none;width:42px;height:42px;border-radius:50%;background:var(--lime);color:var(--navy);font-weight:800;display:grid;place-items:center;font-size:18px}
+ul{margin:0 0 14px;padding-left:22px}li{margin-bottom:6px}
+.k{color:var(--ink);font-weight:700}
+
+/* tables */
+.tcard{background:#fff;border-radius:14px;box-shadow:0 8px 24px rgba(0,23,49,.08);overflow:hidden}
+table{border-collapse:collapse;width:100%}
+th{background:var(--ink);color:#fff;text-align:left;padding:14px 16px;font-size:15px}
+td{padding:13px 16px;border-top:1px solid #e3e9ef;vertical-align:top}
+td:first-child{color:var(--ink);font-weight:700}
+@media(max-width:700px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding:10px 14px;border-top:1px solid #e3e9ef}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em}.stack td[data-l=""]{padding-inline-start:0}.stack td[data-l=""]::before{display:none}.stack td::before{content:attr(data-l);float:left;width:8em;margin-left:-8.5em;color:#5b6b7d;font-weight:700;font-size:13px}}
+
+/* quotes + example */
+.qs{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.q{background:#fff;border-radius:12px;padding:18px 20px;border-left:5px solid var(--blue);box-shadow:0 4px 14px rgba(0,23,49,.06);font-size:16.5px;color:var(--ink)}
+.q small{display:block;color:#5b6b7d;font-size:13px;margin-top:6px}
+.ex{background:var(--ice);border-radius:14px;padding:26px;border-left:6px solid var(--lime)}
+.white .ex,.gray .ex{background:#fff}
+.ex .lbl{font-weight:800;color:var(--blue);margin-bottom:8px}
+.bar{background:var(--navy);color:#fff;border-radius:14px;padding:22px 26px;font-weight:700;text-align:center;font-size:clamp(1.1rem,2.4vw,1.5rem);border-bottom:6px solid var(--lime);margin-top:34px}
+
+/* activity panel */
+.panel{background:var(--navy);color:#fff;border-radius:18px;padding:32px;margin-top:46px}
+@media(max-width:700px){.panel{padding:22px}}
+.panel h3{color:#fff;font-size:clamp(1.3rem,2.4vw,1.7rem);margin-bottom:6px}
+.panel .tag{display:inline-block;background:var(--lime);color:var(--navy);font-weight:800;font-size:13px;border-radius:999px;padding:4px 12px;margin-bottom:14px}
+.panel strong{color:var(--lime)}
+.panel ol,.panel ul{padding-left:22px}
+.chips{display:grid;gap:10px;margin-top:10px}
+.chip{background:#174A79;border:2px solid var(--sky);border-radius:12px;padding:12px 16px}
+
+/* buttons */
+.btn{appearance:none;border:0;background:var(--blue);color:#fff;font:700 16px Arial,sans-serif;border-radius:9px;padding:14px 24px;min-height:48px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible,.flip:focus-visible,.chk:focus-within{outline:3px solid var(--lime);outline-offset:3px}
+.btn.ghost{background:#fff;color:var(--ink);border:2px solid var(--ink)}
+.btn.gray{background:var(--gray);color:var(--ink);border:2px solid var(--line)}
+.btn[disabled]{background:#A6A6A6;cursor:default;filter:none}
+.done-row{margin-top:40px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.okmsg{background:#EAF7DF;border-left:5px solid var(--lime);color:#234E00;border-radius:10px;padding:12px 18px;font-weight:700}
+
+
+main{display:flow-root;overflow-wrap:anywhere}
+section,.hero{padding-block:clamp(28px,4vw,54px)}
+.big{font-size:clamp(2rem,5vw,4rem);line-height:1.1;text-transform:none;color:var(--ink)}
+.kicker{color:#005bbf;font-weight:bold;letter-spacing:.09em;text-transform:uppercase;font-size:.9rem;margin-bottom:10px}
+h1.big{margin-bottom:24px}
+.btn{background:#005cbf}
+.panel strong{color:white}
+.requirement{display:grid;grid-template-columns:26% 1fr;gap:20px;align-items:center;margin:14px 0}
+.requirement p{margin:0}
+input[type=text],textarea{width:100%;padding:12px;font:inherit;border:1px solid #829ab5;border-radius:8px;margin:8px 0 14px}
+textarea{min-height:140px}
+form{max-width:720px}
+[role=status]{margin-top:14px;font-weight:bold}
+@media(max-width:700px){.requirement{grid-template-columns:1fr;gap:8px}.dur{grid-template-columns:1fr}.tally .ct{flex-wrap:wrap}}
+/* mystery student */
+.flips{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.flip{appearance:none;border:0;padding:0;background:none;text-align:left;cursor:pointer;perspective:1000px;min-height:300px;font:inherit}
+.inner{position:relative;width:100%;height:100%;min-height:300px;transition:transform .6s;transform-style:preserve-3d}
+.flip[aria-pressed=true] .inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:16px;padding:24px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column}
+.front{background:#fff;border-top:5px solid var(--sky);box-shadow:0 8px 24px rgba(0,23,49,.1);justify-content:space-between}
+.front .who{font-size:13px;font-weight:800;color:var(--blue)}
+.front .line{font-size:22px;font-weight:700;color:var(--ink);line-height:1.25}
+.front .hint{font-size:14px;color:#5b6b7d}
+.back{background:#174A79;color:#fff;transform:rotateY(180deg);border:2px solid var(--sky);gap:10px;font-size:15.5px}
+.back b{color:var(--lime)}
+.mods{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.mods span{background:var(--lime);color:var(--navy);font-weight:800;font-size:12.5px;border-radius:999px;padding:3px 10px}
+.sc{display:grid;gap:10px}
+.chk{display:flex;gap:14px;align-items:center;background:rgba(255,255,255,.06);border:2px solid rgba(70,177,239,.5);border-radius:12px;padding:12px 16px;cursor:pointer;min-height:52px}
+.chk input{width:22px;height:22px;accent-color:var(--lime);flex:none}
+.chk .m{font-weight:700;min-width:12em}
+.chk .w{color:#c9d8e8;font-size:15px}
+@media(max-width:700px){.chk{flex-wrap:wrap}.chk .m{min-width:0}}
+.tally{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin:22px 0}
+.ct{background:rgba(255,255,255,.06);border-radius:12px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ct .lab{font-weight:700;font-size:15px}
+.ct .lab small{display:block;color:#c9d8e8;font-weight:400}
+.step{display:flex;align-items:center;gap:8px}
+.step button{width:44px;height:44px;border-radius:50%;border:2px solid var(--sky);background:#174A79;color:#fff;font-size:20px;font-weight:800;cursor:pointer}
+.step output{min-width:2ch;text-align:center;font-weight:800;font-size:20px}
+.total{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:var(--lime);color:var(--navy);border-radius:14px;padding:18px 24px;font-weight:800;font-size:20px}
+.total output{font-size:40px}
+.flip .inner{display:grid;height:auto}.flip .face{position:relative;grid-area:1/1}.flip{font:inherit}.flip:focus-visible{outline-color:#005bbf}</style></head>
+<body><main>
+<section class="white"><div class="wrap"><p class="kicker">Adult Learning Path · Step 9</p><h1 class="big">Mystery Student Challenge</h1>
+<div class="body">
+<p class="lead">Coach a "mystery student" whose real struggles are hidden. You have to use questions to uncover them. It pulls in all 8 modules and works in the same groups of 4.</p>
+<div class="g3">
+<div class="card top num"><div class="n">1</div><div>Use questions to uncover what's really going on with a student.</div></div>
+<div class="card top num"><div class="n">2</div><div>Pull ideas from any of the 8 modules in a live conversation.</div></div>
+<div class="card top num"><div class="n">3</div><div>Coach without giving advice.</div></div>
+</div>
+<h3 class="t">Setup (about 60 minutes per group of 4)</h3>
+<div class="g3">
+<div class="card left"><h4>Secret cards</h4><p>Each person gets a secret Mystery Student card. The opening line is on the front. Hidden struggles are on the back, with no one else seeing it.</p></div>
+<div class="card left"><h4>Rotating roles</h4><p><strong>Student</strong> plays the card. <strong>Coach</strong> asks questions. Two <strong>Scouts</strong> listen and score.</p></div>
+<div class="card left"><h4>Timing</h4><p>Four rounds of about 10 minutes, so everyone plays each role. Then a 15-minute debrief.</p></div>
+</div>
+<h3 class="t">How a round works</h3>
+<div class="g4">
+<div class="card left num"><div class="n">1</div><div>The Student reads only the opening line.</div></div>
+<div class="card left num"><div class="n">2</div><div>The Coach has 8 minutes. The Student only gives up a hidden struggle when the Coach asks a question that gets close to it.</div></div>
+<div class="card left num"><div class="n">3</div><div>Scouts tick off each module they hear on the scorecard.</div></div>
+<div class="card left num"><div class="n">4</div><div>At the end, the Coach guesses the hidden struggles. The Student flips the card.</div></div>
+</div>
+<h3 class="t">Sample Mystery Student cards</h3>
+<p>Click a card to flip it. Student only: don't show the back.</p>
+<div class="flips" id="flips"></div>
+<p style="margin-top:16px;color:#5b6b7d">You can also write your own cards based on real (anonymous) students you've coached.</p>
+
+<div class="panel"><span class="tag">Scout scorecard</span><h3>Tick each module you hear</h3>
+<p style="color:#c9d8e8">Use one scorecard per round. Reset between rounds.</p>
+<div class="sc" id="sc"></div>
+<div class="tally">
+<div class="ct"><div class="lab">Hidden struggles found<small>+1 each</small></div><div class="step"><button data-c="s" data-d="-1" aria-label="Fewer struggles">−</button><output id="cs">0</output><button data-c="s" data-d="1" aria-label="More struggles">+</button></div></div>
+<div class="ct"><div class="lab">"Advice!" calls<small>−1 each</small></div><div class="step"><button data-c="a" data-d="-1" aria-label="Fewer advice calls">−</button><output id="ca">0</output><button data-c="a" data-d="1" aria-label="More advice calls">+</button></div></div>
+<label class="ct" style="cursor:pointer"><div class="lab">Student made their own choice<small>+1</small></div><input type="checkbox" id="cc" style="width:26px;height:26px;accent-color:var(--lime)"></label>
+</div>
+<div class="total"><span>Round score</span><output id="tot">0</output></div>
+<div style="margin-top:18px"><button class="btn gray" id="rs">Reset scorecard</button></div>
+</div>
+
+<h3 class="t">Scoring</h3>
+<div class="g4">
+<div class="card top"><h4>+1</h4><p>For each hidden struggle the Coach uncovers.</p></div>
+<div class="card top"><h4>+1</h4><p>For each module the Scouts heard used.</p></div>
+<div class="card top"><h4>+1</h4><p>If the student ends with a choice they made themselves.</p></div>
+<div class="card top"><h4>−1</h4><p>Each time the Coach gives advice instead of asking. Scouts call it out with "Advice!"</p></div>
+</div>
+<p style="margin-top:18px">Highest total after 4 rounds wins bragging rights, or a small prize.</p>
+<h3 class="t">Debrief questions</h3>
+<div class="qs">
+<div class="q">Which question opened up the most? Why do you think it worked?</div>
+<div class="q">When did you feel the pull to give advice? What did you do instead?</div>
+<div class="q">Which module was easiest to use? Which one did you forget?</div>
+<div class="q">What's one thing you'll try on your next real call?</div>
+</div>
+</div></div></section>
+</main>
+<script>
+document.querySelectorAll('table.stack').forEach(t=>{const hd=t.tHead?[...t.tHead.rows[0].cells].map(c=>c.textContent):null;[...t.tBodies[0].rows].forEach(r=>[...r.cells].forEach((c,i)=>c.dataset.l=hd?hd[i]:''))});
+const cards=[
+ {line:"Gen ed is a waste of my time.",hidden:"Hasn't been in school in 15 years, feels like everyone else is smarter, and doesn't see how writing connects to the IT job they want.",mods:[4,5,6,7]},
+ {line:"I just need to study harder.",hidden:"Rereads the chapter 3 times, crams on Saturdays, failed the OA once and now thinks \u201cI'm just bad at math.\u201d",mods:[4,8]},
+ {line:"I'm fine, just busy.",hidden:"New baby, works nights, forgot why they started, feels alone and hasn't told anyone they're struggling.",mods:[2,3,5,7]},
+ {line:"Can you just tell me what to do?",hidden:"Managed a team for 10 years, feels talked down to by the course, wants it to connect to a promotion they're up for.",mods:[1,2,3,6]}
+];
+const score=[
+ ['1. Andragogy','Asks why it matters; student picks the plan'],
+ ['2. Motivation','Finds the student\u2019s deeper \u201cwhy\u201d'],
+ ['3. Self-determination','Gives choice, points out progress, shows connection'],
+ ['4. Self-efficacy','Turns \u201cI\u2019m not smart\u201d into something fixable'],
+ ['5. Adult learner experience','Asks about life outside school'],
+ ['6. Relevance and value','Student finds their own reason the course matters'],
+ ['7. Belonging','Makes it safe to share; normalizes struggle'],
+ ['8. Learning strategies','Student picks a strategy and an if-then plan']
+];
+const $=id=>document.getElementById(id);
+$('flips').innerHTML=cards.map((c,i)=>`<button class="flip" aria-pressed="false" aria-label="Mystery Student card ${i+1}"><div class="inner"><div class="face front"><span class="who">Mystery Student ${i+1}</span><span class="line">\u201c${c.line}\u201d</span><span class="hint">Click to flip</span></div><div class="face back"><b>Hidden struggles</b><span>${c.hidden}</span><div class="mods">${c.mods.map(m=>`<span>Module ${m}</span>`).join('')}</div></div></div></button>`).join('');
+$('sc').innerHTML=score.map((s,i)=>`<label class="chk"><input type="checkbox" id="sm${i}"><span class="m">${s[0]}</span><span class="w">${s[1]}</span></label>`).join('');
+
+let st={s:0,a:0,c:false,m:[],f:[]};
+try{Object.assign(st,JSON.parse(sessionStorage.getItem('adult-challenge-v1')||'{}'))}catch{}
+function save(){try{sessionStorage.setItem('adult-challenge-v1',JSON.stringify(st))}catch{}}
+function render(){
+document.querySelectorAll('.flip').forEach((el,i)=>{
+ const flipped=st.f.includes(i);
+ el.setAttribute('aria-pressed',String(flipped));
+ el.setAttribute('aria-label','Mystery Student '+(i+1)+'. '+(flipped?cards[i].hidden+' Modules '+cards[i].mods.join(', '):cards[i].line)+'. Flip card.');
+});
+ score.forEach((_,i)=>$('sm'+i).checked=st.m.includes(i));
+ $('cs').value=st.s;$('ca').value=st.a;$('cc').checked=st.c;
+ $('tot').value=st.s+st.m.length+(st.c?1:0)-st.a;
+}
+document.addEventListener('click',e=>{
+ const f=e.target.closest('.flip');
+ if(f){const i=[...document.querySelectorAll('.flip')].indexOf(f);st.f=st.f.includes(i)?st.f.filter(x=>x!==i):[...st.f,i];save();render();return}
+ const c=e.target.closest('[data-c]');
+ if(c){const k=c.dataset.c;st[k]=Math.max(0,st[k]+ +c.dataset.d);save();render();return}
+ if(e.target.id==='rs'){st.s=0;st.a=0;st.c=false;st.m=[];save();render()}
+});
+document.addEventListener('change',e=>{
+ const t=e.target;
+ if(t.id==='cc'){st.c=t.checked}
+ else if(/^sm\d$/.test(t.id)){const i=+t.id.slice(2);st.m=t.checked?[...new Set([...st.m,i])]:st.m.filter(x=>x!==i)}
+ else return;
+ save();render();
+});
+render();
+</script>
+<script>
+(function () {
+  let lastHeight = 0;
+
+  function resizeIframe() {
+    const content = document.querySelector("main");
+
+    if (!content) return;
+
+    const height = Math.ceil(
+      content.getBoundingClientRect().height
+    ) + 10;
+
+    if (Math.abs(height - lastHeight) > 2) {
+      lastHeight = height;
+
+      window.parent.postMessage({
+        subject: "lti.frameResize",
+        height: height
+      }, "*");
+    }
+  }
+
+  window.addEventListener("load", resizeIframe);
+  window.addEventListener("resize", resizeIframe);
+
+  const observer = new ResizeObserver(resizeIframe);
+  observer.observe(document.querySelector("main"));
+
+  if (document.fonts) {
+    document.fonts.ready.then(resizeIframe);
+  }
+
+  resizeIframe();
+})();
+</script>
+</body></html>
