@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adult Learner Motivation | Adult Learning Path</title>
+<style>:root{color-scheme:light;--navy:#001731;--ink:#002855;--blue:#0070F0;--sky:#46B1EF;--lime:#97E142;--ice:#EEF6F9;--gray:#F1F1F1;--line:#B8CDDC;--text:#1a1a1a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:#fff;color:var(--text);font:16px/1.6 Arial,Helvetica,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{margin:0;font-family:Arial,Helvetica,sans-serif}
+p{margin:0 0 14px}
+strong{color:var(--ink)}
+.wrap{max-width:1180px;margin:0 auto}
+section{padding:70px 40px}
+@media(max-width:700px){section{padding:48px 18px}}
+.ice{background:var(--ice)}.gray{background:var(--gray)}.white{background:#fff}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:90px 40px 70px}
+@media(max-width:700px){.hero{padding:84px 18px 52px}}
+.big{font-size:clamp(2.8rem,8vw,5.8rem);font-weight:800;line-height:.98;letter-spacing:-.02em;color:var(--blue);text-transform:uppercase}
+.hero .big{color:#fff;text-transform:none}
+.hero .sub{font-size:clamp(1.1rem,2.2vw,1.45rem);margin:22px 0 30px;max-width:760px;color:#dfe9f5}
+.dur{background:rgba(255,255,255,.09);border-left:5px solid var(--lime);border-radius:12px;padding:20px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;max-width:900px}
+.dur b{display:block;color:var(--lime);font-size:13px;letter-spacing:.04em}
+.dur span{font-size:17px;font-weight:700}
+
+/* headings */
+.sh{font-size:clamp(1.8rem,4.2vw,3rem);font-weight:700;color:var(--ink);line-height:1.08;margin:8px 0 18px}
+.lead{font-size:18px;max-width:760px;margin-bottom:34px}
+h3.t{font-size:clamp(1.3rem,2.4vw,1.6rem);color:var(--ink);margin:46px 0 18px}
+.card h4{font-size:18.7px;color:var(--ink);margin-bottom:8px}
+
+/* grids + cards */
+.g2,.g3,.g4{display:grid;gap:22px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.card{background:#fff;border-radius:14px;padding:25px;box-shadow:0 8px 24px rgba(0,23,49,.08);border:1px solid rgba(0,40,85,.06)}
+.top{border-top:5px solid var(--sky)}
+.left{border-left:6px solid var(--sky)}
+.card p:last-child,.card ul:last-child{margin-bottom:0}
+.num{display:flex;gap:16px;align-items:flex-start}
+.n{flex:none;width:42px;height:42px;border-radius:50%;background:var(--lime);color:var(--navy);font-weight:800;display:grid;place-items:center;font-size:18px}
+ul{margin:0 0 14px;padding-left:22px}li{margin-bottom:6px}
+.k{color:var(--ink);font-weight:700}
+
+/* tables */
+.tcard{background:#fff;border-radius:14px;box-shadow:0 8px 24px rgba(0,23,49,.08);overflow:hidden}
+table{border-collapse:collapse;width:100%}
+th{background:var(--ink);color:#fff;text-align:left;padding:14px 16px;font-size:15px}
+td{padding:13px 16px;border-top:1px solid #e3e9ef;vertical-align:top}
+td:first-child{color:var(--ink);font-weight:700}
+@media(max-width:700px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding:10px 14px;border-top:1px solid #e3e9ef}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em}.stack td[data-l=""]{padding-inline-start:0}.stack td[data-l=""]::before{display:none}.stack td::before{content:attr(data-l);float:left;width:8em;margin-left:-8.5em;color:#5b6b7d;font-weight:700;font-size:13px}}
+
+/* quotes + example */
+.qs{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.q{background:#fff;border-radius:12px;padding:18px 20px;border-left:5px solid var(--blue);box-shadow:0 4px 14px rgba(0,23,49,.06);font-size:16.5px;color:var(--ink)}
+.q small{display:block;color:#5b6b7d;font-size:13px;margin-top:6px}
+.ex{background:var(--ice);border-radius:14px;padding:26px;border-left:6px solid var(--lime)}
+.white .ex,.gray .ex{background:#fff}
+.ex .lbl{font-weight:800;color:var(--blue);margin-bottom:8px}
+.bar{background:var(--navy);color:#fff;border-radius:14px;padding:22px 26px;font-weight:700;text-align:center;font-size:clamp(1.1rem,2.4vw,1.5rem);border-bottom:6px solid var(--lime);margin-top:34px}
+
+/* activity panel */
+.panel{background:var(--navy);color:#fff;border-radius:18px;padding:32px;margin-top:46px}
+@media(max-width:700px){.panel{padding:22px}}
+.panel h3{color:#fff;font-size:clamp(1.3rem,2.4vw,1.7rem);margin-bottom:6px}
+.panel .tag{display:inline-block;background:var(--lime);color:var(--navy);font-weight:800;font-size:13px;border-radius:999px;padding:4px 12px;margin-bottom:14px}
+.panel strong{color:var(--lime)}
+.panel ol,.panel ul{padding-left:22px}
+.chips{display:grid;gap:10px;margin-top:10px}
+.chip{background:#174A79;border:2px solid var(--sky);border-radius:12px;padding:12px 16px}
+
+/* buttons */
+.btn{appearance:none;border:0;background:var(--blue);color:#fff;font:700 16px Arial,sans-serif;border-radius:9px;padding:14px 24px;min-height:48px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible,.flip:focus-visible,.chk:focus-within{outline:3px solid var(--lime);outline-offset:3px}
+.btn.ghost{background:#fff;color:var(--ink);border:2px solid var(--ink)}
+.btn.gray{background:var(--gray);color:var(--ink);border:2px solid var(--line)}
+.btn[disabled]{background:#A6A6A6;cursor:default;filter:none}
+.done-row{margin-top:40px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.okmsg{background:#EAF7DF;border-left:5px solid var(--lime);color:#234E00;border-radius:10px;padding:12px 18px;font-weight:700}
+
+
+main{display:flow-root;overflow-wrap:anywhere}
+section,.hero{padding-block:clamp(28px,4vw,54px)}
+.big{font-size:clamp(2rem,5vw,4rem);line-height:1.1;text-transform:none;color:var(--ink)}
+.kicker{color:#005bbf;font-weight:bold;letter-spacing:.09em;text-transform:uppercase;font-size:.9rem;margin-bottom:10px}
+h1.big{margin-bottom:24px}
+.btn{background:#005cbf}
+.panel strong{color:white}
+.requirement{display:grid;grid-template-columns:26% 1fr;gap:20px;align-items:center;margin:14px 0}
+.requirement p{margin:0}
+input[type=text],textarea{width:100%;padding:12px;font:inherit;border:1px solid #829ab5;border-radius:8px;margin:8px 0 14px}
+textarea{min-height:140px}
+form{max-width:720px}
+[role=status]{margin-top:14px;font-weight:bold}
+@media(max-width:700px){.requirement{grid-template-columns:1fr;gap:8px}.dur{grid-template-columns:1fr}.tally .ct{flex-wrap:wrap}}
+</style></head>
+<body><main>
+<section class="ice"><div class="wrap"><p class="kicker">Adult Learning Path · Step 2</p><h1 class="big">Adult Learner Motivation</h1>
+<div class="body">
+<p class="lead">Adults usually start school for a goal, keep going when they see progress, and finish when commitment and habits carry them through the low points. Coaches help students name their deeper "why," expect the dips, and make progress easy to see.</p>
+<div class="g2">
+<div class="card top num"><div class="n">1</div><div>Explain what gets adults to start, keep going, and finish a degree.</div></div>
+<div class="card top num"><div class="n">2</div><div>Help a student name their personal "why."</div></div>
+<div class="card top num"><div class="n">3</div><div>Explain why motivation rises and dips over a degree, and what helps in a dip.</div></div>
+<div class="card top num"><div class="n">4</div><div>Use progress to rebuild a student's motivation.</div></div>
+<div class="card top num"><div class="n">5</div><div>Tell the difference between motivation, commitment, and discipline.</div></div>
+</div>
+<h3 class="t">Why adults start, keep going, and finish</h3>
+<div class="g3">
+<div class="card left"><h4>Starting</h4><p>Most adults go back for a career reason: moving up, more pay, job security, or a career change. Personal fulfillment is close behind. Online students often pick their program for flexibility.</p></div>
+<div class="card left"><h4>Keeping going</h4><p>For adult students, life outside school matters more than anything on campus. Work hours, family, money, and support at home are the biggest reasons they stop.</p></div>
+<div class="card left"><h4>Finishing</h4><p>Students stay when the degree keeps fitting their life and goals. Many who stop call it a "break" and plan to come back, so <strong>a pause is not always a quit.</strong></p></div>
+</div>
+<h3 class="t">The personal "why"</h3>
+<div class="g3">
+<div class="card left"><p>Outside reasons (a raise, an employer who expects the degree) get people started. <strong>Inside reasons</strong> (growth, pride, being a role model) last longer. An outside reason gets stronger when the student ties it to their own values.</p></div>
+<div class="card left"><p><strong>A reason bigger than yourself helps most.</strong> Students who linked schoolwork to helping others or their family stuck with boring tasks longer.</p></div>
+<div class="card left"><p>The first answer is usually the surface reason. "A promotion" is surface. "So my kids see me finish" is deeper. <strong>Ask "why" more than once.</strong></p></div>
+</div>
+<h3 class="t">Motivation goes up and down</h3>
+<div class="card left">
+<ul>
+<li>What a learner needs to stay motivated changes from the beginning, to the middle, to the end of learning.</li>
+<li>A common pattern: <strong>high at the start, a dip in the middle</strong> when a hard course or life event hits, and <strong>a lift as the finish line gets close.</strong></li>
+<li>Motivation also moves day to day, based on what happened that day.</li>
+<li><strong>Dips are normal.</strong> A low week is a signal to adjust the plan, not a sign the student should quit.</li>
+</ul></div>
+<h3 class="t">Progress fuels motivation</h3>
+<div class="card left">
+<ul>
+<li><strong>The progress principle:</strong> making progress on work that matters is the biggest boost to motivation on any given day. Setbacks drag it down just as hard.</li>
+<li>Small wins count: finishing a section, passing a pre-assessment, studying three days in a row.</li>
+<li>Students often only see what's left. <strong>Coaches help them see what's done.</strong></li>
+<li>This ties to Module 3 (feeling capable) and Module 4 (small wins build belief).</li>
+</ul></div>
+<h3 class="t">Motivation vs. commitment vs. discipline</h3>
+<div class="tcard"><table class="stack"><thead><tr><th></th><th>What it is</th><th>How long it lasts</th><th>What it sounds like</th></tr></thead><tbody>
+<tr><td>Motivation</td><td>The want. A feeling that rises and falls.</td><td>Comes and goes</td><td>"I'm so excited to start!"</td></tr>
+<tr><td>Commitment</td><td>A decision to keep going toward a long-term goal, even when the feeling is gone. This is often called grit: passion and staying power for long-term goals.</td><td>Months to years</td><td>"I'm finishing this degree, period."</td></tr>
+<tr><td>Discipline</td><td>Self-control in the moment: picking study over something more tempting right now.</td><td>Day to day</td><td>"I'll do my 30 minutes before I turn on the TV."</td></tr>
+</tbody></table></div>
+<div class="bar">A student low on motivation can still finish on commitment and discipline.<br><span style="font-weight:400;font-size:.72em">The coach doesn't need to pump them up. The coach helps them reconnect to their commitment and set up habits that don't depend on feeling like it (see if-then plans in Module 8).</span></div>
+<h3 class="t">Coaching questions</h3>
+<div class="qs">
+<div class="q">"What made you decide to go back to school?" Then: "And why does that matter to you?"<small>Personal why</small></div>
+<div class="q">"On a scale of 1 to 10, where's your motivation this week? What would move it up one point?"<small>Ups and downs</small></div>
+<div class="q">"What have you finished since we last talked?"<small>Progress</small></div>
+<div class="q">"When you think about quitting, what keeps you here?"<small>Commitment</small></div>
+<div class="q">"On days you don't feel like studying, what gets you to sit down anyway?"<small>Discipline</small></div>
+</div>
+<h3 class="t">Quick example</h3>
+<div class="ex"><div class="lbl">On a call</div><p>A working mom says she's "lost all motivation" mid-term. The coach asks why she started. She says, "So my daughter sees me finish." The coach asks what she's already passed, and she realizes she's halfway done. Then the coach asks what one small step this week would move her forward. She picks two 30-minute blocks after bedtime, whether she feels like it or not.</p></div>
+<div class="panel"><span class="tag">Practice activity · 10 minutes · pairs</span><h3>The Why Ladder</h3>
+<ol>
+<li>One person shares a real goal (school, work, or personal).</li>
+<li>The partner asks <strong>"Why does that matter to you?"</strong> five times in a row, building on each answer.</li>
+<li>Switch roles.</li>
+<li><strong>Debrief:</strong> how did the fifth answer compare to the first? Which one would get you through a hard week?</li>
+</ol></div>
+</div></div></section>
+</main>
+<script>
+document.querySelectorAll('table.stack').forEach(t=>{const hd=t.tHead?[...t.tHead.rows[0].cells].map(c=>c.textContent):null;[...t.tBodies[0].rows].forEach(r=>[...r.cells].forEach((c,i)=>c.dataset.l=hd?hd[i]:''))});
+
+</script>
+<script>
+(function () {
+  let lastHeight = 0;
+
+  function resizeIframe() {
+    const content = document.querySelector("main");
+
+    if (!content) return;
+
+    const height = Math.ceil(
+      content.getBoundingClientRect().height
+    ) + 10;
+
+    if (Math.abs(height - lastHeight) > 2) {
+      lastHeight = height;
+
+      window.parent.postMessage({
+        subject: "lti.frameResize",
+        height: height
+      }, "*");
+    }
+  }
+
+  window.addEventListener("load", resizeIframe);
+  window.addEventListener("resize", resizeIframe);
+
+  const observer = new ResizeObserver(resizeIframe);
+  observer.observe(document.querySelector("main"));
+
+  if (document.fonts) {
+    document.fonts.ready.then(resizeIframe);
+  }
+
+  resizeIframe();
+})();
+</script>
+</body></html>
