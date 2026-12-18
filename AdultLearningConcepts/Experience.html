@@ -97,33 +97,55 @@ textarea{min-height:140px}
 form{max-width:720px}
 [role=status]{margin-top:14px;font-weight:bold}
 @media(max-width:700px){.requirement{grid-template-columns:1fr;gap:8px}.dur{grid-template-columns:1fr}.tally .ct{flex-wrap:wrap}}
+</style><style>.principle{border:0;perspective:1150px;background:transparent;padding:0;cursor:pointer;color:inherit;font:inherit;border-radius:16px}
+.principle:focus-visible{outline:3px solid #005bc0;outline-offset:4px}
+.faces{display:grid;height:100%;min-height:238px;transform-style:preserve-3d;transition:transform .45s}
+.side{grid-area:1/1;display:flex;flex-direction:column;justify-content:space-between;padding:22px;gap:12px;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:16px}
+.front{background:linear-gradient(135deg,var(--navy),var(--ink));color:white;border-top:5px solid var(--lime)}
+.front b{font-size:1.55rem;line-height:1.18}
+.front small{font-weight:700;color:var(--lime);letter-spacing:.12em}
+.front span{font-size:.9rem;color:#cde9ff}
+.back{transform:rotateY(180deg);text-align:left;background:var(--ice);border:1px solid var(--line);border-top:5px solid var(--blue);color:var(--ink);line-height:1.45}
+.back b{font-size:1.15rem}.back small{color:#0056aa;font-weight:700}
+.principle[aria-pressed=true] .faces{transform:rotateY(180deg)}
+.pressures{display:flex;flex-wrap:wrap;gap:18px;justify-content:center}
+.pressures .principle{flex:1 1 310px;min-width:0;max-width:100%;overflow-wrap:anywhere}
+.pressures .faces{display:grid;height:100%;transform-style:preserve-3d}
+.pressures .front{text-align:center}
+.pressures .front b{font-size:clamp(26px,3vw,34px);text-wrap:balance}
+.pressures .back{font-size:16px;gap:12px;justify-content:flex-start}
+.pressures .back strong{display:block;color:#00569c}
+.pressures .back small{margin-top:auto}
+@media(prefers-reduced-motion:reduce){.faces{transition:none}}
 </style></head>
 <body><main>
-<section class="white"><div class="wrap"><p class="kicker">Adult Learning Path · Step 5</p><h1 class="big">The Adult Learner Experience</h1>
+<section class="white"><div class="wrap"><p class="kicker">Step 5</p><h1 class="big">The Adult Learner Experience</h1>
 <div class="body">
-<p class="lead">Adult students bring jobs, families, and years of life into every course. That's both a strength and a strain. Coaches who see the whole person ask better questions and build plans that fit real life.</p>
-<div class="g2">
-<div class="card top num"><div class="n">1</div><div>Describe what makes adult learners different from traditional students.</div></div>
-<div class="card top num"><div class="n">2</div><div>Name the common pressures: competing responsibilities, time away, many roles, academic anxiety, and pressure to succeed.</div></div>
-<div class="card top num"><div class="n">3</div><div>Ask about a student's life without prying or judging.</div></div>
-<div class="card top num"><div class="n">4</div><div>Adjust a plan so it fits the student's real life.</div></div>
-</div>
+<p class="lead">Adult students bring jobs, families, and years of life into every course. That's both a strength and a strain. Peer navigators who see the whole person ask better questions and build plans that fit real life.</p>
 <h3 class="t">Who adult learners are</h3>
 <div class="g2">
 <div class="card left"><p><strong>Common traits:</strong> over 24, working full time, studying part time, paying their own way, raising kids or caring for others, single parents, or holding a GED. Most college students today have at least one of these.</p></div>
 <div class="card left"><p>Each trait adds risk of stopping. <strong>Not because of ability, but because of time and load.</strong></p></div>
-<div class="card left"><p>Life outside school decides whether they stay more than anything else: work hours, family, money, and support at home.</p></div>
+<div class="card left"><p>Life outside of school can have a significant impact on whether students stay enrolled. Work schedules, family responsibilities, finances, and support at home all play a role.</p></div>
 <div class="card left"><p>They also bring <strong>real strengths:</strong> work experience, maturity, clear goals, and the habit of managing their own lives.</p></div>
 </div>
 <h3 class="t">The five pressures</h3>
-<div class="tcard"><table class="stack"><thead><tr><th>Pressure</th><th>What it looks like</th><th>What you might hear</th><th>What helps</th></tr></thead><tbody>
-<tr><td>Competing responsibilities</td><td>Work shifts, kids, aging parents, and bills all compete with school. When something gives, it's usually school.</td><td>"I just didn't have time this week."</td><td>Treat time as the real limit, not motivation. Plan around the week they actually have.</td></tr>
-<tr><td>Returning after a long time away</td><td>Rusty study skills, new tech, and feeling like an outsider. Over time many go from "I don't belong" to "I can do this" as they use their life experience.</td><td>"I forgot how to be a student."</td><td>Treat them as a real student from day one. Point to skills they already use at work.</td></tr>
-<tr><td>Many roles</td><td>Parent, employee, partner, caregiver, student. Roles clash (a sick kid on exam day), pile up (too much total), and spill over (work stress follows them to the study desk). Women often carry more of the load.</td><td>"I feel like I'm failing at everything."</td><td>Name the roles together. Ask who can help carry one. Support from family and friends is a big reason students stay.</td></tr>
-<tr><td>Academic anxiety</td><td>Fear of tests, of math, of looking dumb, and of not knowing the "rules" of college. Anxiety uses up mental energy, so it lowers performance directly.</td><td>"I freeze up as soon as the exam starts."</td><td>Normalize it, make the unknown known (how the OA works, where to get help), and build small wins (see Module 4).</td></tr>
-<tr><td>Pressure to succeed</td><td>Money spent, family watching, an employer paying, or being the first in the family. High stakes can push people forward or freeze them.</td><td>"I can't mess this up. Everyone's counting on me."</td><td>Help separate "this matters" from "this has to be perfect."</td></tr>
-</tbody></table></div>
-<p style="margin-top:18px">Many adult students think about quitting because of role conflict, but most push through. <strong>A coach who notices the strain early</strong> can help them find the support they need to stay.</p>
+<p>Select a pressure to see how it might show up in a student interaction and what you can do to help. Select the card again to flip it back.</p><div class="pressures"><button type="button" class="principle" aria-pressed="false"><span class="faces">
+<span class="side front"><small>PRESSURE 01</small><b>Competing responsibilities</b><span>Flip card ↻</span></span>
+<span class="side back" aria-hidden="true"><b>Competing responsibilities</b><span><strong>What it looks like</strong>Work shifts, kids, aging parents, and bills all compete with school. When something gives, it's usually school.</span><span><strong>What you might hear</strong>"I just didn't have time this week."</span><span><strong>What helps</strong>Treat time as the real limit, not motivation. Plan around the week they actually have.</span><small>Flip back ↻</small></span></span></button>
+<button type="button" class="principle" aria-pressed="false"><span class="faces">
+<span class="side front"><small>PRESSURE 02</small><b>Returning after a long time away</b><span>Flip card ↻</span></span>
+<span class="side back" aria-hidden="true"><b>Returning after a long time away</b><span><strong>What it looks like</strong>Rusty study skills, new tech, and feeling like an outsider. Over time many go from "I don't belong" to "I can do this" as they use their life experience.</span><span><strong>What you might hear</strong>"I forgot how to be a student."</span><span><strong>What helps</strong>Treat them as a real student from day one. Point to skills they already use at work.</span><small>Flip back ↻</small></span></span></button>
+<button type="button" class="principle" aria-pressed="false"><span class="faces">
+<span class="side front"><small>PRESSURE 03</small><b>Many roles</b><span>Flip card ↻</span></span>
+<span class="side back" aria-hidden="true"><b>Many roles</b><span><strong>What it looks like</strong>Parent, employee, partner, caregiver, student. Roles clash (a sick kid on exam day), pile up (too much total), and spill over (work stress follows them to the study desk).</span><span><strong>What you might hear</strong>"I feel like I'm failing at everything."</span><span><strong>What helps</strong>Name the roles together. Ask who can help carry one. Support from family and friends is a big reason students stay.</span><small>Flip back ↻</small></span></span></button>
+<button type="button" class="principle" aria-pressed="false"><span class="faces">
+<span class="side front"><small>PRESSURE 04</small><b>Academic anxiety</b><span>Flip card ↻</span></span>
+<span class="side back" aria-hidden="true"><b>Academic anxiety</b><span><strong>What it looks like</strong>Fear of tests, of math, of looking dumb, and of not knowing the "rules" of college. Anxiety uses up mental energy, so it lowers performance directly.</span><span><strong>What you might hear</strong>"I freeze up as soon as the exam starts."</span><span><strong>What helps</strong>Normalize it, make the unknown known (how the OA works, where to get help), and build small wins.</span><small>Flip back ↻</small></span></span></button>
+<button type="button" class="principle" aria-pressed="false"><span class="faces">
+<span class="side front"><small>PRESSURE 05</small><b>Pressure to succeed</b><span>Flip card ↻</span></span>
+<span class="side back" aria-hidden="true"><b>Pressure to succeed</b><span><strong>What it looks like</strong>Money spent, family watching, an employer paying, or being the first in the family. High stakes can push people forward or freeze them.</span><span><strong>What you might hear</strong>"I can't mess this up. Everyone's counting on me."</span><span><strong>What helps</strong>Help separate "this matters" from "this has to be perfect."</span><small>Flip back ↻</small></span></span></button>
+</div><p style="margin-top:18px">Many adult students think about quitting because of role conflict, but most push through. <strong>A peer navigator who notices the strain early</strong> can help them find the support they need to stay.</p>
 <h3 class="t">Coaching questions</h3>
 <div class="qs">
 <div class="q">"What else is on your plate right now besides school?"</div>
@@ -134,20 +156,33 @@ form{max-width:720px}
 <div class="q">"What would happen if this term took a little longer? What would change?"</div>
 </div>
 <h3 class="t">Quick example</h3>
-<div class="ex"><div class="lbl">On a call</div><p>A student keeps missing study goals. The coach asks what else is going on. The student shares they just took on care for a parent. The coach asks who else could help with that, and the student mentions a sister nearby. The plan shifts from "study more" to "what's realistic this month," with two study blocks on the days the sister covers.</p></div>
-<div class="panel"><span class="tag">Practice activity · 15 minutes · groups of 4</span><h3>A Week in Their Shoes</h3>
-<p>Each person gets a student profile and maps out that student's real week: work, sleep, family, commute, and everything else. Then they find <strong>where study time actually fits.</strong> The group shares and comes up with the best questions to ask that student.</p>
+<div class="ex"><div class="lbl">On a call</div><p>A student keeps missing study goals. The peer navigator asks what else is going on. The student shares they just took on care for a parent. The peer navigator asks who else could help with that, and the student mentions a sister nearby. The plan shifts from "study more" to "what's realistic this month," with two study blocks on the days the sister covers.</p></div>
+<h2 class="t" style="margin-top:48px">Book Study Club</h2>
+<p>Next week, you’ll meet with three of your peers for 30 minutes to discuss the adult learner experience. <strong>Take notes on what stood out to you most</strong> and bring them to the meeting.</p>
+<div class="panel"><span class="tag">Opening activity · 10–15 minutes total · Group of 4</span>
+<h3>A Week in Their Shoes</h3>
+<p>This week’s facilitator will guide the group through all four student profiles. Spend about 2–3 minutes on each one. Invite a different person to start each round so everyone, including the facilitator, has a turn. Give each person a chance to contribute before moving on.</p>
+<ol><li><strong>Map the week together.</strong> Read the profile aloud. Sketch a typical week around work, sleep, commuting, caregiving, and other responsibilities. Separate what the student has shared from what you’d need to ask about.</li>
+<li><strong>Look for possible study time.</strong> Invite the group to suggest where studying might fit. Consider whether the student would have the energy, space, and support to use that time.</li>
+<li><strong>Choose a question.</strong> Agree on one open-ended question that would help the student decide what feels realistic for their week.</li></ol>
 <div class="chips">
 <div class="chip">A single dad working 50 hours a week in retail management, with two kids under 10.</div>
 <div class="chip">A 52-year-old returning after 30 years, caring for a parent with dementia.</div>
 <div class="chip">A night-shift nursing assistant, first in the family to go to college, whose family keeps asking when she'll finish.</div>
 <div class="chip">A military spouse who just moved, has a new baby, and works part time from home.</div>
 </div></div>
+<h3 class="t">Group discussion · Remaining 15–20 minutes</h3>
+<div class="g2"><div class="card top"><h4>If you’re facilitating</h4><p>Come prepared with questions and insights from the lesson. After the activity, guide a conversation about how adult learners’ responsibilities and strengths shape their study plans. Discuss how peer navigators can learn about a student’s week without making assumptions. Invite each peer to share and leave time for follow-up questions.</p></div>
+<div class="card top"><h4>If you’re participating</h4><p>Come ready to share what stood out in your notes. Bring an example from a student interaction, ask questions, and build on your peers’ ideas. Jot down one approach you’d like to try in your next interaction.</p></div></div>
 </div></div></section>
 </main>
 <script>
-document.querySelectorAll('table.stack').forEach(t=>{const hd=t.tHead?[...t.tHead.rows[0].cells].map(c=>c.textContent):null;[...t.tBodies[0].rows].forEach(r=>[...r.cells].forEach((c,i)=>c.dataset.l=hd?hd[i]:''))});
-
+document.querySelectorAll('.principle').forEach(card=>card.addEventListener('click',()=>{
+ const flipped=card.getAttribute('aria-pressed')!=='true';
+ card.setAttribute('aria-pressed',String(flipped));
+ card.querySelector('.front').setAttribute('aria-hidden',String(flipped));
+ card.querySelector('.back').setAttribute('aria-hidden',String(!flipped));
+}));
 </script>
 <script>
 (function () {
