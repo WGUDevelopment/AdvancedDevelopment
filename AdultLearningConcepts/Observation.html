@@ -97,7 +97,7 @@ textarea{min-height:140px}
 form{max-width:720px}
 [role=status]{margin-top:14px;font-weight:bold}
 @media(max-width:700px){.requirement{grid-template-columns:1fr;gap:8px}.dur{grid-template-columns:1fr}.tally .ct{flex-wrap:wrap}}
-</style></head>
+[hidden]{display:none!important} #requestForm label{display:block;font-weight:bold}</style></head>
 <body><main>
 <section class="ice"><div class="wrap"><p class="kicker">Adult Learning Path · Step 10</p><h1 class="big">Final Competency Observation</h1>
 <p class="lead">You’ve explored eight adult learning topics and practiced them in the Mystery Student Challenge. Now bring what you learned to a real coaching call and request feedback.</p>
@@ -107,45 +107,61 @@ form{max-width:720px}
 <article class="card top"><h3>Reflect on the call</h3><p>Which question helped the student open up? What did they choose to do next? Think of one moment you’d like feedback on.</p></article>
 </div>
 <h3 class="t">Request your observation</h3>
-<p id="instructions">After your call, enter your name to prepare a message for the Development Program Supervisor.</p>
-<form><label for="name">First and last name</label>
-<input id="name" type="text" autocomplete="name" required maxlength="160">
-<button class="btn">Prepare Teams message</button>
-<p role="status"></p><div id="draft" hidden><label for="message">Your message</label><textarea readonly id="message"></textarea></div></form>
-</div></section>
-</main>
+<p>After your coaching call, select <strong>Request an observation</strong>. Enter your first and last name and submit the form to notify the development team in Teams.</p>
+<button type="button" class="btn" id="openRequest" aria-expanded="false" aria-controls="requestForm">Request an observation</button>
+<form id="requestForm" hidden style="margin-top:20px;max-width:480px">
+<label for="firstName">First name</label>
+<input type="text" id="firstName" autocomplete="given-name" required maxlength="80">
+<label for="lastName">Last name</label>
+<input type="text" id="lastName" autocomplete="family-name" required maxlength="80">
+<button class="btn" type="submit" id="submitRequest">Submit request</button>
+</form>
+<p role="status" id="requestStatus"></p>
+</div></section></main>
 <script>
-document.querySelectorAll('table.stack').forEach(t=>{const hd=t.tHead?[...t.tHead.rows[0].cells].map(c=>c.textContent):null;[...t.tBodies[0].rows].forEach(r=>[...r.cells].forEach((c,i)=>c.dataset.l=hd?hd[i]:''))});
-const endpoint = "";
-const form=document.querySelector('form'),button=form.querySelector('button'),statusLine=form.querySelector('[role=status]');
-if(endpoint){
- button.textContent='Request Final Competency Observation';
- document.querySelector('#instructions').textContent='After your call, enter your name and submit your request to the development team.';
-}
-form.onsubmit=async event=>{
- event.preventDefault();
- const field=document.querySelector('#name'),fullName=field.value.trim().replace(/\s+/g,' ');
- if(!fullName.includes(' ')){statusLine.textContent='Enter your first and last name.';field.focus();return}
- if(!endpoint){
-  const text=document.querySelector('#message');
-  text.value='Hi! This is '+fullName+'. I’ve completed the Mystery Student Challenge and applied what I learned on a coaching call. Could we arrange my final competency observation for the Adult Learning Path? Thank you!';
-  document.querySelector('#draft').hidden=false;
-  statusLine.textContent='Copy this message and send it to the Development Program Supervisor in Teams. Nothing has been sent yet.';
-  text.select();return;
- }
- if(button.disabled)return;
- button.disabled=true;field.readOnly=true;statusLine.textContent='Sending…';
- try{
-  const response=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({fullName,activity:'Final Competency Observation'}),signal:AbortSignal.timeout(20000)});
-  if(!response.ok||(await response.json()).success!==true)throw Error();
-  statusLine.textContent='Your request has been sent. Your observation is the final step.';
-  button.textContent='Request sent';
- }catch{
-  statusLine.textContent='We couldn’t confirm your request. Check with the Development Program Supervisor in Teams.';
-  button.disabled=false;field.readOnly=false;
- }
-};
-
+(() => {
+  const endpoint = "https://adult-learning-final-observation.breanna-evenson.workers.dev/";
+  const get = id => document.getElementById(id);
+  const open = get("openRequest"), form = get("requestForm"), send = get("submitRequest"), status = get("requestStatus");
+  open.onclick = () => {
+    form.hidden = !form.hidden;
+    open.setAttribute("aria-expanded", String(!form.hidden));
+    open.textContent = form.hidden ? "Request an observation" : "Close form";
+    if (!form.hidden) get("firstName").focus();
+  };
+  form.onsubmit = async event => {
+    event.preventDefault();
+    if (send.disabled) return;
+    const firstName = get("firstName").value.trim(), lastName = get("lastName").value.trim();
+    if (!firstName || !lastName) {
+      status.textContent = "Please enter both your first and last name.";
+      return;
+    }
+    if (!endpoint.startsWith("https://")) {
+      status.textContent = "This form isn’t connected yet. Please contact the Development Program Supervisor in Teams.";
+      return;
+    }
+    const lock = value => { for (const item of [open, send, get("firstName"), get("lastName")]) item.disabled = value; };
+    lock(true);
+    status.textContent = "Sending your request…";
+    try {
+      const response = await fetch(endpoint, {method:"POST",headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({firstName,lastName}),signal:AbortSignal.timeout(20000)});
+      if (response.status === 400) {
+        status.textContent = "Please check both names and remove any numbers or unusual symbols.";
+        lock(false);
+        return;
+      }
+      if (!response.ok || (await response.json()).ok !== true) throw Error();
+      form.hidden = open.hidden = true;
+      form.reset();
+      status.textContent = "Thank you! Your final competency observation request has been submitted. The development team will follow up with you.";
+    } catch {
+      lock(false);
+      status.textContent = "We couldn’t confirm your request. Please check with the Development Program Supervisor in Teams before submitting again.";
+    }
+  };
+})();
 </script>
 <script>
 (function () {
