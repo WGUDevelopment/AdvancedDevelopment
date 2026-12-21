@@ -97,6 +97,15 @@ textarea{min-height:140px}
 form{max-width:720px}
 [role=status]{margin-top:14px;font-weight:bold}
 @media(max-width:700px){.requirement{grid-template-columns:1fr;gap:8px}.dur{grid-template-columns:1fr}.tally .ct{flex-wrap:wrap}}
+#club{margin-top:44px;background:var(--navy);border-top:9px solid var(--lime);border-radius:16px;color:white;padding:clamp(18px,4vw,38px)}
+#club p{color:white;font-size:17px;margin:0 0 18px}
+#club strong{display:block;color:var(--lime);font-size:clamp(26px,4vw,36px);line-height:1.3;margin-bottom:10px}
+#club label{display:block;font-weight:bold;margin:12px 0}
+#club input{display:block;margin-top:5px;width:100%;padding:10px 14px;font:inherit;color:var(--navy);background:white;border:2px solid var(--sky);border-radius:8px}
+#club input:focus,#club button:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+#club button{margin-top:10px;background:var(--lime);color:var(--navy);max-width:100%;white-space:normal}
+#club button:disabled{background:#cfdae4;cursor:default}
+#clubStatus{display:block;margin-top:14px;font-weight:bold}
 </style></head>
 <body><main>
 <section class="ice"><div class="wrap"><p class="kicker">Step 8</p><h1 class="big">Learning Strategies</h1>
@@ -153,8 +162,61 @@ form{max-width:720px}
 <p>Next week, you’ll meet with three of your peers for 30 minutes to discuss learning strategies. <strong>Take notes on what stood out to you most</strong> and bring them to the meeting.</p>
 <div class="g2"><div class="card top"><h4>If you’re facilitating</h4><p>Come prepared with questions and insights to guide the full 30-minute discussion. Explore how peer navigators can build on a student’s study preferences while introducing retrieval practice, spacing, or elaboration. Discuss how to help students follow through when their week gets busy. Invite everyone to share and leave time for follow-up questions.</p></div>
 <div class="card top"><h4>If you’re participating</h4><p>Come ready to share what stood out in your notes. Bring an example from a student interaction, ask questions, and build on your peers’ ideas. Jot down one approach you’d like to try in your next interaction.</p></div></div>
+<form id="club" aria-label="Book study group scheduling request">
+<p><strong>Important:</strong> Click the button below to inform the development program supervisor that you are preparing to attend your last scheduled book club study meeting with your group. This will alert the supervisor that the next activity needs to be scheduled. Only one participant from your group needs to submit the request, but it is okay if multiple participants submit the request.</p>
+<p>Enter your first and last name and the full names of your three peers. All four names are required.</p>
+<label>Your full name<input required maxlength="100" autocomplete="name"></label>
+<label>Peer 1 full name<input required maxlength="100" autocomplete="off"></label>
+<label>Peer 2 full name<input required maxlength="100" autocomplete="off"></label>
+<label>Peer 3 full name<input required maxlength="100" autocomplete="off"></label>
+<button type="submit" class="btn" disabled>Request scheduling for the Mystery Student Challenge</button>
+<span id="clubStatus" role="status" aria-live="polite"></span>
+</form>
 </div></div></section>
 </main>
+<script>
+(() => {
+  const endpoint = "https://book-study-scheduling-request.breanna-evenson.workers.dev/";
+  const form = document.getElementById("club");
+  const fields = [...form.querySelectorAll("input")];
+  const button = form.querySelector("button");
+  const status = document.getElementById("clubStatus");
+  const valid = n => typeof n === "string" && n.length <= 100 && /\p{L}/u.test(n) && /^[\p{L}\p{M} ’'.‐‑-]+$/u.test(n);
+  let locked = false;
+  function check(){
+    const names = fields.map(field => field.value.trim());
+    button.disabled = locked || !names.every(valid);
+    if (!locked) status.textContent = names.some(n => n && !valid(n)) ? "Please check the names for numbers or unusual symbols." : "";
+    return names;
+  }
+  form.addEventListener("input",check);
+  window.addEventListener("pageshow",check);
+  form.addEventListener("submit",async event => {
+    event.preventDefault();
+    const names = check();
+    if (button.disabled) return;
+    if (!endpoint.startsWith("https://")) {
+      status.textContent = "The form isn’t connected yet. Please contact the Development Program Supervisor in Teams.";
+      return;
+    }
+    locked = button.disabled = true;
+    fields.forEach(f => f.readOnly = true);
+    status.textContent = "Sending your group’s request…";
+    try {
+      const response = await fetch(endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({names}),signal:AbortSignal.timeout(20000)});
+      if (!response.ok || (await response.json()).ok !== true) throw Error();
+      form.reset();
+      button.textContent = "Request submitted";
+      status.textContent = "Thank you! Your group’s request has been submitted. Watch your calendar for the Mystery Student Challenge invitation.";
+    } catch {
+      locked = button.disabled = false;
+      fields.forEach(f => f.readOnly = false);
+      status.textContent = "We couldn’t confirm your request. Please check with the Development Program Supervisor in Teams before trying again.";
+    }
+  });
+})();
+</script>
+
 <script>
 document.querySelectorAll('table.stack').forEach(t=>{const hd=t.tHead?[...t.tHead.rows[0].cells].map(c=>c.textContent):null;[...t.tBodies[0].rows].forEach(r=>[...r.cells].forEach((c,i)=>c.dataset.l=hd?hd[i]:''))});
 
