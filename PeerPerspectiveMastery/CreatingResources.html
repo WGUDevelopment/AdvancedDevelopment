@@ -12,7 +12,20 @@ section,header,footer{padding:clamp(34px,5vw,66px) 5%}
 .wrap{max-width:1080px;margin:auto}
 header,footer{background:var(--navy);color:white}
 .kicker{color:var(--lime);font-weight:bold;letter-spacing:.13em;text-transform:uppercase;font-size:.82rem}
-h1,h2,h3,p,.palette{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin:24px 0}
+h1,h2,h3,p{display:block;margin:0}
+h1{font-size:clamp(2.25rem,6vw,5rem);line-height:1.04;letter-spacing:-.035em;margin:18px 0 24px}
+h1 span{display:block;color:#46B1EF}
+header p,footer p{font-size:clamp(18px,2vw,22px);max-width:760px}
+h2,h3{color:var(--ink);line-height:1.16}
+h2{font-size:clamp(1.65rem,3.4vw,2.6rem);margin-bottom:18px}
+h3{font-size:1.22rem;margin-bottom:9px}
+p+p{margin-top:14px}
+.split,.grid{display:grid;gap:20px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.split{align-items:center;gap:clamp(20px,4vw,52px)}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:26px}
+.ice{background:var(--ice)}
+article{border-top:4px solid var(--blue);padding:20px;background:white}
+.palette{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin:24px 0}
 button{display:block;font:inherit;font-weight:bold;color:var(--ink);background:white;border:1px solid #b6c8d5;border-radius:9px;overflow:hidden;padding:0 0 12px;cursor:pointer}
 button:before{content:"";display:block;height:65px;background:var(--color);margin-bottom:10px;border-bottom:1px solid #00173118}
 button:hover{border-color:var(--ink)}
@@ -151,4 +164,3 @@ document.querySelectorAll('.palette button').forEach(button=>{
 })();
 </script>
 </body></html>
-
