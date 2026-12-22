@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Choosing Your Topic | Peer Perspective Mastery</title>
+<title>Creating Resources | Peer Perspective Mastery</title>
 <style>
 :root{--navy:#001731;--ink:#002855;--blue:#0070f0;--lime:#97e142;--ice:#eef6f9}
 *{box-sizing:border-box}
@@ -14,162 +14,117 @@ header,footer{background:var(--navy);color:white}
 .kicker{color:var(--lime);font-weight:bold;letter-spacing:.13em;text-transform:uppercase;font-size:.82rem}
 h1,h2,h3,p,blockquote{margin:0}
 h1{font-size:clamp(2.25rem,6vw,5rem);line-height:1.04;letter-spacing:-.035em;margin:18px 0 24px}
-h1 span{color:#70c9ff;display:block}
+h1 span{color:#46B1EF;display:block}
 header p,footer p{font-size:clamp(18px,2vw,22px);max-width:760px}
 h2,h3{color:var(--ink);line-height:1.16}
 h2{font-size:clamp(1.65rem,3.4vw,2.6rem);letter-spacing:-.025em;margin-bottom:18px}
 h3{font-size:1.22rem;margin-bottom:9px}
 p+p{margin-top:14px}
-.split,.grid{display:grid;gap:clamp(20px,4vw,52px);align-items:center;grid-template-columns:1fr 1.2fr}
-.grid{grid-template-columns:repeat(3,1fr);align-items:stretch;gap:20px;margin-top:26px}
+.split,.grid{display:grid;gap:clamp(20px,4vw,52px);align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:20px;margin-top:26px}
 .ice{background:var(--ice)}
 article{border-top:4px solid var(--blue);padding:20px;background:white}
-
-blockquote{border-left:6px solid var(--lime);background:var(--navy);padding:28px;color:white;font-size:1.18rem;border-radius:0 12px 12px 0}
-blockquote .kicker,footer .kicker{display:block;margin-bottom:12px}
-
-
-ul{margin:0;padding-left:20px}li::marker{color:#0063ba}
-table{width:100%;border-collapse:collapse;margin-top:24px;text-align:left}
-th,td{padding:13px;border-bottom:1px solid #c6d8e4}
-thead{background:var(--ink);color:white}
-tbody tr:nth-child(even){background:var(--ice)}
-.video{aspect-ratio:16/9;background:var(--navy);color:white;text-align:center;display:grid;place-items:center;border-radius:12px;overflow:hidden}
+.palette{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin:24px 0}
+button{display:block;font:inherit;font-weight:bold;color:var(--ink);background:white;border:1px solid #b6c8d5;border-radius:9px;overflow:hidden;padding:0 0 12px;cursor:pointer}
+button:before{content:"";display:block;height:65px;background:var(--color);margin-bottom:10px;border-bottom:1px solid #00173118}
+button:hover{border-color:var(--ink)}
+code{display:block;font-weight:400}
+:focus-visible{outline:3px solid #005bbf;outline-offset:4px}
+#feedback{min-height:1.6em}
+details{padding:18px;background:var(--ice);border-radius:8px;margin-top:14px}
+summary{cursor:pointer;font-weight:bold;color:var(--ink)}
+details p{margin-top:12px}
+.video{aspect-ratio:16/9;display:grid;place-items:center;text-align:center;background:var(--navy);color:white;border-radius:12px;overflow:hidden}
 .video iframe{width:100%;height:100%;border:0}
-a,button{display:inline-block;background:var(--ink);color:white;font:inherit;font-weight:bold;padding:12px 18px;border:0;border-radius:7px;margin-top:20px;text-decoration:none;cursor:pointer}
-a:hover,button:hover{background:#0057ad}
-:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
-details{background:white;border-radius:10px;margin-top:20px;border-left:5px solid var(--blue)}
-summary{padding:20px;font-weight:bold;color:var(--ink);cursor:pointer;font-size:1.2rem}
-summary small{display:inline-block;margin-left:12px;font-size:.88rem;font-weight:normal}
-form{padding:0 22px 22px}
-label{display:block;font-weight:bold;color:var(--ink);margin-top:18px}
-input,select,textarea{width:100%;background:white;border:1px solid #668199;border-radius:6px;padding:10px;font:inherit;color:inherit;resize:vertical;margin-top:5px}
-#name{max-width:450px}
-footer button{background:var(--lime);color:var(--navy)}
-footer button:hover{background:white}
-[role=status]{margin-top:10px;font-size:1rem}
-@media(max-width:760px){.split,.grid{grid-template-columns:1fr}th,td{padding:9px;font-size:16px}}
+label{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid #cedce5;cursor:pointer}
+input{flex:none;width:19px;height:19px;margin:4px 0 0;accent-color:var(--ink)}
+.example{border-left:5px solid var(--lime);padding:20px;background:var(--ice)}
+@media(max-width:780px){.grid,.split{grid-template-columns:1fr}.palette{grid-template-columns:repeat(2,1fr)}}
 </style></head>
 <body><main>
 <header><div class="wrap"><div class="kicker">Peer Perspective Mastery</div>
-<h1>Choosing <span>Your Topic</span></h1>
-<p>Later in this learning path, you’ll write an article, record a podcast episode, and create a quick win video. Today, you’ll reserve three topics and make a plan for each one.</p></div></header>
-<section><div class="wrap split"><div><h2>Start with your experience</h2>
-<p>Open your Personal Experience Inventory. Which memories bring a specific student challenge to mind? Look for a moment you’re comfortable sharing and a strategy you can explain from experience.</p></div>
-<blockquote><span class="kicker">Try finishing this thought</span>“I remember how hard it was to ____. One thing I tried was ____. Here’s how another student could try it, too.”</blockquote></div></section>
-<section class="ice"><div class="wrap"><h2>Where does your idea fit?</h2>
-<p>Choose one category for each piece based on what you want students to take away. These examples can help you get started.</p><div class="grid">
-<article><h3>Academic Success</h3><ul><li>Study strategies</li><li>Test preparation</li><li>Reading comprehension</li><li>Writing strategies</li><li>Note-taking</li><li>Knowledge retention</li></ul></article>
-<article><h3>Mindset &amp; Motivation</h3><ul><li>Self-discipline</li><li>Confidence</li><li>Academic resilience</li><li>Goal setting</li><li>Overcoming setbacks</li><li>Imposter syndrome</li></ul></article>
-<article><h3>Productivity Skills</h3><ul><li>Time management</li><li>Accountability</li><li>Prioritization</li><li>Establishing routines</li><li>Balancing school and life</li><li>Managing distractions</li></ul></article>
-
-</div><p style="margin-top:24px">Two stories about studying after work could fit different categories. Finding time between shifts fits <strong>Productivity Skills</strong>. Rebuilding confidence after a tough assessment fits <strong>Mindset &amp; Motivation</strong>.</p></div></section>
-<section><div class="wrap"><h2>Narrow your topic</h2>
-<p>Start with a broad idea, picture one moment when it mattered, and name what you did. For example, when did you struggle to find time? Between meetings. What did you do? Used a 15-minute gap to study.</p>
-<table><thead><tr><th scope="col">Too broad</th><th scope="col">More focused</th></tr></thead><tbody>
-<tr><th scope="row">Time management</th><td>How I use 15-minute gaps in my day to study</td></tr>
-<tr><th scope="row">Motivation</th><td>How I get started when I don’t feel motivated</td></tr>
-<tr><th scope="row">Test preparation</th><td>How I use practice questions to identify knowledge gaps</td></tr>
-<tr><th scope="row">Note-taking</th><td>How I stopped rewriting everything in my textbook</td></tr>
-<tr><th scope="row">Work-life balance</th><td>How I communicate my study schedule with my family</td></tr>
-</tbody></table></div></section>
-<section class="ice"><div class="wrap"><h2>Match each topic to a format</h2>
-<div class="grid"><article><h3>Article</h3><p>What would a student want to bookmark? You could share the questions you ask yourself after a practice test and explain how you choose what to review.</p></article>
-<article><h3>Podcast episode</h3><p>Which story would you tell a classmate over coffee? Talk about a time you doubted yourself and the moment you started to regain confidence.</p></article>
-<article><h3>Quick win video</h3><p>What could share in just a few steps? Describe how you turn a page of notes into three questions to quiz yourself.</p></article></div></div></section>
-<section><div class="wrap split"><div><h2>Reserve your three topics</h2>
-<p>Open the Topic Assignments document now and review the available topics. If none speak to you, create your own based on your experience.</p>
-<p><strong>Reserve one topic for each format</strong> in the document, including any topics you create yourself. Then return here to plan your article, podcast episode, and quick-win video. Completing the forms below won’t reserve your topics.</p>
-<a href="https://westerngovernorsuniversity.sharepoint.com/:x:/s/PeerLeadership/cQrTxP5sMZcbTZ2mFmcV-gTzEgUDocXqnEKwBpFNymQXmxIJVA" target="_blank" rel="noopener noreferrer">Open Topic Assignments ↗</a></div>
-<div class="video">
-<!-- WALKTHROUGH VIDEO: Replace the following inner div with the Panopto iframe, keeping the video wrapper. -->
-<div><span class="kicker">Video walkthrough</span><br><strong>Navigating Topic Assignments</strong><br>Coming soon</div>
+<h1>Creating <span>Resources</span></h1>
+<p>A student finishes your article and thinks, “I’d like to try that.” What would help them take the first step?</p></div></header>
+<section class="ice"><div class="wrap"><h2>Start with the Peer Navigator Toolbox</h2>
+<p>Look at the strategy in your content plan. Decide what a student needs to practice it on their own.</p>
+<div class="grid">
+<article><h3>Use the existing template</h3><p>If you’re sharing a strategy from the Peer Navigator Toolbox, link directly to the template provided there. Use its title as the link text and explain when to use it.</p></article>
+<article><h3>Create your own</h3><p>If there’s no existing template and students would benefit from a place to plan, organize, or practice, you can create one. Follow the design and usability guidelines on this page.</p></article>
+<article><h3>Keep it simple</h3><p>Some strategies need only a clear explanation. If you’re inviting students to explain one idea aloud after reading, they may already have everything they need.</p></article>
 </div></div></section>
-<section class="ice"><div class="wrap"><h2>Plan your content</h2>
-<p>Open each form and answer all six questions. Brief notes are fine. Give yourself enough detail to remember the story and strategy when you start creating each piece.</p>
-<p><strong>Download your plans before leaving.</strong> Your responses aren’t saved automatically. You can download each plan separately or save all three in one Word document below.</p>
-<label for="name">Your name</label><input id="name" autocomplete="name">
-<details open><summary>1. Article <small>0 of 6 complete</small></summary><form aria-label="Article plan" data-title="Article"><p>What would you want a reader to come back to?</p>
-<label for="f00">Selected topic</label><input id="f00"><label for="f01">Content category</label><select id="f01"><option value="">Choose a category</option><option>Academic Success</option><option>Mindset &amp; Motivation</option><option>Productivity Skills</option></select><label for="f02">Student challenge being addressed</label><textarea rows="3" id="f02"></textarea><label for="f03">Personal experience you’ll share</label><textarea rows="3" id="f03"></textarea><label for="f04">Success strategy you’ll introduce</label><textarea rows="3" id="f04"></textarea><label for="f05">Intended student takeaway</label><textarea rows="3" id="f05"></textarea><button type="button">Download article plan (.docx)</button><p role="status"></p></form></details>
-<details><summary>2. Podcast episode <small>0 of 6 complete</small></summary><form aria-label="Podcast episode plan" data-title="Podcast episode"><p>What moment could you describe to help a listener feel understood?</p>
-<label for="f10">Selected topic</label><input id="f10"><label for="f11">Content category</label><select id="f11"><option value="">Choose a category</option><option>Academic Success</option><option>Mindset &amp; Motivation</option><option>Productivity Skills</option></select><label for="f12">Student challenge being addressed</label><textarea rows="3" id="f12"></textarea><label for="f13">Personal experience you’ll share</label><textarea rows="3" id="f13"></textarea><label for="f14">Success strategy you’ll introduce</label><textarea rows="3" id="f14"></textarea><label for="f15">Intended student takeaway</label><textarea rows="3" id="f15"></textarea><button type="button">Download podcast episode plan (.docx)</button><p role="status"></p></form></details>
-<details><summary>3. Quick-win video <small>0 of 6 complete</small></summary><form aria-label="Quick-win video plan" data-title="Quick-win video"><p>What could a viewer try immediately after watching?</p>
-<label for="f20">Selected topic</label><input id="f20"><label for="f21">Content category</label><select id="f21"><option value="">Choose a category</option><option>Academic Success</option><option>Mindset &amp; Motivation</option><option>Productivity Skills</option></select><label for="f22">Student challenge being addressed</label><textarea rows="3" id="f22"></textarea><label for="f23">Personal experience you’ll share</label><textarea rows="3" id="f23"></textarea><label for="f24">Success strategy you’ll introduce</label><textarea rows="3" id="f24"></textarea><label for="f25">Intended student takeaway</label><textarea rows="3" id="f25"></textarea><button type="button">Download quick-win video plan (.docx)</button><p role="status"></p></form></details>
+<section><div class="wrap split"><div><h2>Let the activity guide the format</h2>
+<p>Keep your article, podcast, or quick-win video conversational and relatable. Give the accompanying resource a polished, professional layout that students can use even weeks later.</p>
+<p>Include a short explanation of the purpose, where to begin, what to do in each section, and how to use the result.</p></div>
+<div><h3>What will students do?</h3>
+<details open><summary>Write, reflect, or plan</summary><p>A Word document or Canva Doc works well for a sequence of written responses. Use numbered steps, specific prompts, and space for students to expand their answers.</p></details>
+<details><summary>Move, sort, or connect ideas</summary><p>A Canva whiteboard works well when moving items helps students think. For example, they might drag tasks into priority groups. Explain how to make a copy, add items, and move them.</p></details>
+<details><summary>Compare scenarios</summary><p>For a written scenario plan, use the same questions for the best, worst, and most likely cases. End by asking students to choose a starting plan and identify when to switch to a backup.</p></details>
+</div></div></section>
+<section class="ice"><div class="wrap"><h2>Design for the student using it</h2>
+<p>Imagine opening the resource on a laptop for the first time. What draws your eye? Can you find the first step and tell where to respond?</p>
+<div class="grid">
+<article><h3>Color contrast</h3><p>Use dark navy text on white or pale blue. Check each text and background pairing. Pair color cues with words or symbols so the meaning is clear without color.</p></article>
+<article><h3>Font selection</h3><p>Choose a clean sans-serif font such as Arial or Aptos. Use weight and size to distinguish headings instead of switching to a decorative font.</p></article>
+<article><h3>Readable font sizes</h3><p>For a document, try 12-point body text as a starting point. Check prompts and examples at normal viewing size and in print. Add space before shrinking the type.</p></article>
+<article><h3>Visual hierarchy</h3><p>Give the resource a clear title. Use built-in heading styles for each step, then place questions directly above their response areas.</p></article>
+<article><h3>White space</h3><p>Group related items together and leave space between steps. A student describing a backup plan needs more room than someone entering a date.</p></article>
+<article><h3>Consistent formatting</h3><p>Use the same spacing, alignment, heading styles, and response fields throughout. Once students complete one section, the next should feel familiar.</p></article>
+<article><h3>Inclusive imagery</h3><p>Choose relevant images that reflect varied student experiences without stereotypes. Add alt text for meaningful images and mark decorative images as decorative.</p></article>
+<article><h3>Capitalization</h3><p>Use sentence case for prompts and headings. Emphasize a few important words in bold. Long passages in all caps can feel like shouting.</p></article>
+<article><h3>Simple backgrounds</h3><p>Keep text and response areas on a solid background. Patterns, photos, and decorative shapes behind instructions can make the words harder to read.</p></article>
+</div></div></section>
+<section><div class="wrap"><h2>WGU color palette</h2>
+<p>Select a swatch to copy its hex code. You can paste the code into your design tool’s custom color field.</p>
+<div class="palette">
+<button type="button" style="--color:#001731" aria-label="Copy Dark Navy #001731">Dark Navy<code>#001731</code></button>
+<button type="button" style="--color:#002855" aria-label="Copy Navy #002855">Navy<code>#002855</code></button>
+<button type="button" style="--color:#EEF6F9" aria-label="Copy Pale Blue #EEF6F9">Pale Blue<code>#EEF6F9</code></button>
+<button type="button" style="--color:#F1F1F1" aria-label="Copy Light Gray #F1F1F1">Light Gray<code>#F1F1F1</code></button>
+<button type="button" style="--color:#A7A7A7" aria-label="Copy Gray #A7A7A7">Gray<code>#A7A7A7</code></button>
+<button type="button" style="--color:#0070F0" aria-label="Copy Bright Blue #0070F0">Bright Blue<code>#0070F0</code></button>
+<button type="button" style="--color:#46B1EF" aria-label="Copy Sky Blue #46B1EF">Sky Blue<code>#46B1EF</code></button>
+<button type="button" style="--color:#97E142" aria-label="Copy Lime Green #97E142">Lime Green<code>#97E142</code></button>
 
+</div><p role="status" id="feedback"></p>
+<div class="example"><h3>Try this combination</h3><p>Use navy for headings, dark navy for instructions, pale blue behind examples, and lime green as an accent. White lettering on lime green or sky blue can be difficult to read. Use dark navy lettering on those colors instead.</p></div>
 </div></section>
-<footer><div class="wrap"><span class="kicker">Before you continue</span>
-<p>Check that all three plans are complete. Submit your downloaded plans on the next Canvas page. Keep a copy for yourself so you can refer back to it as you create each piece later in this learning path.</p>
-<button id="all" type="button">Download all three plans (.docx)</button><p role="status"></p></div></footer></main>
+<section class="ice"><div class="wrap split"><div><h2>Which resource would you approve?</h2>
+<p>Compare two versions of a scenario planning template. Both use the same strategy. Look at what a student would have to figure out before they could start using each one.</p>
+<p>Notice the instructions, contrast, response areas, and choice of format. Which version would help a student leave with a plan they could use tomorrow?</p></div>
+<div class="video">
+<!-- COMPARISON VIDEO: Replace only the inner div below with a Panopto iframe. Give it title="Comparing scenario planning templates" and allowfullscreen. -->
+<div><span class="kicker">Video coming soon</span><br><strong>Comparing scenario planning templates</strong></div>
+</div></div></section>
+<section><div class="wrap"><h2>Try it as a student</h2>
+<p>Complete your resource from beginning to end before submitting it for review. Use this checklist to catch anything that could get in a student’s way.</p>
+<label><input type="checkbox">I checked the Toolbox and linked the existing template when applicable.</label>
+<label><input type="checkbox">I can open the shared link with student permissions and use my own copy without changing the original.</label>
+<label><input type="checkbox">The resource explains its purpose, steps, and intended outcome without relying on the accompanying content.</label>
+<label><input type="checkbox">I tested a longer response and could still read all my answers without moving design elements.</label>
+<label><input type="checkbox">I checked the WGU colors, contrast, fonts, spacing, heading styles, and image descriptions.</label>
+<label><input type="checkbox">I proofread the instructions, tested the links, and reopened a saved copy. I checked print preview if students might print it.</label>
+<small>This checklist is for your own review. Your selections aren’t saved or submitted.</small>
+</div></section>
+<footer><div class="wrap"><div class="kicker">Before you share</div><p>If someone opened your template a month from now, would they know where to start and what to do with their answers?</p></div></footer>
+</main>
 <script>
-// Build a small uncompressed Word package locally so responses stay in the browser.
-function wordFile(entries){
- const encode=s=>new TextEncoder().encode(s),parts=[],index=[]
- let pos=0,size=0
- const u16=n=>[n&255,n>>>8&255],u32=n=>[...u16(n),...u16(n>>>16)]
- for(const [path,text] of Object.entries(entries)){
-  const name=encode(path),data=encode(text)
-  let crc=-1
-  for(const byte of data){
-   crc^=byte
-   for(let bit=0;bit<8;bit++) crc=(crc>>>1)^((crc&1)?0xedb88320:0)
+document.querySelectorAll('.palette button').forEach(button=>{
+ button.addEventListener('click',async()=>{
+  const code=button.querySelector('code')
+  const feedback=document.getElementById('feedback')
+  try{
+   await navigator.clipboard.writeText(code.textContent)
+   feedback.textContent='Copied '+code.textContent+'.'
+  }catch{
+   const range=document.createRange()
+   range.selectNodeContents(code)
+   const selection=window.getSelection()
+   selection.removeAllRanges()
+   selection.addRange(range)
+   feedback.textContent='Use your device’s Copy command to copy '+code.textContent+'.'
   }
-  const fields=[20,0,0,0,0,0,0,0,33,0,...u32(~crc),...u32(data.length),...u32(data.length),...u16(name.length),0,0]
-  const head=new Uint8Array([80,75,3,4,...fields,...name])
-  const item=new Uint8Array([80,75,1,2,20,0,...fields,...Array(10).fill(0),...u32(pos),...name])
-  parts.push(head,data)
-  index.push(item)
-  size+=item.length
-  pos+=head.length+data.length
- }
- const count=u16(index.length)
- return new Blob([...parts,...index,new Uint8Array([80,75,5,6,0,0,0,0,...count,...count,...u32(size),...u32(pos),0,0])],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'})
-}
-function plans(name,groups){
- function para(text,size=23,color='203549',bold=false){
- const content=text.replace(/[\x00-\x08\x0b\x0c\x0e-\x1f\ufffe\uffff]/g,'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replace(/\r?\n/g,'</w:t><w:br/><w:t xml:space="preserve">')
- return '<w:p><w:pPr>'+(bold?'<w:keepNext/>':'')+'<w:spacing w:before="100" w:after="120"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Arial" w:hAnsi="Arial"/>'+(bold?'<w:b/>':'')+'<w:color w:val="'+color+'"/><w:sz w:val="'+size+'"/></w:rPr><w:t xml:space="preserve">'+content+'</w:t></w:r></w:p>'
- }
-
- let body=''
- groups.forEach(({title,rows},i)=>{
- if(i)body+='<w:p><w:r><w:br w:type="page"/></w:r></w:p>'
- body+=para('PEER PERSPECTIVE MASTERY',20,'0063BA',true)+para(title+' plan',36,'002855',true)+para('Name: '+name)
- for(const [q,a] of rows)body+=para(q,24,'002855',true)+para(a.trim()?a:'—')
  })
- return wordFile({
- '[Content_Types].xml':'<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>',
- '_rels/.rels':'<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>',
- 'word/document.xml':'<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>'+body+'</w:body></w:document>'
- })
-}
-
-const forms=Array.from(document.forms)
-function readPlan(form){
- return {title:form.dataset.title,rows:Array.from(form.querySelectorAll('input,select,textarea'),el=>[el.labels[0].textContent,el.value])}
-}
-function download(selected,button){
- const groups=selected.map(readPlan)
- const missing=groups.flatMap(g=>g.rows).filter(r=>!r[1].trim()).length
- const url=URL.createObjectURL(plans(document.getElementById('name').value,groups))
- const a=document.createElement('a')
- a.href=url
- a.download=(selected.length===3?'AllContent':groups[0].title.replace(/ /g,''))+'Plans.docx'
- document.body.append(a)
- a.click()
- a.remove()
- setTimeout(()=>URL.revokeObjectURL(url),60000)
- button.nextElementSibling.textContent=(missing?'Draft with '+missing+' unanswered field(s). Complete and download again before submitting. ':'')+'Check your downloads for '+a.download
-}
-forms.forEach(form=>{
- const update=()=>form.previousElementSibling.querySelector('small').textContent=readPlan(form).rows.filter(r=>r[1].trim()).length+' of 6 complete'
- form.oninput=update
- form.onchange=update
- form.onsubmit=e=>e.preventDefault()
- form.querySelector('button').onclick=e=>download([form],e.currentTarget)
- update()
 })
-document.getElementById('all').onclick=e=>download(forms,e.currentTarget)
 </script>
 <script>
 (function () {
