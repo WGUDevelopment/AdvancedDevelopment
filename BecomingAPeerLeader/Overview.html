@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Becoming a Peer Leader | Learning Path Overview</title>
+<style>
+:root{--navy:#001731;--ink:#002855;--blue:#0070f0;--lime:#97e142;--ice:#eef6f9}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 Arial,Helvetica,sans-serif;color:#203549}
+section,header,footer{padding:clamp(34px,5vw,66px) 5%}
+.wrap{max-width:1080px;margin:auto}
+header,footer{background:var(--navy);color:white}
+.kicker{color:var(--lime);font-weight:bold;letter-spacing:.13em;text-transform:uppercase;font-size:.82rem}
+h1,h2,h3,p{display:block;margin:0}
+h1{font-size:clamp(2.25rem,6vw,5rem);line-height:1.04;letter-spacing:-.035em;margin:18px 0 24px}
+h1 span{display:block;color:#46B1EF}
+header p,footer p{font-size:clamp(18px,2vw,22px);max-width:760px}
+h2,h3{color:var(--ink);line-height:1.16}
+h2{font-size:clamp(1.65rem,3.4vw,2.6rem);margin-bottom:18px}
+h3{font-size:1.22rem;margin-bottom:9px}
+p+p{margin-top:14px}
+.split,.grid{display:grid;gap:20px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.split{align-items:center;gap:clamp(20px,4vw,52px)}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:26px}
+.ice{background:var(--ice)}
+article{border-top:4px solid var(--blue);padding:20px;background:white}
+
+.duration{margin-top:26px;padding-left:16px;border-left:5px solid var(--lime);font-size:1.2rem}
+ul{padding-left:22px}li{margin:9px 0}li::marker{color:#0063c5}
+table{border-collapse:collapse;width:100%;margin-top:24px;text-align:left}
+th,td{padding:14px 16px;border-bottom:1px solid #bfd3df}
+thead,tfoot{background:var(--ink);color:white}
+tbody tr:nth-child(even){background:var(--ice)}
+tbody th{font-weight:400}
+td,th:last-child{text-align:right;font-variant-numeric:tabular-nums}
+td{width:25%}
+tbody strong{display:block;color:var(--ink)}
+@media(max-width:820px){.grid{grid-template-columns:1fr}td,th{padding:10px 7px}td{width:31%}table{font-size:16px}}
+</style></head>
+<body><main>
+<header><div class="wrap"><div class="kicker">Level 3 · Advanced Development · Learning Path Overview</div>
+<h1>Becoming a <span>Peer Leader</span></h1>
+<p>Think of a teammate who changed the way you coach. What did they say or do that made you want to try something new?</p>
+<div class="duration"><strong>10 hours 15 minutes</strong> over 11 weeks</div>
+</div></header>
+<section class="ice"><div class="wrap"><h2>Leading without a title</h2>
+<p>You can influence how your team works together without holding a formal leadership role. When you share a question that helped a student open up or invite a new Peer Navigator into a conversation, you give others an opportunity to learn and contribute.</p>
+<div class="grid">
+<article><h3>Lead by example</h3><p>Consider what your teammates see when you follow through on a commitment or adjust your approach after receiving feedback.</p></article>
+<article><h3>Build connection</h3><p>Use a Teams conversation to invite different perspectives and help peers feel comfortable sharing their ideas.</p></article>
+<article><h3>Help peers grow</h3><p>Listen for challenges during buddy meetings and consider how a workshop could give peers a chance to practice a new skill.</p></article>
+</div></div></section>
+<section><div class="wrap"><h2>Learning objectives</h2><p>By the end of this learning path, you’ll be able to</p>
+<ul>
+<li>Differentiate between positional leadership and leadership through influence.</li>
+<li>Demonstrate behaviors that model professionalism, initiative, and adaptability.</li>
+<li>Apply communication practices that strengthen team connection and belonging.</li>
+<li>Share relevant coaching knowledge, strategies, and experiences to support the development of others.</li>
+<li>Design an interactive learning experience that addresses a developmental need.</li>
+</ul></div></section>
+<section class="ice"><div class="wrap"><h2 id="activities">Learning path activities</h2>
+<p>Plan ahead for your buddy meetings and workshop. Together, these activities account for eight hours of the 11-week learning path.</p>
+<table aria-labelledby="activities"><thead><tr><th scope="col">Activity</th><th scope="col">Estimated time</th></tr></thead><tbody>
+<tr><th scope="row"><strong>1. Recognizing Your Potential to Influence Others</strong>Watch a video about how you can lead without a formal title.</th><td>15 min</td></tr>
+<tr><th scope="row"><strong>2. Leading by Example</strong>Reflect on how your everyday choices influence your teammates.</th><td>1 hr</td></tr>
+<tr><th scope="row"><strong>3. Contributing to Team Culture</strong>Write a Teams channel post that encourages connection and participation.</th><td>1 hr</td></tr>
+<tr><th scope="row"><strong>4. Supporting the Development of Others</strong>Use buddy meetings to explore a peer’s goals and share relevant coaching strategies.</th><td>4 hr 30 min</td></tr>
+<tr><th scope="row"><strong>5. Facilitating a Peer Learning Experience</strong>Design and facilitate an interactive workshop that addresses a skill your peers want to develop.</th><td>3 hr 30 min</td></tr>
+</tbody><tfoot><tr><th scope="row">Total estimated time</th><td>10 hr 15 min</td></tr></tfoot></table>
+</div></section>
+<footer><div class="wrap"><div class="kicker">Get started</div><p>Continue to <strong>Recognizing Your Potential to Influence Others</strong>. As you watch, think of one way you already influence your team.</p></div></footer></main>
+<script>
+(function () {
+  let lastHeight = 0;
+
+  function resizeIframe() {
+    const content = document.querySelector("main");
+
+    if (!content) return;
+
+    const height = Math.ceil(
+      content.getBoundingClientRect().height
+    ) + 10;
+
+    if (Math.abs(height - lastHeight) > 2) {
+      lastHeight = height;
+
+      window.parent.postMessage({
+        subject: "lti.frameResize",
+        height: height
+      }, "*");
+    }
+  }
+
+  window.addEventListener("load", resizeIframe);
+  window.addEventListener("resize", resizeIframe);
+
+  const observer = new ResizeObserver(resizeIframe);
+  observer.observe(document.querySelector("main"));
+
+  if (document.fonts) {
+    document.fonts.ready.then(resizeIframe);
+  }
+
+  resizeIframe();
+})();
+</script>
+</body></html>
